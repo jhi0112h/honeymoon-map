@@ -250,6 +250,8 @@ input#q{width:100%;box-sizing:border-box;border:1px solid var(--line);background
 .shrow input{flex:1;min-width:180px;font:inherit;font-size:14px;padding:7px 9px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg)}
 .shmsg{background:var(--bg);border-radius:8px;padding:8px 10px;font-weight:700}
 @media (max-width:760px){.shrow input{font-size:16px}}
+
+.sbanner{font-size:12.5px;background:color-mix(in srgb,var(--hotel) 18%,var(--surface));border:1px solid var(--hotel);border-radius:8px;padding:6px 10px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 </style>
 
 <div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-labelledby="mTitle"><div class="mbox" id="mbox"></div></div>
@@ -268,6 +270,7 @@ input#q{width:100%;box-sizing:border-box;border:1px solid var(--line);background
     <button class="grab" id="grab" aria-label="목록 크기 바꾸기"><span></span></button>
     <header class="head">
       <h1 class="h1row">허니문 지도 <button id="syncBtn" class="syncb" data-st="off">공유</button></h1>
+      <div id="syncBanner" class="sbanner" hidden>메모·일정 편집·예약 체크가 아직 이 기기에만 있어요. <button id="syncLink" class="ebtn on">공유 연결</button></div>
       <div class="tabs" id="cityTabs" role="tablist"></div>
       <p class="sub" id="sub"></p>
       <div class="tabs" role="tablist">
