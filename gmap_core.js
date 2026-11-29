@@ -14,7 +14,28 @@ const cssVar=v=>getComputedStyle(document.documentElement).getPropertyValue(v).t
 let mode='plan', day=0;
 const active=new Set(Object.keys(CATS));
 let query='', selected=null;
-const dayKeys=()=>new Set(PLAN[day].stops.map(s=>s.k));
+// ---------- 일정 편집 (이 브라우저에만 저장) ----------
+let EDITS={}, editing=false, pickDay=null;
+const editKey=()=>'planEdit:'+window.curCity;
+function loadEdits(){ try{EDITS=JSON.parse(localStorage.getItem(editKey())||'{}')||{};}catch(e){EDITS={};} }
+function saveEdits(){ const v=JSON.stringify(EDITS); try{localStorage.setItem(editKey(),v);}catch(e){alertBox('이 브라우저에는 저장할 수 없어요. 새로고침하면 바뀐 내용이 사라져요.');} if(window.syncPush) syncPush(editKey(),Object.keys(EDITS).length?v:null); }
+const isEdited=i=>!!EDITS[PLAN[i].d];
+function dayStops(i){ const e=EDITS[PLAN[i].d]; return (e||PLAN[i].stops).map(s=>({...s})); }
+const actStops=i=>dayStops(i??day).filter(s=>!s.off);
+function setDayStops(i,arr){ EDITS[PLAN[i].d]=arr; saveEdits(); }
+function resetDay(i){ delete EDITS[PLAN[i].d]; saveEdits(); }
+// 장소를 날짜 i에 추가하거나 꺼져 있으면 다시 켜기. 반환: 'on' | 'added' | 'already'
+function addToDay(i,k,time){
+  const arr=dayStops(i); const ex=arr.find(s=>s.k===k&&s.off);
+  if(ex){ ex.off=false; if(time) ex.time=time; setDayStops(i,arr); return 'on'; }
+  if(arr.some(s=>s.k===k&&!s.off)&&BYK[k].c!=='hotel') return 'already';
+  const st={time:time||'',k,note:'',added:true};
+  let at=-1;
+  if(time) at=arr.findIndex(s=>!s.off&&/^\d/.test(s.time)&&s.time.padStart(5,'0')>time);
+  if(at<0){ at=arr.length; const last=arr[arr.length-1]; if(!time&&last&&BYK[last.k]&&BYK[last.k].c==='hotel') at=arr.length-1; }
+  arr.splice(at,0,st); setDayStops(i,arr); return 'added';
+}
+const dayKeys=()=>new Set((editing?dayStops(day):actStops(day)).map(s=>s.k));
 function visible(p){
   if(mode==='plan') return dayKeys().has(p.k);
   if(mode==='book') return (window.bookKeys?window.bookKeys():new Set()).has(p.k);
@@ -64,14 +85,14 @@ function drawRoute(){
   if(routeLine){routeLine.setMap(null);routeLine=null;}
   clearWalk();
   if(!ready||mode!=='plan')return;
-  const pts=PLAN[day].stops.map(s=>BYK[s.k]).filter(Boolean).map(p=>({lat:p.lat,lng:p.lng}));
+  const pts=actStops(day).map(s=>BYK[s.k]).filter(Boolean).map(p=>({lat:p.lat,lng:p.lng}));
   routeLine=new google.maps.Polyline({path:pts,map:gmap,strokeOpacity:0,icons:[{icon:{path:'M 0,-1 0,1',strokeOpacity:.9,strokeColor:PLAN[day].color,scale:3},offset:'0',repeat:'14px'}]});
 }
 function clearWalk(){ walkRenderers.forEach(r=>r.setMap(null)); walkRenderers=[]; const b=document.getElementById('walkBtn'); if(b) b.setAttribute('aria-pressed','false'); }
 async function showWalk(){
   if(!ready||mode!=='plan')return;
   if(walkRenderers.length){clearWalk(); if(routeLine)routeLine.setMap(gmap); return;}
-  const pts=[]; PLAN[day].stops.forEach(s=>{const p=BYK[s.k]; if(p && !(pts.length&&pts[pts.length-1].k===p.k)) pts.push(p);});
+  const pts=[]; actStops(day).forEach(s=>{const p=BYK[s.k]; if(p && !(pts.length&&pts[pts.length-1].k===p.k)) pts.push(p);});
   if(pts.length<2)return;
   const svc=new google.maps.DirectionsService();
   const chunks=[]; for(let i=0;i<pts.length-1;i+=24) chunks.push(pts.slice(i,Math.min(i+25,pts.length)));
@@ -88,13 +109,13 @@ async function showWalk(){
 function alertBox(t){const n=document.getElementById('notice'); n.textContent=t; n.hidden=false; setTimeout(()=>n.hidden=true,6000);}
 function render(){
   if(!ready)return;
-  const order={}; if(mode==='plan'){PLAN[day].stops.forEach((s,i)=>{(order[s.k]=order[s.k]||[]).push(i+1);});}
+  const order={}; if(mode==='plan'){actStops(day).forEach((s,i)=>{(order[s.k]=order[s.k]||[]).push(i+1);});}
   PLACES.forEach((p,i)=>{
     if(!p.marker)return;
     const v=visible(p); p.marker.setVisible(v); if(!v)return;
     const sel=selected===i, numbered=mode==='plan'&&order[p.k];
     const color=numbered?(p.c==='hotel'?cssVar('--hotel'):PLAN[day].color):cssVar(CATS[p.c].v);
-    p.marker.setIcon({path:google.maps.SymbolPath.CIRCLE,scale:numbered?11:(sel?9:7),fillColor:color,fillOpacity:1,strokeColor:sel?'#111':'#fff',strokeWeight:sel?3:2,labelOrigin:new google.maps.Point(0,0)});
+    p.marker.setIcon({path:google.maps.SymbolPath.CIRCLE,scale:numbered?11:(sel?9:7),fillColor:color,fillOpacity:(mode==='plan'&&!numbered)?.4:1,strokeColor:sel?'#111':'#fff',strokeWeight:sel?3:2,labelOrigin:new google.maps.Point(0,0)});
     p.marker.setLabel(numbered?{text:p.c==='hotel'?'H':String(order[p.k][0]),color:'#fff',fontSize:'11px',fontWeight:'700'}:null);
     p.marker.setZIndex(sel?1000:(numbered?500:100));
   });
