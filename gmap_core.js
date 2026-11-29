@@ -18,7 +18,7 @@ let query='', selected=null;
 let EDITS={}, editing=false, pickDay=null;
 const editKey=()=>'planEdit:'+window.curCity;
 function loadEdits(){ try{EDITS=JSON.parse(localStorage.getItem(editKey())||'{}')||{};}catch(e){EDITS={};} }
-function saveEdits(){ try{localStorage.setItem(editKey(),JSON.stringify(EDITS));}catch(e){alertBox('이 브라우저에는 저장할 수 없어요. 새로고침하면 바뀐 내용이 사라져요.');} }
+function saveEdits(){ const v=JSON.stringify(EDITS); try{localStorage.setItem(editKey(),v);}catch(e){alertBox('이 브라우저에는 저장할 수 없어요. 새로고침하면 바뀐 내용이 사라져요.');} if(window.syncPush) syncPush(editKey(),Object.keys(EDITS).length?v:null); }
 const isEdited=i=>!!EDITS[PLAN[i].d];
 function dayStops(i){ const e=EDITS[PLAN[i].d]; return (e||PLAN[i].stops).map(s=>({...s})); }
 const actStops=i=>dayStops(i??day).filter(s=>!s.off);
