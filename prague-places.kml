@@ -426,7 +426,7 @@ https://www.google.com/maps/search/?api=1&amp;query=Planetum%20Prague%20Planetar
 <Placemark><name>12/9-4 21:45 마에스트로 바이 아드레즈</name><description>휴식</description><Point><coordinates>14.4314,50.0821,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/10 구시가 · 크리스마스 마켓 · 맥주펍</name><Style id="r1210"><LineStyle><color>ff3b45d1</color><width>4</width></LineStyle></Style>
-<Placemark><name>12/10 동선</name><styleUrl>#r1210</styleUrl><LineString><coordinates>14.4314,50.0821,0 14.4283,50.0874,0 14.4275,50.0871,0 14.4213,50.0875,0 14.4206,50.087,0 14.4189,50.0902,0 14.4171,50.0901,0 14.4211,50.0849,0 14.4216,50.0848,0 14.4222,50.08,0 14.4183,50.082,0 14.4199,50.082,0 14.4135,50.0862,0 14.4258,50.0901,0 14.4114,50.0865,0 14.4127,50.0853,0 14.4218,50.0873,0 14.4262,50.0905,0 14.4314,50.0821,0</coordinates></LineString></Placemark>
+<Placemark><name>12/10 동선</name><styleUrl>#r1210</styleUrl><LineString><coordinates>14.4314,50.0821,0 14.4283,50.0874,0 14.4275,50.0871,0 14.4213,50.0875,0 14.4206,50.087,0 14.4189,50.0902,0 14.4171,50.0901,0 14.4211,50.0849,0 14.4216,50.0848,0 14.4222,50.08,0 14.4183,50.082,0 14.4199,50.082,0 14.4135,50.0862,0 14.4258,50.0901,0 14.4114,50.0865,0 14.4127,50.0853,0 14.4218,50.0873,0 14.4296,50.0883,0 14.4262,50.0905,0 14.4314,50.0821,0</coordinates></LineString></Placemark>
 <Placemark><name>12/10-1 09:00 마에스트로 바이 아드레즈</name><description>출발 (화약탑까지 도보 12분)</description><Point><coordinates>14.4314,50.0821,0</coordinates></Point></Placemark>
 <Placemark><name>12/10-2 09:10 시민회관</name><description>시민회관 1층 카페에서 커피+빵 · 아르누보 실내도 함께 구경 (숙소에서 도보 10분)</description><Point><coordinates>14.4283,50.0874,0</coordinates></Point></Placemark>
 <Placemark><name>12/10-3 09:35 화약탑</name><description>시민회관 바로 옆 · 화약탑 아치 지나 첼레트나 거리로 구시가 진입</description><Point><coordinates>14.4275,50.0871,0</coordinates></Point></Placemark>
@@ -443,9 +443,10 @@ https://www.google.com/maps/search/?api=1&amp;query=Planetum%20Prague%20Planetar
 <Placemark><name>12/10-14 16:00 로칼 들로우하</name><description>이른 저녁 · 탱크 필스너 + 슈니첼·굴라쉬 (예약 추천)</description><Point><coordinates>14.4258,50.0901,0</coordinates></Point></Placemark>
 <Placemark><name>12/10-15 17:20 카를교</name><description>식사 후 카를교 야경 산책 · 로칼에서 도보 약 18분 · 성 쪽 야경 (가스등 점등식은 1월로 변경돼 없음)</description><Point><coordinates>14.4114,50.0865,0</coordinates></Point></Placemark>
 <Placemark><name>12/10-16 18:00 노보트네호 랍카</name><description>카를교 바로 옆 · 카를교+프라하 성 야경 정면 사진</description><Point><coordinates>14.4127,50.0853,0</coordinates></Point></Placemark>
-<Placemark><name>12/10-17 18:20 구시가 광장 크리스마스 마켓</name><description>18:30 라이트 쇼 · 노점 구경·스바르작 한 잔 (17:30~19:30이 가장 붐비니 소지품 주의)</description><Point><coordinates>14.4218,50.0873,0</coordinates></Point></Placemark>
-<Placemark><name>12/10-18 19:45 나셰 마소</name><description>밤 · 붐비는 시간 지나 버거·미트로프 1개 나눠 먹기 (목요일 22:00 마감)</description><Point><coordinates>14.4262,50.0905,0</coordinates></Point></Placemark>
-<Placemark><name>12/10-19 21:00 마에스트로 바이 아드레즈</name><description>도보 약 16분 또는 택시</description><Point><coordinates>14.4314,50.0821,0</coordinates></Point></Placemark>
+<Placemark><name>12/10-17 18:20 구시가 광장 크리스마스 마켓</name><description>18:30·19:30 라이트 쇼 · 노점 구경·스바르작 한 잔 (17:30~19:30이 가장 붐비니 소지품 주의)</description><Point><coordinates>14.4218,50.0873,0</coordinates></Point></Placemark>
+<Placemark><name>12/10-18 19:45 공화국 광장 마켓</name><description>구시가 광장에서 도보 9분 · 화약탑 옆 소규모 마켓 구경 (마켓 영업시간은 당일 확인)</description><Point><coordinates>14.4296,50.0883,0</coordinates></Point></Placemark>
+<Placemark><name>12/10-19 20:30 나셰 마소</name><description>늦은 밤 · 한산해진 뒤 버거·미트로프 1개 나눠 먹기 (목요일 22:00 마감, 21:30 전 주문)</description><Point><coordinates>14.4262,50.0905,0</coordinates></Point></Placemark>
+<Placemark><name>12/10-20 21:45 마에스트로 바이 아드레즈</name><description>도보 약 16분 또는 택시</description><Point><coordinates>14.4314,50.0821,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/11 드레스덴 당일치기</name><Style id="r1211"><LineStyle><color>ff96877c</color><width>4</width></LineStyle></Style>
 <Placemark><name>12/11 동선</name><styleUrl>#r1211</styleUrl><LineString><coordinates>14.4314,50.0821,0 14.431,50.0817,0 14.4314,50.0821,0</coordinates></LineString></Placemark>
