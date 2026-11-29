@@ -247,6 +247,32 @@
 "w": "Figlmüller"
 },
 {
+"k": "v-meissl",
+"n": "마이슬 운트 샤든",
+"en": "Meissl & Schadn",
+"c": "food",
+"m": "점심",
+"a": "링 도로",
+"lat": 48.2023,
+"lng": 16.3749,
+"t": "슈니첼 전문 · 12/14 점심 14:30 (예약 완료) · 슈베르트링 10-12",
+"tip": "오픈 키친이라 고기를 두드리고 튀기는 과정을 볼 수 있어요. 송아지(Kalb) 슈니첼이 정통 빈식. 튀김 기름을 버터·돼지기름 등에서 고를 수 있다고 알려짐. 매일 12:00~23:30 (OpenStreetMap·빈 관광청 기준)",
+"links": [
+{
+"t": "공식 사이트·예약",
+"u": "https://meisslundschadn.at/en/"
+},
+{
+"t": "빈 관광청 소개",
+"u": "https://www.wien.info/en/meissl-schadn-129674"
+},
+{
+"t": "미쉐린 가이드",
+"u": "https://guide.michelin.com/at/en/vienna/wien/restaurant/meissl-schadn"
+}
+]
+},
+{
 "k": "v-plachutta",
 "n": "플라후타 볼차일레",
 "en": "Plachutta Wollzeile",
