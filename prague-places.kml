@@ -474,10 +474,10 @@ https://www.google.com/maps/search/?api=1&amp;query=Planetum%20Prague%20Planetar
 <Placemark><name>12/12-16 16:35 존 레논 벽</name><description>사보이에서 도보 약 10분 · 존 레논 벽</description><Point><coordinates>14.4067,50.0862,0</coordinates></Point></Placemark>
 <Placemark><name>12/12-17 16:45 캄파 크리스마스 마켓</name><description>캄파 크리스마스 마켓 · 체르토프카 물레방아 (해 진 뒤 조명 켜진 시간)</description><Point><coordinates>14.4086,50.085,0</coordinates></Point></Placemark>
 <Placemark><name>12/12-18 17:25 댄싱 하우스</name><description>캄파에서 도보 약 18분 · 조명 켜진 외관 · 시간 되면 꼭대기 글래스 바</description><Point><coordinates>14.4141,50.0755,0</coordinates></Point></Placemark>
-<Placemark><name>12/12-19 17:55 국립극장</name><description>강변 산책 · 국립극장, 레기 다리에서 프라하 성 야경</description><Point><coordinates>14.4136,50.0811,0</coordinates></Point></Placemark>
-<Placemark><name>12/12-20 18:15 믈리네츠</name><description>저녁 · 카를교 뷰 레스토랑 믈리네츠 (창가석·허니문 메모)</description><Point><coordinates>14.4144,50.0857,0</coordinates></Point></Placemark>
-<Placemark><name>12/12-21 20:00 카를교</name><description>디너 후 카를교 야경 산책 (식당 바로 옆)</description><Point><coordinates>14.4114,50.0865,0</coordinates></Point></Placemark>
-<Placemark><name>12/12-22 20:30 헤밍웨이 바</name><description>2차 칵테일 (도보 3분)</description><Point><coordinates>14.4147,50.0846,0</coordinates></Point></Placemark>
+<Placemark><name>12/12-19 18:05 국립극장</name><description>강변 산책 · 국립극장, 레기 다리에서 프라하 성 야경</description><Point><coordinates>14.4136,50.0811,0</coordinates></Point></Placemark>
+<Placemark><name>12/12-20 18:30 믈리네츠</name><description>저녁 · 카를교 뷰 레스토랑 믈리네츠 (창가석·허니문 메모)</description><Point><coordinates>14.4144,50.0857,0</coordinates></Point></Placemark>
+<Placemark><name>12/12-21 20:15 카를교</name><description>디너 후 카를교 야경 산책 (식당 바로 옆)</description><Point><coordinates>14.4114,50.0865,0</coordinates></Point></Placemark>
+<Placemark><name>12/12-22 20:45 헤밍웨이 바</name><description>2차 칵테일 (도보 3분)</description><Point><coordinates>14.4147,50.0846,0</coordinates></Point></Placemark>
 <Placemark><name>12/12-23 22:00 마에스트로 바이 아드레즈</name><description></description><Point><coordinates>14.4314,50.0821,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/13 IF 카페 · 리에그로비 사디 · 무하 박물관 → 빈</name><Style id="r1213"><LineStyle><color>ff7a9a2f</color><width>4</width></LineStyle></Style>
