@@ -378,7 +378,7 @@ function build(){mode==='plan'?buildPlan():mode==='book'?buildBook():buildAll();
 // controls
 // ---------- 공유 동기화 (Supabase) : 일정 편집·메모를 두 사람이 같이 보기 ----------
 // URL과 anon(publishable) 키는 공개돼도 되는 값. 테이블은 RLS로 막혀 있고, 공유 코드를 아는 사람만 RPC로 읽고 쓸 수 있음.
-const SB_URL='', SB_KEY='';
+const SB_URL='https://rpuchcsdpsoxuxghnweb.supabase.co', SB_KEY='sb_publishable_63pn2_JYkfxjFTZ-ynvY8w_N2G4xW_o';
 const SYNC_RE=/^(planEdit|memo):/;
 const sbOn=()=>!!(SB_URL&&SB_KEY);
 const lsGet=(k,d)=>{ try{ const v=localStorage.getItem(k); return v==null?d:v; }catch(e){ return d; } };
