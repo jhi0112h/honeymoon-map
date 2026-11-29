@@ -1323,6 +1323,17 @@ loadMaps();
   new MutationObserver(()=>{ if(mq.matches && !card.hidden) set('peek'); }).observe(card,{attributes:true,attributeFilter:['hidden']});
   mq.addEventListener('change',()=>set()); addEventListener('resize',()=>set());
   set('half');
+  // 목록을 터치하면 목록 펼치기, 지도를 터치하면 지도 넓히기 (모바일)
+  // 장소 줄을 탭하면 카드가 열리며 지도가 넓어지므로 바로 펼치지 않고, 끌어서 스크롤할 때 펼침
+  let touching=false;
+  side.addEventListener('pointerdown',e=>{ touching=true; if(!mq.matches||e.target.closest('.grab')||state==='full') return;
+    const rowTap=e.target.closest('#list [data-id]')&&!e.target.closest('.stop.editing');
+    if(!rowTap) set('full'); },{passive:true});
+  side.addEventListener('touchstart',()=>{touching=true;},{passive:true});
+  addEventListener('touchend',()=>{touching=false;},{passive:true}); addEventListener('mouseup',()=>{touching=false;},{passive:true});
+  listEl.addEventListener('scroll',()=>{ if(touching&&mq.matches&&state!=='full') set('full'); },{passive:true});
+  const wrap=document.getElementById('wrap');
+  if(wrap) wrap.addEventListener('pointerdown',e=>{ if(!mq.matches||e.target.closest('.card,.ctl,.setup,.notice')||state==='peek') return; set('peek'); },{passive:true});
 })();
 
 </script>
