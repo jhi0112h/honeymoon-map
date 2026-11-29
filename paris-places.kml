@@ -105,8 +105,12 @@ https://www.google.com/maps/search/?api=1&amp;query=L%27As%20du%20Fallafel%20Par
 메밀 갈레트·크레페
 팁: 인기 많아 예약 추천
 https://www.google.com/maps/search/?api=1&amp;query=Breizh%20Cafe%20Marais%20Paris</description><styleUrl>#food</styleUrl><Point><coordinates>2.3628,48.8606,0</coordinates></Point></Placemark>
-<Placemark><name>비스트로 셰 레미</name><description>Bistrot Chez Remy Disneyland Paris · 발 데 유럽 · 점심
-라따뚜이 테마 레스토랑 · 12/6 점심
+<Placemark><name>파이브가이즈 디즈니 빌리지</name><description>Five Guys Disney Village · 발 데 유럽 · 점심
+버거·감자튀김 · 12/6 점심 · 파크 입구 앞 디즈니 빌리지 초입
+팁: 예약 없이 카운터 주문. 버거 토핑(구운 양파·버섯·할라피뇨 등)은 무료로 골라 넣고, 감자튀김은 양이 많아 둘이 하나면 충분. 파크 밖이라 다시 들어갈 때 보안검색이 있으니 여유 있게. 영업 10:30~01:00 (OpenStreetMap 기준, 당일 구글 지도 확인)
+https://www.google.com/maps/search/?api=1&amp;query=Five%20Guys%20Disney%20Village%20Paris</description><styleUrl>#food</styleUrl><Point><coordinates>2.7834,48.8679,0</coordinates></Point></Placemark>
+<Placemark><name>비스트로 셰 레미</name><description>Bistrot Chez Remy Disneyland Paris · 발 데 유럽
+라따뚜이 테마 레스토랑 (디즈니 어드벤처 월드 안)
 팁: 쥐 크기로 작아진 듯한 거대한 소품 사이에서 식사. 테이블 서비스라 공식 앱·사이트에서 사전 예약 추천
 https://www.google.com/maps/search/?api=1&amp;query=Bistrot%20Chez%20Remy%20Disneyland%20Paris%20Paris</description><styleUrl>#food</styleUrl><Point><coordinates>2.7808,48.8669,0</coordinates></Point></Placemark>
 <Placemark><name>디즈니 빌리지</name><description>Disney Village · 발 데 유럽 · 저녁
@@ -145,10 +149,10 @@ https://www.google.com/maps/search/?api=1&amp;query=Bateaux%20Mouches%20Pont%20d
 <Placemark><name>12/5-3 20:15 발 데 유럽 쇼핑센터 식당가</name><description>저녁 · 숙소 근처 (시트 20:00~22:00 저녁)</description><Point><coordinates>2.782,48.8535,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/6 디즈니랜드 파리 · 라발레 빌리지</name><Style id="r126"><LineStyle><color>ff7a3dc4</color><width>4</width></LineStyle></Style>
-<Placemark><name>12/6 동선</name><styleUrl>#r126</styleUrl><LineString><coordinates>2.786,48.853,0 2.7758,48.8722,0 2.7808,48.8669,0 2.7797,48.8677,0 2.7758,48.8722,0 2.79,48.854,0 2.7861,48.8703,0 2.7758,48.8722,0 2.786,48.853,0</coordinates></LineString></Placemark>
+<Placemark><name>12/6 동선</name><styleUrl>#r126</styleUrl><LineString><coordinates>2.786,48.853,0 2.7758,48.8722,0 2.7834,48.8679,0 2.7797,48.8677,0 2.7758,48.8722,0 2.79,48.854,0 2.7861,48.8703,0 2.7758,48.8722,0 2.786,48.853,0</coordinates></LineString></Placemark>
 <Placemark><name>12/6-1 08:30 목시 파리 발 데 유럽</name><description>RER A 한 정거장(마른라발레-셰시) 또는 도보 20분</description><Point><coordinates>2.786,48.853,0</coordinates></Point></Placemark>
 <Placemark><name>12/6-2 09:00 디즈니랜드 파리 (디즈니랜드 파크)</name><description>오픈런: 피터팬 → 성·용의 동굴 → 앨리스의 미로 → 보트·스몰 월드 → 노틸러스호 (상세 일정 버튼 참고)</description><Point><coordinates>2.7758,48.8722,0</coordinates></Point></Placemark>
-<Placemark><name>12/6-3 13:00 비스트로 셰 레미</name><description>점심 · 라따뚜이 테마 레스토랑 (사전 예약)</description><Point><coordinates>2.7808,48.8669,0</coordinates></Point></Placemark>
+<Placemark><name>12/6-3 13:00 파이브가이즈 디즈니 빌리지</name><description>점심 · 파이브가이즈 (파크 입구 앞 디즈니 빌리지, 도보 약 5분) · 예약 없이 주문</description><Point><coordinates>2.7834,48.8679,0</coordinates></Point></Placemark>
 <Placemark><name>12/6-4 14:15 디즈니 어드벤처 월드</name><description>라따뚜이 어드벤처 → 월드 오브 프로즌 아렌델 마을</description><Point><coordinates>2.7797,48.8677,0</coordinates></Point></Placemark>
 <Placemark><name>12/6-5 16:45 디즈니랜드 파리 (디즈니랜드 파크)</name><description>메인 스트리트 크리스마스 조명·퍼레이드 (시간은 앱 확인)</description><Point><coordinates>2.7758,48.8722,0</coordinates></Point></Placemark>
 <Placemark><name>12/6-6 17:45 라발레 빌리지 아울렛</name><description>라발레 빌리지 아울렛 (시트 일정) · 숙소 바로 옆</description><Point><coordinates>2.79,48.854,0</coordinates></Point></Placemark>
