@@ -154,16 +154,16 @@ window.showTransit=function(a,b,d,time,box,btn){
 };
 
 // links & card
-// 장소별 메모 (이 브라우저에만 저장)
+// 장소별 메모 (이 기기 저장 + 공유 연결 시 DB 동기화)
 const memoKey=p=>'memo:'+window.curCity+':'+p.k;
 function getMemo(p){ try{return localStorage.getItem(memoKey(p))||'';}catch(e){return '';} }
 function setMemo(p,v){ if(v===getMemo(p)) return true; try{ v.trim()?localStorage.setItem(memoKey(p),v):localStorage.removeItem(memoKey(p)); }catch(e){ return false; } if(window.syncPush) syncPush(memoKey(p),v.trim()?v:null); return true; }
 const memoLine=p=>{ const m=getMemo(p); return m?`<div class="memol">메모 · ${esc(m)}</div>`:''; };
-function memoHtml(p){ return `<div class="memo"><b>내 메모</b><textarea rows="3" placeholder="예: 창가 자리 요청, 현금만 가능, 꼭 먹어볼 것…" aria-label="내 메모">${esc(getMemo(p))}</textarea><div class="mmsg">입력하면 자동 저장돼요 (이 브라우저에만)</div></div>`; }
+function memoHtml(p){ return `<div class="memo"><b>내 메모</b><textarea rows="3" placeholder="예: 창가 자리 요청, 현금만 가능, 꼭 먹어볼 것…" aria-label="내 메모">${esc(getMemo(p))}</textarea><div class="mmsg">입력하면 자동 저장 · ${window.whereSaved?whereSaved():'이 기기에 저장돼요'}</div></div>`; }
 function wireMemo(p){
   const box=card.querySelector('.memo'); if(!box) return;
   const ta=box.querySelector('textarea'), msg=box.querySelector('.mmsg'); let tmr=null;
-  const save=()=>{ const ok=setMemo(p,ta.value); msg.textContent=ok?'저장했어요 (이 브라우저에만)':'이 브라우저에는 저장할 수 없어요'; if(mode!=='book'){ const sc=listEl.scrollTop; build(); listEl.scrollTop=sc; } };
+  const save=()=>{ const ok=setMemo(p,ta.value); msg.textContent=ok?'저장했어요 · '+(window.whereSaved?whereSaved():'이 기기에 저장돼요'):'이 브라우저에는 저장할 수 없어요'; if(mode!=='book'){ const sc=listEl.scrollTop; build(); listEl.scrollTop=sc; } };
   ta.addEventListener('input',()=>{ msg.textContent='입력 중…'; clearTimeout(tmr); tmr=setTimeout(save,600); });
   ta.addEventListener('blur',()=>{ clearTimeout(tmr); save(); });
 }
@@ -293,8 +293,8 @@ function buildPlan(){
   h.innerHTML=`<h3>${D.d} (${D.w}) ${esc(D.title)}</h3>${all.some(x=>x.k==='p-disney'&&!x.off)?'<button class="dbtn" onclick="openDisney()">디즈니 상세 일정 보기</button>':''}<p>번호는 방문 순서, 지도 선은 직선 연결이에요. <b>선택</b> 표시는 시간이 빠듯하면 빼도 되는 곳이에요. ${esc(C.planNote)}</p>
     <div class="edbar">${editing
       ?`<button class="ebtn on" data-a="done">편집 완료</button><button class="ebtn" data-a="pick">＋ 장소에서 추가</button>${edited?'<button class="ebtn warn" data-a="reset">원래 일정으로</button>':''}`
-      :`<button class="ebtn" data-a="edit">일정 편집</button>${edited?'<span class="edtag">이 날은 수정한 일정이에요 (이 기기에만 저장)</span>':''}`}</div>
-    ${editing?'<p class="edhelp">오른쪽 ⠿ 손잡이를 끌어서 순서를 바꾸고, 끄기를 누르면 동선과 번호에서 빠져요. 시간과 메모도 고칠 수 있어요. 바뀐 내용은 이 브라우저에만 저장돼요.</p>':''}`;
+      :`<button class="ebtn" data-a="edit">일정 편집</button>${edited?'<span class="edtag">이 날은 수정한 일정이에요 ('+(window.shared&&shared()?'공유 중':'이 기기에만 저장')+')</span>':''}`}</div>
+    ${editing?'<p class="edhelp">오른쪽 ⠿ 손잡이를 끌어서 순서를 바꾸고, 끄기를 누르면 동선과 번호에서 빠져요. 시간과 메모도 고칠 수 있어요. '+(window.whereSaved?esc(whereSaved()):'')+'</p>':''}`;
   h.querySelectorAll('.ebtn').forEach(bt=>bt.onclick=()=>{
     const a=bt.dataset.a;
     if(a==='edit'){editing=true;refreshPlan();}
@@ -379,7 +379,9 @@ function build(){mode==='plan'?buildPlan():mode==='book'?buildBook():buildAll();
 // ---------- 공유 동기화 (Supabase) : 일정 편집·메모를 두 사람이 같이 보기 ----------
 // URL과 anon(publishable) 키는 공개돼도 되는 값. 테이블은 RLS로 막혀 있고, 공유 코드를 아는 사람만 RPC로 읽고 쓸 수 있음.
 const SB_URL='https://rpuchcsdpsoxuxghnweb.supabase.co', SB_KEY='sb_publishable_63pn2_JYkfxjFTZ-ynvY8w_N2G4xW_o';
-const SYNC_RE=/^(planEdit|memo):/;
+const SYNC_RE=/^(planEdit|memo|res):/;
+const shared=()=>!!(sbOn()&&tripCode());
+const whereSaved=()=>shared()?'공유 DB에 저장돼요':'아직 이 기기에만 저장돼요 · 위의 [공유]로 연결하면 DB에 저장·공유돼요';
 const sbOn=()=>!!(SB_URL&&SB_KEY);
 const lsGet=(k,d)=>{ try{ const v=localStorage.getItem(k); return v==null?d:v; }catch(e){ return d; } };
 const lsSet=(k,v)=>{ try{ v==null?localStorage.removeItem(k):localStorage.setItem(k,v); }catch(e){} };
@@ -416,8 +418,7 @@ async function syncPull(){
     const rows=await rpc('get_state',{p_code:tripCode()})||[];
     const srv={}; rows.forEach(r=>srv[r.key]=r.value);
     let changed=false;
-    const local=[]; try{ for(let i=0;i<localStorage.length;i++){ const k=localStorage.key(i); if(SYNC_RE.test(k)) local.push(k); } }catch(e){}
-    local.forEach(k=>{ if(!(k in srv)){ lsSet(k,null); changed=true; } });
+    localKeys().forEach(k=>{ if(!(k in srv)){ lsSet(k,null); changed=true; } });
     Object.entries(srv).forEach(([k,v])=>{ if(lsGet(k,null)!==v){ lsSet(k,v); changed=true; } });
     setSync('ok');
     if(changed) applyRemote();
@@ -428,46 +429,51 @@ function applyRemote(){
   loadEdits(); const keep=selected, sc=listEl.scrollTop; build(); render(); if(mode==='plan') buildDayMarks(); listEl.scrollTop=sc;
   if(keep!=null&&!card.hidden) select(keep,false);
 }
+function refreshAll(){ loadEdits(); const sc=listEl.scrollTop; build(); render(); if(mode==='plan'&&window.buildDayMarks) buildDayMarks(); listEl.scrollTop=sc; if(selected!=null&&!card.hidden) select(selected,false); }
 function setSync(st,err){
   syncState={st,at:st==='ok'?Date.now():syncState.at,err:err||''};
+  const bn=document.getElementById('syncBanner');
+  if(bn){ bn.hidden=!(sbOn()&&!tripCode()); }
   const b=document.getElementById('syncBtn'); if(!b) return;
   b.dataset.st=st; b.textContent=st==='ok'?'공유 중':st==='err'?'공유 오류':'공유';
-  b.title=st==='ok'?'마지막 동기화 '+new Date(syncState.at).toLocaleTimeString():st==='err'?syncState.err:'일정 편집·메모 공유 설정';
+  b.title=st==='ok'?'마지막 동기화 '+new Date(syncState.at).toLocaleTimeString():st==='err'?syncState.err:'일정·메모·예약 체크 공유 설정';
 }
-async function uploadAll(){
-  try{ for(let i=0;i<localStorage.length;i++){ const k=localStorage.key(i); if(SYNC_RE.test(k)){ const q=queue(); q[k]=localStorage.getItem(k); lsSet('syncQueue',JSON.stringify(q)); } } }catch(e){}
+function localKeys(){ const out=[]; try{ for(let i=0;i<localStorage.length;i++){ const k=localStorage.key(i); if(SYNC_RE.test(k)) out.push(k); } }catch(e){} return out; }
+async function uploadAll(skip){
+  const q=queue(); localKeys().forEach(k=>{ if(!skip||!skip.has(k)) q[k]=lsGet(k,null); }); lsSet('syncQueue',JSON.stringify(q));
   await flush();
 }
 function openShare(msg){
   const code=tripCode();
   let body;
   if(!sbOn()) body=`<p>공유 서버(Supabase)가 아직 연결되지 않았어요. 연결되면 여기서 공유 코드를 만들 수 있어요.</p>`;
-  else if(code) body=`<p>이 기기는 공유 중이에요. 일정 편집과 메모가 같은 공유 코드를 넣은 기기와 자동으로 맞춰져요 (1분마다, 앱으로 돌아올 때).</p>
+  else if(code) body=`<p>이 기기는 공유 중이에요. 일정 편집(순서·켜기/끄기·시간·메모·추가한 장소), 장소 메모, 예약 체크가 공유 DB에 저장되고 같은 코드를 넣은 기기와 자동으로 맞춰져요 (15초마다, 앱으로 돌아올 때).</p>
     <div class="shrow"><input id="shCode" readonly value="${esc(code)}" aria-label="공유 코드"><button class="ebtn on" id="shCopy">코드 복사</button></div>
     <p class="muted">이 코드를 아는 사람은 일정을 보고 고칠 수 있어요. 둘만 아는 곳(카톡 나와의 채팅 등)으로 보내세요.</p>
     <div class="shrow"><button class="ebtn" id="shNow">지금 동기화</button><button class="ebtn warn" id="shOff">이 기기 공유 끊기</button></div>
     <p class="muted">상태: ${syncState.st==='ok'?'정상 · '+new Date(syncState.at).toLocaleTimeString():syncState.st==='err'?'오류 · '+esc(syncState.err):'대기'}</p>`;
-  else body=`<p>일정 편집과 메모를 다른 기기(배우자 휴대폰 등)와 같이 보려면 공유 코드를 쓰세요.</p>
+  else body=`<p>일정 편집·장소 메모·예약 체크를 공유 DB에 저장하고 다른 기기(배우자 휴대폰 등)와 같이 보려면 공유 코드로 연결하세요. 지도 페이지가 공개 주소라서, 코드를 아는 기기만 읽고 쓸 수 있게 했어요.</p>
     <div class="shgrp"><b>처음 시작하는 기기</b><p class="muted">새 공유 코드를 만들고, 이 기기에서 바꾼 일정·메모를 올려요.</p><button class="ebtn on" id="shNew">새 공유 코드 만들기</button></div>
-    <div class="shgrp"><b>이미 코드를 받았다면</b><p class="muted">받은 코드를 넣으면 공유된 일정·메모로 이 기기 내용이 바뀌어요.</p><div class="shrow"><input id="shIn" placeholder="공유 코드 붙여넣기" autocomplete="off" aria-label="공유 코드 입력"><button class="ebtn on" id="shJoin">연결</button></div></div>`;
-  mbox.innerHTML=`<div class="mhead"><h2 id="mTitle">일정 공유</h2><p>일정 편집·장소 메모를 여러 기기에서 같이 보기</p><button class="mclose" aria-label="닫기">×</button></div>
+    <div class="shgrp"><b>이미 코드를 받았다면</b><p class="muted">받은 코드를 넣으면 공유된 내용을 불러와요. 이 기기에만 있던 메모·체크는 합쳐지고, 같은 날 일정이 둘 다 있으면 공유된 쪽을 따라요.</p><div class="shrow"><input id="shIn" placeholder="공유 코드 붙여넣기" autocomplete="off" aria-label="공유 코드 입력"><button class="ebtn on" id="shJoin">연결</button></div></div>`;
+  mbox.innerHTML=`<div class="mhead"><h2 id="mTitle">일정 공유</h2><p>일정 편집·장소 메모·예약 체크를 DB에 저장하고 같이 보기</p><button class="mclose" aria-label="닫기">×</button></div>
     <div class="msec share">${msg?`<p class="shmsg">${esc(msg)}</p>`:''}${body}</div>`;
   mbox.querySelector('.mclose').onclick=closeModal;
   const $=id=>mbox.querySelector('#'+id);
   if($('shCopy')) $('shCopy').onclick=()=>{ const i=$('shCode'); i.select(); (navigator.clipboard?navigator.clipboard.writeText(i.value):Promise.reject()).then(()=>$('shCopy').textContent='복사했어요',()=>{ try{document.execCommand('copy'); $('shCopy').textContent='복사했어요';}catch(e){} }); };
   if($('shNow')) $('shNow').onclick=async()=>{ await syncPull(); openShare(syncState.st==='ok'?'동기화했어요':'동기화하지 못했어요: '+syncState.err); };
-  if($('shOff')) $('shOff').onclick=()=>{ lsSet('tripCode',null); lsSet('syncQueue',null); setSync('off'); openShare('이 기기의 공유를 끊었어요. 이 기기에 있는 일정·메모는 그대로 남아요.'); };
+  if($('shOff')) $('shOff').onclick=()=>{ lsSet('tripCode',null); lsSet('syncQueue',null); setSync('off'); refreshAll(); openShare('이 기기의 공유를 끊었어요. 이 기기에 있는 일정·메모는 그대로 남아요.'); };
   if($('shNew')) $('shNew').onclick=async()=>{ const b=$('shNew'); b.disabled=true; b.textContent='만드는 중…';
-    try{ const c=await rpc('create_trip',{}); lsSet('tripCode',c); await uploadAll(); setSync('ok'); openShare('공유 코드를 만들었어요. 아래 코드를 다른 기기에서 넣으세요.'); }
+    try{ const c=await rpc('create_trip',{}); lsSet('tripCode',c); await uploadAll(); setSync('ok'); refreshAll(); openShare('공유 코드를 만들었어요. 아래 코드를 다른 기기에서 넣으세요.'); }
     catch(e){ b.disabled=false; b.textContent='새 공유 코드 만들기'; openShare('코드를 만들지 못했어요: '+e.message); } };
   if($('shJoin')) $('shJoin').onclick=async()=>{ const c=$('shIn').value.trim(); if(!c) return;
-    try{ await rpc('get_state',{p_code:c}); lsSet('tripCode',c); lsSet('syncQueue',null); await syncPull(); openShare('연결했어요. 공유된 일정·메모를 불러왔어요.'); }
+    try{ const rows=await rpc('get_state',{p_code:c})||[]; lsSet('tripCode',c); lsSet('syncQueue',null);
+      await uploadAll(new Set(rows.map(r=>r.key))); await syncPull(); refreshAll(); openShare('연결했어요. 공유된 일정·메모·예약 체크를 불러오고, 이 기기에만 있던 내용도 합쳤어요.'); }
     catch(e){ openShare('연결하지 못했어요. 코드를 확인해 주세요 ('+e.message+')'); } };
   modal.hidden=false;
 }
-window.openShare=openShare;
-setTimeout(()=>{ const b=document.getElementById('syncBtn'); if(b){ b.onclick=()=>openShare(); } setSync(tripCode()&&sbOn()?'wait':'off'); syncPull(); },0);
-setInterval(()=>{ if(document.visibilityState==='visible') syncPull(); },60000);
+window.openShare=openShare; window.shared=shared; window.whereSaved=whereSaved;
+setTimeout(()=>{ const b=document.getElementById('syncBtn'); if(b){ b.onclick=()=>openShare(); } const bl=document.getElementById('syncLink'); if(bl) bl.onclick=()=>openShare(); setSync(tripCode()&&sbOn()?'wait':'off'); syncPull(); },0);
+setInterval(()=>{ if(document.visibilityState==='visible') syncPull(); },15000);
 document.addEventListener('visibilitychange',()=>{ if(document.visibilityState==='visible') syncPull(); });
 const RES = __RES__;
 const DISNEY = __DISNEY__;
@@ -505,7 +511,7 @@ function buildBook(){
   const done=act.filter(isDone).length;
   const sm=document.createElement('div'); sm.className='bsum';
   sm.innerHTML=`<div class="row"><span class="st must">예약 필수</span> ${cnt('must')} <span class="st rec">예약 추천</span> ${cnt('rec')} <span class="st check">확인 필요</span> ${cnt('check')} <span class="st done">완료</span> ${done}</div>
-    <div>다섯 도시 예약 항목을 날짜순으로 모았어요. 예약을 마치면 체크하세요 (이 브라우저에만 저장). 줄을 누르면 지도에서 위치를 보여줘요.</div>`;
+    <div>다섯 도시 예약 항목을 날짜순으로 모았어요. 예약을 마치면 체크하세요 (${window.whereSaved?esc(whereSaved()):'이 기기에 저장'}). 줄을 누르면 지도에서 위치를 보여줘요.</div>`;
   listEl.appendChild(sm);
   const sorted=RES.map((r,i)=>({...r,i})).sort((a,b)=>dnum(a.d)-dnum(b.d)||tnum(a.time)-tnum(b.time));
   let last='';
@@ -521,7 +527,7 @@ function buildBook(){
       <div class="bn">${esc(r.note||'')}</div>
       <div class="bl">${offi?`<a href="${esc(offi.u)}" target="_blank" rel="noopener">${esc(offi.t)} ↗</a>`:''}${gm?`<a href="${gm}" target="_blank" rel="noopener">구글 지도 ↗</a>`:''}</div>`;
     const cb=el.querySelector('input');
-    cb.addEventListener('click',e=>{e.stopPropagation(); try{localStorage.setItem(resKey(r),cb.checked?'1':'0');}catch(_){} buildBook(); render();});
+    cb.addEventListener('click',e=>{e.stopPropagation(); const v=cb.checked?'1':'0'; try{localStorage.setItem(resKey(r),v);}catch(_){} if(window.syncPush) syncPush(resKey(r),v); buildBook(); render();});
     el.querySelectorAll('a').forEach(a=>a.addEventListener('click',e=>e.stopPropagation()));
     el.addEventListener('click',()=>{ if(CITIES[r.city]!==C){ setCity(r.city); setMode('book'); } if(p) select(p.id,true); });
     listEl.appendChild(el);
