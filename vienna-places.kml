@@ -220,8 +220,8 @@ https://www.google.com/maps/search/?api=1&amp;query=Krampuslauf%20Baden%20bei%20
 <Placemark><name>12/15-7 14:30 오스트리아 국립도서관 대회당</name><description>국립도서관 대회당 (화요일 개관)</description><Point><coordinates>16.3667,48.2061,0</coordinates></Point></Placemark>
 <Placemark><name>12/15-8 15:45 카페 자허</name><description>원조 자허토르테 (시트)</description><Point><coordinates>16.3699,48.2039,0</coordinates></Point></Placemark>
 <Placemark><name>12/15-9 17:15 훈데르트바서 하우스</name><description>트램으로 이동 · 알록달록 외관</description><Point><coordinates>16.394,48.2073,0</coordinates></Point></Placemark>
-<Placemark><name>12/15-10 18:30 잘름 브로이</name><description>저녁 · 하우스 맥주 + 립 (예약 추천) · 훈데르트바서 하우스에서 약 1.5km, 트램 또는 도보 25분</description><Point><coordinates>16.38086,48.19667,0</coordinates></Point></Placemark>
-<Placemark><name>12/15-11 20:30 아디나 아파트먼트 호텔 비엔나 벨베데레</name><description>잘름 브로이에서 트램 또는 도보 약 25분 (구글 지도 대중교통 확인), 늦으면 택시</description><Point><coordinates>16.379,48.183,0</coordinates></Point></Placemark>
+<Placemark><name>12/15-10 19:00 잘름 브로이</name><description>저녁 · 하우스 맥주 + 립 (예약 추천) · 훈데르트바서 하우스에서 약 1.5km, 트램 또는 도보 25분</description><Point><coordinates>16.38086,48.19667,0</coordinates></Point></Placemark>
+<Placemark><name>12/15-11 21:00 아디나 아파트먼트 호텔 비엔나 벨베데레</name><description>잘름 브로이에서 트램 또는 도보 약 25분 (구글 지도 대중교통 확인), 늦으면 택시</description><Point><coordinates>16.379,48.183,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/16 빈 → 부다페스트</name><Style id="r1216"><LineStyle><color>ff96877c</color><width>4</width></LineStyle></Style>
 <Placemark><name>12/16 동선</name><styleUrl>#r1216</styleUrl><LineString><coordinates>16.379,48.183,0 16.3762,48.1851,0</coordinates></LineString></Placemark>
