@@ -121,10 +121,10 @@ https://www.google.com/maps/search/?api=1&amp;query=Plachutta%20Wollzeile%20Vien
 한국인 립 맛집 · 지하 레스토랑
 팁: 예약 필수. 2인 1미터 립 + 감자
 https://www.google.com/maps/search/?api=1&amp;query=Ribs%20of%20Vienna%20Vienna</description><styleUrl>#food</styleUrl><Point><coordinates>16.375,48.206,0</coordinates></Point></Placemark>
-<Placemark><name>잘름 브로이</name><description>Salm Brau Vienna · 중앙역·벨베데레 · 점심·저녁
-자가양조 맥주 + 립 · 벨베데레 옆
-팁: 숙소에서 도보 10분. 하우스 맥주 시음
-https://www.google.com/maps/search/?api=1&amp;query=Salm%20Brau%20Vienna%20Vienna</description><styleUrl>#food</styleUrl><Point><coordinates>16.379,48.196,0</coordinates></Point></Placemark>
+<Placemark><name>잘름 브로이</name><description>Salm Brau Vienna · 중앙역·벨베데레 · 저녁
+자가양조 맥주 + 립 · 벨베데레 옆 · 12/15 저녁 (Rennweg 8)
+팁: 숙소에서 약 1.5km (트램 또는 도보 약 25분). 하우스 맥주 시음. 매일 11~23시(주방 시간은 자료마다 22:30~23시). 예약은 공식 사이트나 전화(+43 1 799 59 92)
+https://www.google.com/maps/search/?api=1&amp;query=Salm%20Brau%20Vienna%20Vienna</description><styleUrl>#food</styleUrl><Point><coordinates>16.38086,48.19667,0</coordinates></Point></Placemark>
 <Placemark><name>춤 슈바르첸 카멜</name><description>Zum Schwarzen Kameel · 구시가 (호프부르크) · 점심
 1618년 창업 델리 · 오픈 샌드위치
 팁: 서서 먹는 바에서 작은 샌드위치와 와인 한 잔
@@ -210,7 +210,7 @@ https://www.google.com/maps/search/?api=1&amp;query=Krampuslauf%20Baden%20bei%20
 <Placemark><name>12/14-15 20:45 아디나 아파트먼트 호텔 비엔나 벨베데레</name><description>U1 슈테판플라츠 → 중앙역(하우프트반호프) 후 도보, 또는 택시</description><Point><coordinates>16.379,48.183,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/15 쇤브룬 궁전 · 카페 자허 (시트)</name><Style id="r1215"><LineStyle><color>ffcd5f3a</color><width>4</width></LineStyle></Style>
-<Placemark><name>12/15 동선</name><styleUrl>#r1215</styleUrl><LineString><coordinates>16.379,48.183,0 16.3122,48.1849,0 16.3127,48.1857,0 16.3089,48.1781,0 16.3428,48.196,0 16.3634,48.1987,0 16.3667,48.2061,0 16.3699,48.2039,0 16.394,48.2073,0 16.375,48.206,0 16.379,48.183,0</coordinates></LineString></Placemark>
+<Placemark><name>12/15 동선</name><styleUrl>#r1215</styleUrl><LineString><coordinates>16.379,48.183,0 16.3122,48.1849,0 16.3127,48.1857,0 16.3089,48.1781,0 16.3428,48.196,0 16.3634,48.1987,0 16.3667,48.2061,0 16.3699,48.2039,0 16.394,48.2073,0 16.38086,48.19667,0 16.379,48.183,0</coordinates></LineString></Placemark>
 <Placemark><name>12/15-1 08:30 아디나 아파트먼트 호텔 비엔나 벨베데레</name><description>출발 · 지하철로 쇤브룬역 (약 30분)</description><Point><coordinates>16.379,48.183,0</coordinates></Point></Placemark>
 <Placemark><name>12/15-2 09:00 쇤브룬 궁전</name><description>그랜드 투어 (시간 지정 티켓 예매)</description><Point><coordinates>16.3122,48.1849,0</coordinates></Point></Placemark>
 <Placemark><name>12/15-3 10:30 쇤브룬 크리스마스 마켓</name><description>궁전 앞 크리스마스 마켓 (시트)</description><Point><coordinates>16.3127,48.1857,0</coordinates></Point></Placemark>
@@ -220,8 +220,8 @@ https://www.google.com/maps/search/?api=1&amp;query=Krampuslauf%20Baden%20bei%20
 <Placemark><name>12/15-7 14:30 오스트리아 국립도서관 대회당</name><description>국립도서관 대회당 (화요일 개관)</description><Point><coordinates>16.3667,48.2061,0</coordinates></Point></Placemark>
 <Placemark><name>12/15-8 15:45 카페 자허</name><description>원조 자허토르테 (시트)</description><Point><coordinates>16.3699,48.2039,0</coordinates></Point></Placemark>
 <Placemark><name>12/15-9 17:15 훈데르트바서 하우스</name><description>트램으로 이동 · 알록달록 외관</description><Point><coordinates>16.394,48.2073,0</coordinates></Point></Placemark>
-<Placemark><name>12/15-10 18:30 립스 오브 비엔나</name><description>저녁 · 립 (예약 필수)</description><Point><coordinates>16.375,48.206,0</coordinates></Point></Placemark>
-<Placemark><name>12/15-11 20:30 아디나 아파트먼트 호텔 비엔나 벨베데레</name><description></description><Point><coordinates>16.379,48.183,0</coordinates></Point></Placemark>
+<Placemark><name>12/15-10 18:30 잘름 브로이</name><description>저녁 · 하우스 맥주 + 립 (예약 추천) · 훈데르트바서 하우스에서 약 1.5km, 트램 또는 도보 25분</description><Point><coordinates>16.38086,48.19667,0</coordinates></Point></Placemark>
+<Placemark><name>12/15-11 20:30 아디나 아파트먼트 호텔 비엔나 벨베데레</name><description>잘름 브로이에서 트램 또는 도보 약 25분 (구글 지도 대중교통 확인), 늦으면 택시</description><Point><coordinates>16.379,48.183,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/16 빈 → 부다페스트</name><Style id="r1216"><LineStyle><color>ff96877c</color><width>4</width></LineStyle></Style>
 <Placemark><name>12/16 동선</name><styleUrl>#r1216</styleUrl><LineString><coordinates>16.379,48.183,0 16.3762,48.1851,0</coordinates></LineString></Placemark>
