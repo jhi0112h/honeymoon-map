@@ -82,7 +82,7 @@ https://www.google.com/maps/search/?api=1&amp;query=Liberty%20Bridge%20Budapest%
 </Folder>
 <Folder><name>식당</name>
 <Placemark><name>헝가리쿰 비스트로</name><description>Hungarikum Bisztro · 페스트 강변 · 저녁
-한국인 굴라시 맛집 · 국회의사당 근처
+한국인 굴라시 맛집 · 국회의사당 근처 (12/16 예약 불가로 일정에서 제외)
 팁: 작은 가게라 예약 필수. 굴라시 수프, 치킨 파프리카시
 https://www.google.com/maps/search/?api=1&amp;query=Hungarikum%20Bisztro%20Budapest</description><styleUrl>#food</styleUrl><Point><coordinates>19.05,47.5052,0</coordinates></Point></Placemark>
 <Placemark><name>게토 굴라시</name><description>Getto Gulyas · 유대인 지구 · 점심·저녁
@@ -97,10 +97,18 @@ https://www.google.com/maps/search/?api=1&amp;query=Menza%20Budapest%20Budapest<
 벽마다 메모, 바닥엔 땅콩 껍질
 팁: 양이 많아 2인 1~2메뉴. 중앙 시장 바로 맞은편
 https://www.google.com/maps/search/?api=1&amp;query=For%20Sale%20Pub%20Budapest</description><styleUrl>#food</styleUrl><Point><coordinates>19.059,47.4875,0</coordinates></Point></Placemark>
-<Placemark><name>페스트-부다 비스트로</name><description>Pest-Buda Bistro · 부다 성 지구 · 점심·저녁
-부다 성 지구 안 헝가리 비스트로
+<Placemark><name>페스트-부다 비스트로</name><description>Pest-Buda Bistro · 부다 성 지구 · 점심
+부다 성 지구 안 헝가리 비스트로 (12/16 예약 불가로 일정에서 제외)
 팁: 어부의 요새 가기 전 점심. 예약 추천
 https://www.google.com/maps/search/?api=1&amp;query=Pest-Buda%20Bistro%20Budapest</description><styleUrl>#food</styleUrl><Point><coordinates>19.0335,47.5028,0</coordinates></Point></Placemark>
+<Placemark><name>스탠드25 비스트로</name><description>Stand25 Bisztro · 부다 성 지구 · 점심
+헝가리 전통 요리 비스트로 · 12/16 점심 14:00 (예약 완료) · 아틸라 거리 10
+팁: 부다 성 바로 아래라 점심 후 걸어서 마차시 성당·어부의 요새로. 점심 월~토 12:00~16:00(마지막 입장 14:30), 저녁 17:30~24:00, 일요일 휴무 (공식 사이트 기준). 메뉴는 계절마다 바뀌니 현장 확인
+https://www.google.com/maps/search/?api=1&amp;query=Stand25%20Bisztro%20Budapest</description><styleUrl>#food</styleUrl><Point><coordinates>19.03276,47.49774,0</coordinates></Point></Placemark>
+<Placemark><name>데리네</name><description>Déryné Bisztró · 부다 성 지구 · 저녁
+1910년대부터 이어진 카페·비스트로 · 12/16 저녁 18:30 (예약 완료) · 크리스티나 광장 3
+팁: 자체 제과·베이커리가 있는 분위기 좋은 비스트로. 스탠드25에서 걸어서 1~2분 거리. 메뉴는 현장 확인. 전화 +36 1 225 1407
+https://www.google.com/maps/search/?api=1&amp;query=D%C3%A9ryn%C3%A9%20Bisztr%C3%B3%20Budapest</description><styleUrl>#food</styleUrl><Point><coordinates>19.03164,47.49724,0</coordinates></Point></Placemark>
 <Placemark><name>보르코냐</name><description>Borkonyha Winekitchen · 페스트 중심 · 저녁
 미쉐린 스타 와인 키친
 팁: 헝가리 와인 페어링. 몇 주 전 예약
@@ -151,16 +159,16 @@ https://www.google.com/maps/search/?api=1&amp;query=Danube%20night%20cruise%20Vi
 https://www.google.com/maps/search/?api=1&amp;query=Szimpla%20Kert%20Budapest</description><styleUrl>#night</styleUrl><Point><coordinates>19.0634,47.497,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/16 부다페스트 도착 · 부다 성 · 첫 야경</name><Style id="r1216"><LineStyle><color>ff2f91e0</color><width>4</width></LineStyle></Style>
-<Placemark><name>12/16 동선</name><styleUrl>#r1216</styleUrl><LineString><coordinates>19.0838,47.5003,0 19.0381,47.5091,0 19.0335,47.5028,0 19.0343,47.5017,0 19.0349,47.5022,0 19.0396,47.4962,0 19.0438,47.499,0 19.05,47.5052,0 19.039,47.5065,0 19.0381,47.5091,0</coordinates></LineString></Placemark>
+<Placemark><name>12/16 동선</name><styleUrl>#r1216</styleUrl><LineString><coordinates>19.0838,47.5003,0 19.0381,47.5091,0 19.03276,47.49774,0 19.0343,47.5017,0 19.0349,47.5022,0 19.0396,47.4962,0 19.0438,47.499,0 19.03164,47.49724,0 19.039,47.5065,0 19.0381,47.5091,0</coordinates></LineString></Placemark>
 <Placemark><name>12/16-1 12:40 부다페스트 켈레티역</name><description>빈발 기차 도착 (10:00 출발, 약 2시간 40분)</description><Point><coordinates>19.0838,47.5003,0</coordinates></Point></Placemark>
 <Placemark><name>12/16-2 13:15 노보텔 부다페스트 다누베</name><description>택시 20분 · 짐 맡기기 (체크인은 오후)</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
-<Placemark><name>12/16-3 14:00 페스트-부다 비스트로</name><description>점심 · 오르막 15분 걸어 부다 성 지구로</description><Point><coordinates>19.0335,47.5028,0</coordinates></Point></Placemark>
-<Placemark><name>12/16-4 15:05 마차시 성당</name><description>마차시 성당 모자이크 지붕</description><Point><coordinates>19.0343,47.5017,0</coordinates></Point></Placemark>
+<Placemark><name>12/16-3 14:00 스탠드25 비스트로</name><description>점심 (14:00 예약 완료) · 숙소에서 택시 약 7분 또는 도보 약 22분</description><Point><coordinates>19.03276,47.49774,0</coordinates></Point></Placemark>
+<Placemark><name>12/16-4 15:05 마차시 성당</name><description>마차시 성당 모자이크 지붕 · 스탠드25에서 오르막 도보 약 10분</description><Point><coordinates>19.0343,47.5017,0</coordinates></Point></Placemark>
 <Placemark><name>12/16-5 15:25 어부의 요새</name><description>일몰 15:55 · 국회의사당 뷰 (아래층 테라스 무료, 위층은 19시 이후 무료)</description><Point><coordinates>19.0349,47.5022,0</coordinates></Point></Placemark>
 <Placemark><name>12/16-6 16:30 부다 왕궁</name><description>조명 켜진 왕궁 테라스 · 다리와 페스트 야경</description><Point><coordinates>19.0396,47.4962,0</coordinates></Point></Placemark>
-<Placemark><name>12/16-7 17:30 세체니 다리</name><description>걸어서 세체니 다리 건너기</description><Point><coordinates>19.0438,47.499,0</coordinates></Point></Placemark>
-<Placemark><name>12/16-8 18:30 헝가리쿰 비스트로</name><description>저녁 · 굴라시 (예약 필수)</description><Point><coordinates>19.05,47.5052,0</coordinates></Point></Placemark>
-<Placemark><name>12/16-9 20:15 버차니 광장 (국회의사당 야경 뷰)</name><description>트램 2번+도보로 숙소 쪽 · 강 건너 국회의사당 야경</description><Point><coordinates>19.039,47.5065,0</coordinates></Point></Placemark>
+<Placemark><name>12/16-7 17:15 세체니 다리</name><description>왕궁에서 내려와 세체니 다리 건너 페스트 쪽까지 산책 후 돌아오기 (약 40분)</description><Point><coordinates>19.0438,47.499,0</coordinates></Point></Placemark>
+<Placemark><name>12/16-8 18:30 데리네</name><description>저녁 (18:30 예약 완료) · 세체니 다리 부다 쪽 끝에서 도보 약 15분 또는 택시</description><Point><coordinates>19.03164,47.49724,0</coordinates></Point></Placemark>
+<Placemark><name>12/16-9 20:15 버차니 광장 (국회의사당 야경 뷰)</name><description>데리네에서 트램·택시 약 10분 또는 도보 약 20분 · 강 건너 국회의사당 야경</description><Point><coordinates>19.039,47.5065,0</coordinates></Point></Placemark>
 <Placemark><name>12/16-10 20:40 노보텔 부다페스트 다누베</name><description>체크인</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/17 국회의사당 · 대성당 · 온천 · 대성당 마켓</name><Style id="r1217"><LineStyle><color>ff7a3dc4</color><width>4</width></LineStyle></Style>
