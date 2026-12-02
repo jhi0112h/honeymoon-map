@@ -245,6 +245,15 @@
 {
 "city": "budapest",
 "d": "12/17",
+"time": "12:00",
+"k": "b-menza",
+"what": "멘자 점심",
+"st": "done",
+"note": "12:00 예약 완료 · 13:00엔 나와서 M1로 영웅 광장·세체니"
+},
+{
+"city": "budapest",
+"d": "12/17",
 "time": "13:20",
 "k": "b-szechenyi",
 "what": "세체니 온천 입장권",
