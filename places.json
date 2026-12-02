@@ -798,8 +798,34 @@
 "a": "카를교",
 "lat": 50.0857,
 "lng": 14.4144,
-"t": "카를교 뷰 파인다이닝 (Novotného lávka 9)",
+"t": "카를교 뷰 파인다이닝 (Novotného lávka 9) (12/12 예약 어려워 일정에서 제외)",
 "tip": "예약 시 '창가 카를교 뷰' 요청 + 허니문 메모. 스마트 캐주얼"
+},
+{
+"k": "cotto",
+"n": "코토크루도",
+"en": "CottoCrudo",
+"c": "food",
+"m": "저녁",
+"a": "카를교",
+"lat": 50.0866,
+"lng": 14.415,
+"t": "포시즌스 호텔 프라하 강변 모던 이탈리안 · 12/12 저녁 18:45 (예약 완료) · Veleslavínova 2a",
+"tip": "블타바 강변이라 창가석에서 강과 프라하 성 쪽이 보여요. 카를교까지 도보 약 3분. 남부 이탈리아 요리를 현대적으로 풀어낸 곳이라 메뉴는 현장 확인. 스마트 캐주얼",
+"links": [
+{
+"t": "포시즌스 다이닝 (공식)",
+"u": "https://www.fourseasons.com/prague/dining/"
+},
+{
+"t": "온라인 예약 (OpenTable)",
+"u": "https://www.opentable.com/r/cottocrudo-prague"
+},
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=CottoCrudo%20Four%20Seasons%20Prague"
+}
+]
 },
 {
 "k": "pinkas",
