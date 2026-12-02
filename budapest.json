@@ -421,8 +421,30 @@
 "a": "페스트 중심",
 "lat": 47.4962,
 "lng": 19.047,
-"t": "도나우 강 위 선상 레스토랑",
+"t": "도나우 강 위 선상 레스토랑 (12/19 예약 불가로 일정에서 제외)",
 "tip": "창가석에서 부다 왕궁·세체니 다리 뷰"
+},
+{
+"k": "b-kollazs",
+"n": "콜라주 브라세리",
+"en": "KOLLÁZS Brasserie & Bar",
+"c": "food",
+"m": "점심·저녁",
+"a": "페스트 중심",
+"lat": 47.4988,
+"lng": 19.0476,
+"t": "포시즌스 그레샴 팰리스 1층 브라세리 · 12/19 점심 12:30 (예약 완료) · 세체니 이슈트반 광장 5-6",
+"tip": "세체니 다리 페스트 쪽 끝 아르누보 건물, 부다 왕궁 뷰. 메뉴는 현장 확인 (치즈 퐁듀 체험 메뉴 1인 23,500포린트도 있음). 출국 당일이라 가볍게",
+"links": [
+{
+"t": "온라인 예약 (OpenTable)",
+"u": "https://www.opentable.com/r/kollazs-brasserie-and-bar-budapest"
+},
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=KOLL%C3%81ZS%20Brasserie%20Budapest"
+}
+]
 },
 {
 "k": "b-gerbeaud",
