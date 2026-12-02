@@ -245,20 +245,29 @@
 {
 "city": "budapest",
 "d": "12/17",
-"time": "14:15",
-"k": "b-szechenyi",
-"what": "세체니 온천 입장권",
-"st": "rec",
-"note": "온라인 구매 시 대기 줄 짧음 · 사물함/캐빈 선택"
+"time": "12:00",
+"k": "b-menza",
+"what": "멘자 점심",
+"st": "done",
+"note": "12:00 예약 완료 · 13:00엔 나와서 M1로 영웅 광장·세체니"
 },
 {
 "city": "budapest",
 "d": "12/17",
-"time": "18:45",
+"time": "13:20",
+"k": "b-szechenyi",
+"what": "세체니 온천 입장권",
+"st": "rec",
+"note": "온라인 구매 시 대기 줄 짧음 · 사물함/캐빈 선택 · 13:20 입장, 16:40쯤 퇴장"
+},
+{
+"city": "budapest",
+"d": "12/17",
+"time": "17:30",
 "k": "b-getto",
 "what": "게토 굴라시 저녁",
-"st": "rec",
-"note": "예약 추천"
+"st": "done",
+"note": "17:30 예약 완료"
 },
 {
 "city": "budapest",
@@ -291,10 +300,10 @@
 "city": "budapest",
 "d": "12/19",
 "time": "12:30",
-"k": "b-spoon",
-"what": "스푼 선상 레스토랑 점심",
-"st": "rec",
-"note": "창가석 요청"
+"k": "b-kollazs",
+"what": "KOLLÁZS 점심 (포시즌스 그레샴 팰리스)",
+"st": "done",
+"note": "12:30 예약 완료 (OpenTable) · 스푼 더 보트 예약 불가로 변경 · 창가석(왕궁 뷰)·허니문 메모"
 },
 {
 "city": "budapest",
