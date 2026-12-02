@@ -214,9 +214,13 @@ https://www.google.com/maps/search/?api=1&amp;query=Kolkovna%20Celnice%20Prague<
 팁: 양조장 펍 쪽에서 소량 생산 맥주 시음
 https://www.google.com/maps/search/?api=1&amp;query=U%20Medvidku%20Prague</description><styleUrl>#food</styleUrl><Point><coordinates>14.4196,50.0834,0</coordinates></Point></Placemark>
 <Placemark><name>믈리네츠</name><description>Mlynec restaurant Prague · 카를교 · 저녁
-카를교 뷰 파인다이닝 (Novotného lávka 9)
+카를교 뷰 파인다이닝 (Novotného lávka 9) (12/12 예약 어려워 일정에서 제외)
 팁: 예약 시 '창가 카를교 뷰' 요청 + 허니문 메모. 스마트 캐주얼
 https://www.google.com/maps/search/?api=1&amp;query=Mlynec%20restaurant%20Prague%20Prague</description><styleUrl>#food</styleUrl><Point><coordinates>14.4144,50.0857,0</coordinates></Point></Placemark>
+<Placemark><name>코토크루도</name><description>CottoCrudo · 카를교 · 저녁
+포시즌스 호텔 프라하 강변 모던 이탈리안 · 12/12 저녁 18:45 (예약 완료) · Veleslavínova 2a
+팁: 블타바 강변이라 창가석에서 강과 프라하 성 쪽이 보여요. 카를교까지 도보 약 3분. 남부 이탈리아 요리를 현대적으로 풀어낸 곳이라 메뉴는 현장 확인. 스마트 캐주얼
+https://www.google.com/maps/search/?api=1&amp;query=CottoCrudo%20Prague</description><styleUrl>#food</styleUrl><Point><coordinates>14.415,50.0866,0</coordinates></Point></Placemark>
 <Placemark><name>우 핀카수</name><description>U Pinkasu · 신시가 · 점심·저녁
 필스너 첫 판매 펍
 팁: 숙소에서 도보 8분
@@ -455,7 +459,7 @@ https://www.google.com/maps/search/?api=1&amp;query=Planetum%20Prague%20Planetar
 <Placemark><name>12/11-3 22:30 마에스트로 바이 아드레즈</name><description></description><Point><coordinates>14.4314,50.0821,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/12 프라하 성 · 말라스트라나 · 레스토랑 디너</name><Style id="r1212"><LineStyle><color>ffcd5f3a</color><width>4</width></LineStyle></Style>
-<Placemark><name>12/12 동선</name><styleUrl>#r1212</styleUrl><LineString><coordinates>14.4314,50.0821,0 14.3951,50.0836,0 14.3916,50.089,0 14.3893,50.0863,0 14.3985,50.0896,0 14.4005,50.0903,0 14.4005,50.0903,0 14.3996,50.0909,0 14.4037,50.092,0 14.402,50.0907,0 14.4062,50.0918,0 14.4108,50.0905,0 14.4033,50.0878,0 14.4113,50.0879,0 14.4072,50.0806,0 14.4067,50.0862,0 14.4086,50.085,0 14.4141,50.0755,0 14.4136,50.0811,0 14.4144,50.0857,0 14.4114,50.0865,0 14.4147,50.0846,0 14.4314,50.0821,0</coordinates></LineString></Placemark>
+<Placemark><name>12/12 동선</name><styleUrl>#r1212</styleUrl><LineString><coordinates>14.4314,50.0821,0 14.3951,50.0836,0 14.3916,50.089,0 14.3893,50.0863,0 14.3985,50.0896,0 14.4005,50.0903,0 14.4005,50.0903,0 14.3996,50.0909,0 14.4037,50.092,0 14.402,50.0907,0 14.4062,50.0918,0 14.4108,50.0905,0 14.4033,50.0878,0 14.4113,50.0879,0 14.4072,50.0806,0 14.4067,50.0862,0 14.4086,50.085,0 14.4141,50.0755,0 14.4136,50.0811,0 14.415,50.0866,0 14.4114,50.0865,0 14.4147,50.0846,0 14.4314,50.0821,0</coordinates></LineString></Placemark>
 <Placemark><name>12/12-1 09:00 마에스트로 바이 아드레즈</name><description>출발 · 트램 22번 (I. P. Pavlova) → Újezd, 약 20분</description><Point><coordinates>14.4314,50.0821,0</coordinates></Point></Placemark>
 <Placemark><name>12/12-2 09:20 페트르진 전망대</name><description>페트르진 푸니쿨라 탑승 (9:30 전후 한산, 1회 100코루나·PID 앱 90) · 창밖 말라스트라나 지붕 뷰</description><Point><coordinates>14.3951,50.0836,0</coordinates></Point></Placemark>
 <Placemark><name>12/12-3 09:35 로레타</name><description>언덕 위 산책로 따라 스트라호프 지나 로레타까지 도보 약 20분 · 10시 정각 종 연주</description><Point><coordinates>14.3916,50.089,0</coordinates></Point></Placemark>
@@ -474,10 +478,10 @@ https://www.google.com/maps/search/?api=1&amp;query=Planetum%20Prague%20Planetar
 <Placemark><name>12/12-16 16:35 존 레논 벽</name><description>사보이에서 도보 약 10분 · 존 레논 벽</description><Point><coordinates>14.4067,50.0862,0</coordinates></Point></Placemark>
 <Placemark><name>12/12-17 16:45 캄파 크리스마스 마켓</name><description>캄파 크리스마스 마켓 · 체르토프카 물레방아 (해 진 뒤 조명 켜진 시간)</description><Point><coordinates>14.4086,50.085,0</coordinates></Point></Placemark>
 <Placemark><name>12/12-18 17:25 댄싱 하우스</name><description>캄파에서 도보 약 18분 · 조명 켜진 외관 · 시간 되면 꼭대기 글래스 바</description><Point><coordinates>14.4141,50.0755,0</coordinates></Point></Placemark>
-<Placemark><name>12/12-19 18:05 국립극장</name><description>강변 산책 · 국립극장, 레기 다리에서 프라하 성 야경</description><Point><coordinates>14.4136,50.0811,0</coordinates></Point></Placemark>
-<Placemark><name>12/12-20 18:30 믈리네츠</name><description>저녁 · 카를교 뷰 레스토랑 믈리네츠 (창가석·허니문 메모)</description><Point><coordinates>14.4144,50.0857,0</coordinates></Point></Placemark>
-<Placemark><name>12/12-21 20:15 카를교</name><description>디너 후 카를교 야경 산책 (식당 바로 옆)</description><Point><coordinates>14.4114,50.0865,0</coordinates></Point></Placemark>
-<Placemark><name>12/12-22 20:45 헤밍웨이 바</name><description>2차 칵테일 (도보 3분)</description><Point><coordinates>14.4147,50.0846,0</coordinates></Point></Placemark>
+<Placemark><name>12/12-19 18:10 국립극장</name><description>강변 산책 · 국립극장, 레기 다리에서 프라하 성 야경 · 강변 따라 코토크루도까지 도보 약 13분</description><Point><coordinates>14.4136,50.0811,0</coordinates></Point></Placemark>
+<Placemark><name>12/12-20 18:45 코토크루도</name><description>저녁 (18:45 예약 완료) · 포시즌스 호텔 강변 이탈리안 코토크루도 (창가석·허니문 메모)</description><Point><coordinates>14.415,50.0866,0</coordinates></Point></Placemark>
+<Placemark><name>12/12-21 20:35 카를교</name><description>디너 후 카를교 야경 산책 (식당에서 도보 약 3분)</description><Point><coordinates>14.4114,50.0865,0</coordinates></Point></Placemark>
+<Placemark><name>12/12-22 21:05 헤밍웨이 바</name><description>2차 칵테일 (카를교에서 도보 약 6분)</description><Point><coordinates>14.4147,50.0846,0</coordinates></Point></Placemark>
 <Placemark><name>12/12-23 22:00 마에스트로 바이 아드레즈</name><description></description><Point><coordinates>14.4314,50.0821,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/13 IF 카페 · 리에그로비 사디 · 무하 박물관 → 빈</name><Style id="r1213"><LineStyle><color>ff7a9a2f</color><width>4</width></LineStyle></Style>
