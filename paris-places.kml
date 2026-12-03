@@ -117,8 +117,12 @@ https://www.google.com/maps/search/?api=1&amp;query=Bistrot%20Chez%20Remy%20Disn
 파크 입구 앞 식당·상점 거리 · 12/6 저녁
 팁: 버거·스테이크·테마 레스토랑이 모여 있음. 일요일 저녁은 붐비니 예약 또는 이른 방문. 2026년 12월 기준 애넷츠 다이너는 휴업(2027년 1분기 재개장), 바피아노는 리모델링, 레인포레스트 카페는 연말 폐업 예정
 https://www.google.com/maps/search/?api=1&amp;query=Disney%20Village%20Paris</description><styleUrl>#food</styleUrl><Point><coordinates>2.7861,48.8703,0</coordinates></Point></Placemark>
+<Placemark><name>헌터스 그릴</name><description>Hunter's Grill Disney Sequoia Lodge · 발 데 유럽 · 저녁
+디즈니 세쿼이아 로지 호텔 산장풍 뷔페 · 12/6 저녁 18:30
+팁: 겨울 한정 무제한 라클렛, 메이플 시럽 삼겹살, 송아지 버섯 볶음. 성인 약 45유로(음료 별도일 수 있음), 저녁 18:00~22:30. 디즈니랜드 파리 앱으로 예약. 파크·디즈니 빌리지에서 도보 약 15분. 대안: 케이프 코드(해산물 뷔페), 라 그랑주(텍스멕스 뷔페). 지도 핀은 대략적인 위치
+https://www.google.com/maps/search/?api=1&amp;query=Hunter%27s%20Grill%20Disney%20Sequoia%20Lodge%20Paris</description><styleUrl>#food</styleUrl><Point><coordinates>2.7917,48.8693,0</coordinates></Point></Placemark>
 <Placemark><name>더 스테이크하우스</name><description>The Steakhouse Disney Village · 발 데 유럽 · 저녁
-디즈니 빌리지 스테이크·그릴 레스토랑 · 12/6 저녁 19:45
+디즈니 빌리지 스테이크·그릴 레스토랑 (12/6 원하는 시간 예약 불가로 일정에서 제외)
 팁: 디즈니 빌리지에서 맛·분위기·가격 균형이 가장 좋다는 평. 디즈니랜드 파리 앱에서 예약. 대안: 브라세리 로잘리(프랑스 브라세리·해산물, 500석), 로열 펍(영국식 펍). 정확한 위치는 현장 안내 확인
 https://www.google.com/maps/search/?api=1&amp;query=The%20Steakhouse%20Disney%20Village%20Paris</description><styleUrl>#food</styleUrl><Point><coordinates>2.7855,48.8701,0</coordinates></Point></Placemark>
 </Folder>
@@ -153,16 +157,17 @@ https://www.google.com/maps/search/?api=1&amp;query=Bateaux%20Mouches%20Pont%20d
 <Placemark><name>12/5-3 20:15 발 데 유럽 쇼핑센터 식당가</name><description>저녁 · 숙소 근처 (시트 20:00~22:00 저녁)</description><Point><coordinates>2.782,48.8535,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/6 디즈니랜드 파리 · 라발레 빌리지</name><Style id="r126"><LineStyle><color>ff7a3dc4</color><width>4</width></LineStyle></Style>
-<Placemark><name>12/6 동선</name><styleUrl>#r126</styleUrl><LineString><coordinates>2.786,48.853,0 2.7758,48.8722,0 2.7834,48.8679,0 2.7797,48.8677,0 2.7758,48.8722,0 2.79,48.854,0 2.7855,48.8701,0 2.7758,48.8722,0 2.786,48.853,0</coordinates></LineString></Placemark>
-<Placemark><name>12/6-1 08:30 목시 파리 발 데 유럽</name><description>RER A 한 정거장(마른라발레-셰시) 또는 도보 20분</description><Point><coordinates>2.786,48.853,0</coordinates></Point></Placemark>
-<Placemark><name>12/6-2 09:00 디즈니랜드 파리 (디즈니랜드 파크)</name><description>오픈런: 피터팬 → 성·용의 동굴 → 앨리스의 미로 → 보트·스몰 월드 → 노틸러스호 (상세 일정 버튼 참고)</description><Point><coordinates>2.7758,48.8722,0</coordinates></Point></Placemark>
-<Placemark><name>12/6-3 13:00 파이브가이즈 디즈니 빌리지</name><description>점심 · 파이브가이즈 (파크 입구 앞 디즈니 빌리지, 도보 약 5분) · 예약 없이 주문</description><Point><coordinates>2.7834,48.8679,0</coordinates></Point></Placemark>
-<Placemark><name>12/6-4 14:15 디즈니 어드벤처 월드</name><description>라따뚜이 어드벤처 → 월드 오브 프로즌 아렌델 마을</description><Point><coordinates>2.7797,48.8677,0</coordinates></Point></Placemark>
-<Placemark><name>12/6-5 16:45 디즈니랜드 파리 (디즈니랜드 파크)</name><description>메인 스트리트 크리스마스 조명·퍼레이드 (시간은 앱 확인)</description><Point><coordinates>2.7758,48.8722,0</coordinates></Point></Placemark>
-<Placemark><name>12/6-6 17:45 라발레 빌리지 아울렛</name><description>라발레 빌리지 아울렛 (시트 일정) · 숙소 바로 옆</description><Point><coordinates>2.79,48.854,0</coordinates></Point></Placemark>
-<Placemark><name>12/6-7 19:45 더 스테이크하우스</name><description>저녁 · 디즈니 빌리지 더 스테이크하우스 (디즈니랜드 파리 앱으로 예약 추천) · 대안: 브라세리 로잘리(500석이라 예약 없이도 가능성 높음), 로열 펍</description><Point><coordinates>2.7855,48.8701,0</coordinates></Point></Placemark>
-<Placemark><name>12/6-8 21:00 디즈니랜드 파리 (디즈니랜드 파크)</name><description>성 야간 쇼 (폐장 시간 맞춰, 앱 확인)</description><Point><coordinates>2.7758,48.8722,0</coordinates></Point></Placemark>
-<Placemark><name>12/6-9 22:00 목시 파리 발 데 유럽</name><description>숙소 복귀</description><Point><coordinates>2.786,48.853,0</coordinates></Point></Placemark>
+<Placemark><name>12/6 동선</name><styleUrl>#r126</styleUrl><LineString><coordinates>2.786,48.853,0 2.79,48.854,0 2.786,48.853,0 2.7834,48.8679,0 2.7797,48.8677,0 2.7758,48.8722,0 2.7917,48.8693,0 2.7758,48.8722,0 2.7758,48.8722,0 2.786,48.853,0</coordinates></LineString></Placemark>
+<Placemark><name>12/6-1 09:30 목시 파리 발 데 유럽</name><description>아침 · 숙소 근처 (아울렛·발 데 유럽 쇼핑센터와 붙어 있음)</description><Point><coordinates>2.786,48.853,0</coordinates></Point></Placemark>
+<Placemark><name>12/6-2 10:00 라발레 빌리지 아울렛</name><description>라발레 빌리지 아울렛 (시트 일정) · 10:00 오픈 직후 한산 · 11:45까지</description><Point><coordinates>2.79,48.854,0</coordinates></Point></Placemark>
+<Placemark><name>12/6-3 11:45 목시 파리 발 데 유럽</name><description>쇼핑한 짐 숙소에 두기 → RER A 한 정거장(발 데 유럽 → 마른라발레-셰시)</description><Point><coordinates>2.786,48.853,0</coordinates></Point></Placemark>
+<Placemark><name>12/6-4 12:30 파이브가이즈 디즈니 빌리지</name><description>점심 · 파이브가이즈 (파크 입구 앞 디즈니 빌리지) · 예약 없이 주문</description><Point><coordinates>2.7834,48.8679,0</coordinates></Point></Placemark>
+<Placemark><name>12/6-5 13:30 디즈니 어드벤처 월드</name><description>라따뚜이 어드벤처 → 월드 오브 프로즌 아렌델 마을 (해 질 무렵 조명까지)</description><Point><coordinates>2.7797,48.8677,0</coordinates></Point></Placemark>
+<Placemark><name>12/6-6 16:15 디즈니랜드 파리 (디즈니랜드 파크)</name><description>성·용의 동굴 (걸어서 둘러보기) → 16:45 메인 스트리트 크리스마스 조명·퍼레이드 (시간은 앱 확인)</description><Point><coordinates>2.7758,48.8722,0</coordinates></Point></Placemark>
+<Placemark><name>12/6-7 18:30 헌터스 그릴</name><description>저녁 · 헌터스 그릴 뷔페 (겨울 한정 라클렛) · 디즈니랜드 파리 앱으로 예약 · 대안: 케이프 코드, 라 그랑주</description><Point><coordinates>2.7917,48.8693,0</coordinates></Point></Placemark>
+<Placemark><name>12/6-8 19:45 디즈니랜드 파리 (디즈니랜드 파크)</name><description>피터팬 → 스몰 월드 (밤엔 대기 짧은 편) · 시간 남으면 앨리스의 미로·노틸러스호 (상세 일정 버튼 참고)</description><Point><coordinates>2.7758,48.8722,0</coordinates></Point></Placemark>
+<Placemark><name>12/6-9 21:00 디즈니랜드 파리 (디즈니랜드 파크)</name><description>성 야간 쇼 (시간은 앱 확인)</description><Point><coordinates>2.7758,48.8722,0</coordinates></Point></Placemark>
+<Placemark><name>12/6-10 22:00 목시 파리 발 데 유럽</name><description>숙소 복귀 · RER A 한 정거장</description><Point><coordinates>2.786,48.853,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/7 루브르 · 오랑주리 · 바토무슈 · 튈르리 마켓</name><Style id="r127"><LineStyle><color>ffcd5f3a</color><width>4</width></LineStyle></Style>
 <Placemark><name>12/7 동선</name><styleUrl>#r127</styleUrl><LineString><coordinates>2.786,48.853,0 2.284,48.88,0 2.3284,48.865,0 2.3376,48.8606,0 2.3227,48.8638,0 2.3036,48.8687,0 2.306,48.864,0 2.3165,48.8672,0 2.3275,48.8635,0 2.284,48.88,0</coordinates></LineString></Placemark>

@@ -465,6 +465,32 @@
 "tip": "버거·스테이크·테마 레스토랑이 모여 있음. 일요일 저녁은 붐비니 예약 또는 이른 방문. 2026년 12월 기준 애넷츠 다이너는 휴업(2027년 1분기 재개장), 바피아노는 리모델링, 레인포레스트 카페는 연말 폐업 예정"
 },
 {
+"k": "p-hunters",
+"n": "헌터스 그릴",
+"en": "Hunter's Grill Disney Sequoia Lodge",
+"c": "food",
+"m": "저녁",
+"a": "발 데 유럽",
+"lat": 48.8693,
+"lng": 2.7917,
+"t": "디즈니 세쿼이아 로지 호텔 산장풍 뷔페 · 12/6 저녁 18:30",
+"tip": "겨울 한정 무제한 라클렛, 메이플 시럽 삼겹살, 송아지 버섯 볶음. 성인 약 45유로(음료 별도일 수 있음), 저녁 18:00~22:30. 디즈니랜드 파리 앱으로 예약. 파크·디즈니 빌리지에서 도보 약 15분. 대안: 케이프 코드(해산물 뷔페), 라 그랑주(텍스멕스 뷔페). 지도 핀은 대략적인 위치",
+"links": [
+{
+"t": "메뉴·후기 (Sortiraparis)",
+"u": "https://www.sortiraparis.com/en/where-to-eat-in-paris/restaurant/articles/357824-hunter-s-grill-at-disneyland-paris-s-sequoia-lodge-serves-up-an-american-chalet-style-dinner"
+},
+{
+"t": "디즈니 식당 예약",
+"u": "https://www.disneylandparis.com/en-gb/dining/#/online-bookings"
+},
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=Hunter%27s%20Grill%20Sequoia%20Lodge"
+}
+]
+},
+{
 "k": "p-steakhouse",
 "n": "더 스테이크하우스",
 "en": "The Steakhouse Disney Village",
@@ -473,7 +499,7 @@
 "a": "발 데 유럽",
 "lat": 48.8701,
 "lng": 2.7855,
-"t": "디즈니 빌리지 스테이크·그릴 레스토랑 · 12/6 저녁 19:45",
+"t": "디즈니 빌리지 스테이크·그릴 레스토랑 (12/6 원하는 시간 예약 불가로 일정에서 제외)",
 "tip": "디즈니 빌리지에서 맛·분위기·가격 균형이 가장 좋다는 평. 디즈니랜드 파리 앱에서 예약. 대안: 브라세리 로잘리(프랑스 브라세리·해산물, 500석), 로열 펍(영국식 펍). 정확한 위치는 현장 안내 확인",
 "links": [
 {
