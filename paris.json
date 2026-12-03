@@ -315,6 +315,19 @@
 "img": "img/p-entrecote.jpg"
 },
 {
+"k": "p-corona",
+"n": "르 그랑 코로나",
+"en": "Le Grand Corona",
+"c": "food",
+"m": "저녁",
+"a": "샹젤리제",
+"lat": 48.8645,
+"lng": 2.3015,
+"t": "알마 광장 에펠탑 뷰 브라스리 · 3 place de l'Alma",
+"tip": "12/7 18:00 예약 완료 (OpenTable) · 허니문·에펠탑 뷰·19:15까지 나가야 한다고 메모 · 바토무슈 선착장 바로 앞 · 1인 약 31~50유로",
+"w": "Le Grand Corona Paris"
+},
+{
 "k": "p-campana",
 "n": "카페 캄파나 (오르세 미술관)",
 "en": "Cafe Campana Musee d'Orsay",
