@@ -341,6 +341,19 @@
 "img": "img/p-chartier.jpg"
 },
 {
+"k": "p-popolare",
+"n": "피제리아 포포라레",
+"en": "Pizzeria Popolare",
+"c": "food",
+"m": "저녁",
+"a": "오페라",
+"lat": 48.8686,
+"lng": 2.3436,
+"t": "빅 마마 그룹의 나폴리 피자집 · 111 rue Réaumur",
+"tip": "12/8 18:45 예약 완료 (SevenRooms) · 테이블은 15분까지 잡아 둠, 인원 변경 불가 · 라파예트에서 도보 약 15분",
+"w": "Pizzeria Popolare Paris"
+},
+{
 "k": "p-painidees",
 "n": "뒤 팽 에 데 이데",
 "en": "Du Pain et des Idees",
