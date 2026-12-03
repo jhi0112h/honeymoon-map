@@ -93,6 +93,10 @@ https://www.google.com/maps/search/?api=1&amp;query=Val%20d%27Europe%20shopping%
 스테이크 프리트 단일 메뉴 · 바토무슈 선착장 도보 12분
 팁: 예약 안 받아서 오픈 시간(18:45 전후) 맞춰 줄 서기. 굽기만 고르면 되고 리필 한 번 더 나옴
 https://www.google.com/maps/search/?api=1&amp;query=Le%20Relais%20de%20l%27Entrecote%20Marbeuf%20Paris</description><styleUrl>#food</styleUrl><Point><coordinates>2.3036,48.8687,0</coordinates></Point></Placemark>
+<Placemark><name>르 그랑 코로나</name><description>Le Grand Corona · 샹젤리제 · 저녁
+알마 광장 에펠탑 뷰 브라스리 · 3 place de l'Alma
+팁: 12/7 18:00 예약 완료 (OpenTable) · 허니문·에펠탑 뷰·19:15까지 나가야 한다고 메모 · 바토무슈 선착장 바로 앞 · 1인 약 31~50유로
+https://www.google.com/maps/search/?api=1&amp;query=Le%20Grand%20Corona%20Paris</description><styleUrl>#food</styleUrl><Point><coordinates>2.3015,48.8645,0</coordinates></Point></Placemark>
 <Placemark><name>부용 샤르티에 (그랑 불바르)</name><description>Bouillon Chartier Grands Boulevards · 오페라 · 저녁
 1896년 문을 연 가성비 프랑스 식당
 팁: 예약 안 받아 줄 서지만 회전 빠름. 에스카르고·뵈프 부르기뇽. 라파예트에서 도보 10분
@@ -169,13 +173,13 @@ https://www.google.com/maps/search/?api=1&amp;query=Bateaux%20Mouches%20Pont%20d
 <Placemark><name>12/6-9 22:00 목시 파리 발 데 유럽</name><description>숙소 복귀</description><Point><coordinates>2.786,48.853,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/7 루브르 · 오랑주리 · 바토무슈 · 튈르리 마켓</name><Style id="r127"><LineStyle><color>ffcd5f3a</color><width>4</width></LineStyle></Style>
-<Placemark><name>12/7 동선</name><styleUrl>#r127</styleUrl><LineString><coordinates>2.786,48.853,0 2.284,48.88,0 2.3284,48.865,0 2.3376,48.8606,0 2.3227,48.8638,0 2.3036,48.8687,0 2.306,48.864,0 2.3165,48.8672,0 2.3275,48.8635,0 2.284,48.88,0</coordinates></LineString></Placemark>
+<Placemark><name>12/7 동선</name><styleUrl>#r127</styleUrl><LineString><coordinates>2.786,48.853,0 2.284,48.88,0 2.3284,48.865,0 2.3376,48.8606,0 2.3227,48.8638,0 2.3015,48.8645,0 2.306,48.864,0 2.3165,48.8672,0 2.3275,48.8635,0 2.284,48.88,0</coordinates></LineString></Placemark>
 <Placemark><name>12/7-1 08:00 목시 파리 발 데 유럽</name><description>우버 예약(Comfort급, 요금 확정)으로 하얏트 이동 · 출근 시간이라 약 1시간 20분</description><Point><coordinates>2.786,48.853,0</coordinates></Point></Placemark>
 <Placemark><name>12/7-2 10:00 하얏트 리젠시 파리 에투알</name><description>짐 맡기기 → 지하철 1호선 포르트 마요역 → 튈르리역 (갈아타기 없이 7정거장, 약 20분)</description><Point><coordinates>2.284,48.88,0</coordinates></Point></Placemark>
 <Placemark><name>12/7-3 10:45 안젤리나</name><description>브런치 + 몽블랑 (시트 추천) · 튈르리역에서 도보 1분 · 루브르까지 도보 5분</description><Point><coordinates>2.3284,48.865,0</coordinates></Point></Placemark>
 <Placemark><name>12/7-4 12:00 루브르 박물관</name><description>12:00~15:00 (티켓 예약 완료)</description><Point><coordinates>2.3376,48.8606,0</coordinates></Point></Placemark>
 <Placemark><name>12/7-5 15:00 오랑주리 미술관</name><description>15:00~18:00 (티켓 예약 완료)</description><Point><coordinates>2.3227,48.8638,0</coordinates></Point></Placemark>
-<Placemark><name>12/7-6 18:00 를레 드 랑트르코트 (마르뵈프)</name><description>저녁 · 스테이크 프리트 (예약 불가, 오픈 맞춰 줄 서기) · 선착장까지 도보 12분</description><Point><coordinates>2.3036,48.8687,0</coordinates></Point></Placemark>
+<Placemark><name>12/7-6 18:00 르 그랑 코로나</name><description>저녁 · 르 그랑 코로나 18:00 예약 완료 (랑트르코트 예약 불가로 변경) · 19:15 나와서 선착장까지 도보 약 3분</description><Point><coordinates>2.3015,48.8645,0</coordinates></Point></Placemark>
 <Placemark><name>12/7-7 19:30 바토무슈 선착장</name><description>바토무슈 탑승 19:30~21:00</description><Point><coordinates>2.306,48.864,0</coordinates></Point></Placemark>
 <Placemark><name>12/7-8 21:00 샹젤리제 크리스마스 마켓</name><description>10년 만의 샹젤리제 마켓 (월요일 22시 종료) · 선착장에서 콩코르드 방향</description><Point><coordinates>2.3165,48.8672,0</coordinates></Point></Placemark>
 <Placemark><name>12/7-9 21:40 튈르리 크리스마스 마켓</name><description>콩코르드 광장 건너 튈르리 마켓 (시트 일정)</description><Point><coordinates>2.3275,48.8635,0</coordinates></Point></Placemark>
