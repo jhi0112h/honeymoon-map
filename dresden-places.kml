@@ -146,7 +146,7 @@ https://www.google.com/maps/search/?api=1&amp;query=Koenigsufer%20Dresden%20Dres
 <Placemark><name>12/11 동선</name><styleUrl>#r1211</styleUrl><LineString><coordinates>13.7318,51.04,0 13.7365,51.045,0 13.7412,51.049,0 13.7389,51.0497,0 13.7416,51.0519,0 13.7423,51.0514,0 13.7395,51.053,0 13.7435,51.0532,0 13.74,51.0553,0 13.7445,51.0568,0 13.736,51.0535,0 13.7351,51.0543,0 13.7337,51.053,0 13.739,51.0527,0 13.7376,51.0495,0 13.7389,51.0497,0 13.7318,51.04,0</coordinates></LineString></Placemark>
 <Placemark><name>12/11-1 12:55 드레스덴 중앙역</name><description>도착 (10:45 프라하 출발)</description><Point><coordinates>13.7318,51.04,0</coordinates></Point></Placemark>
 <Placemark><name>12/11-2 13:00 프라거 슈트라세</name><description>보행자 거리 따라 구시가로 10분</description><Point><coordinates>13.7365,51.045,0</coordinates></Point></Placemark>
-<Placemark><name>12/11-3 13:15 겐제디프</name><description>점심 · 작센 전통 요리 (저녁엔 붐벼서 점심에) · 대안 (근처): 드레스덴 1900 · 쿠처셴케 · 안나 임 슐로스</description><Point><coordinates>13.7412,51.049,0</coordinates></Point></Placemark>
+<Placemark><name>12/11-3 13:15 겐제디프</name><description>점심 · 작센 전통 요리 · 예약 못 함 → 예약 없이 (금요일 점심은 저녁보다 한산) · 줄 길면 대안 (근처): 드레스덴 1900 · 쿠처셴케 · 안나 임 슐로스</description><Point><coordinates>13.7412,51.049,0</coordinates></Point></Placemark>
 <Placemark><name>12/11-4 14:15 슈트리첼마르크트</name><description>낮의 슈트리첼마르크트 한 바퀴, 머그컵·피라미드 구경</description><Point><coordinates>13.7389,51.0497,0</coordinates></Point></Placemark>
 <Placemark><name>12/11-5 14:45 프라우엔 교회 (성모 교회)</name><description>프라우엔 교회 내부 (무료)</description><Point><coordinates>13.7416,51.0519,0</coordinates></Point></Placemark>
 <Placemark><name>12/11-6 15:05 노이마르크트 어드벤트 마켓</name><description>교회 배경 마켓 사진</description><Point><coordinates>13.7423,51.0514,0</coordinates></Point></Placemark>
