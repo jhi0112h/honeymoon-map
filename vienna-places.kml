@@ -149,7 +149,7 @@ https://www.google.com/maps/search/?api=1&amp;query=Bitzinger%20Wurstelstand%20A
 https://www.google.com/maps/search/?api=1&amp;query=Caf%C3%A9%20Drechsler%20Vienna</description><styleUrl>#cafe</styleUrl><Point><coordinates>16.3624,48.1985,0</coordinates></Point></Placemark>
 <Placemark><name>카페 자허</name><description>Cafe Sacher Wien · 링 도로
 원조 자허토르테 (시트)
-팁: 줄이 길어 오픈 직후나 늦은 오후. 포장 전용 매장은 줄이 짧음
+팁: 온라인 예약 불가(12월 중순은 만석) · 예약 없이 줄서기, 오후 30~40분 · 포장 전용 매장(케른트너 거리)은 줄이 짧음 · 대안: 카페 모차르트(바로 뒤편)
 https://www.google.com/maps/search/?api=1&amp;query=Cafe%20Sacher%20Wien%20Vienna</description><styleUrl>#cafe</styleUrl><Point><coordinates>16.3699,48.2039,0</coordinates></Point></Placemark>
 <Placemark><name>데멜</name><description>Demel Vienna · 구시가 (호프부르크)
 왕실 납품 제과점
@@ -231,7 +231,7 @@ https://www.google.com/maps/search/?api=1&amp;query=Krampuslauf%20Baden%20bei%20
 <Placemark><name>12/15-5 12:30 프라이라움 (곰인형 크리스마스 포토스팟)</name><description>곰인형 크리스마스 포토스팟 (지하철 U4→U6 베스트반호프역, 도보 5분)</description><Point><coordinates>16.3428,48.196,0</coordinates></Point></Placemark>
 <Placemark><name>12/15-6 13:15 나슈마르크트</name><description>마리아힐퍼 거리 따라 걷거나 U3로 이동 · 시장 노점에서 늦은 점심 · 대안 (근처): 네니 암 나슈마르크트 · 우마르 피시 · 카페 드레슐러</description><Point><coordinates>16.3634,48.1987,0</coordinates></Point></Placemark>
 <Placemark><name>12/15-7 14:30 오스트리아 국립도서관 대회당</name><description>국립도서관 대회당 (화요일 개관)</description><Point><coordinates>16.3667,48.2061,0</coordinates></Point></Placemark>
-<Placemark><name>12/15-8 15:45 카페 자허</name><description>원조 자허토르테 (시트)</description><Point><coordinates>16.3699,48.2039,0</coordinates></Point></Placemark>
+<Placemark><name>12/15-8 15:45 카페 자허</name><description>원조 자허토르테 (시트) · 온라인 예약 불가(12/4 확인) → 예약 없이 줄서기, 오후라 30~40분 예상 · 줄 길면 케른트너 거리 자허 매장에서 포장 또는 뒤편 카페 모차르트</description><Point><coordinates>16.3699,48.2039,0</coordinates></Point></Placemark>
 <Placemark><name>12/15-9 17:15 훈데르트바서 하우스</name><description>트램으로 이동 · 알록달록 외관</description><Point><coordinates>16.394,48.2073,0</coordinates></Point></Placemark>
 <Placemark><name>12/15-10 19:00 잘름 브로이</name><description>저녁 · 하우스 맥주 + 립 (예약 추천) · 훈데르트바서 하우스에서 약 1.5km, 트램 또는 도보 25분</description><Point><coordinates>16.38086,48.19667,0</coordinates></Point></Placemark>
 <Placemark><name>12/15-11 21:00 아디나 아파트먼트 호텔 비엔나 벨베데레</name><description>잘름 브로이에서 트램 또는 도보 약 25분 (구글 지도 대중교통 확인), 늦으면 택시</description><Point><coordinates>16.379,48.183,0</coordinates></Point></Placemark>
