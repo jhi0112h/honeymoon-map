@@ -16,9 +16,13 @@ https://www.google.com/maps/search/?api=1&amp;query=Hotel%20Maestro%20by%20Adrez
 팁: 시내는 AE 버스(공항 익스프레스)로 중앙역까지 약 35분, 표는 버스에서 카드로 결제 · 짐이 많거나 늦으면 공항 공식 택시 승강장 또는 볼트 앱 (시내까지 약 30분)
 https://www.google.com/maps/search/?api=1&amp;query=V%C3%A1clav%20Havel%20Airport%20Prague%20Prague</description><styleUrl>#hotel</styleUrl><Point><coordinates>14.26,50.1008,0</coordinates></Point></Placemark>
 <Placemark><name>프라하 중앙역</name><description>Praha hlavní nádraží · 신시가
-12/9 공항버스(AE) 도착 · 12/13 12:36 빈행 기차 출발
-팁: 숙소에서 도보 약 10분 · 출발 플랫폼은 15~20분 전에 전광판에 뜸 · 역 안 빵집·편의점에서 기차 점심 사기 좋음
+12/9 공항버스(AE) 도착 · 12/11 10:45 드레스덴행 플릭스버스 · 12/13 12:36 빈행 기차 출발
+팁: 숙소에서 도보 약 10분 · 출발 플랫폼은 15~20분 전에 전광판에 뜸 · 역 안 빵집·편의점에서 기차 점심 사기 좋음 · 플릭스버스 정류장은 공사로 역 서쪽 오플레탈로바 거리(Opletalova)로 옮겨짐 (2026/8/3부터)
 https://www.google.com/maps/search/?api=1&amp;query=Praha%20hlavn%C3%AD%20n%C3%A1dra%C5%BE%C3%AD%20Prague</description><styleUrl>#hotel</styleUrl><Point><coordinates>14.4353,50.0831,0</coordinates></Point></Placemark>
+<Placemark><name>플로렌츠 버스터미널</name><description>Praha ÚAN Florenc · 신시가 북동쪽
+12/11 21:40 드레스덴발 플릭스버스 도착
+팁: 숙소까지 도보 약 15분, 또는 지하철 C선 플로렌츠역 → 흘라브니 나드라지역 한 정거장 · 밤이라 피곤하면 볼트 택시
+https://www.google.com/maps/search/?api=1&amp;query=Praha%20%C3%9AAN%20Florenc%20Prague</description><styleUrl>#hotel</styleUrl><Point><coordinates>14.4398,50.0897,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>크리스마스 마켓</name>
 <Placemark><name>구시가 광장 크리스마스 마켓</name><description>Old Town Square Christmas Market · 구시가
@@ -487,10 +491,12 @@ https://www.google.com/maps/search/?api=1&amp;query=Planetum%20Prague%20Planetar
 <Placemark><name>12/10-20 21:30 마에스트로 바이 아드레즈</name><description>도보 25분 또는 택시</description><Point><coordinates>14.4314,50.0821,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/11 드레스덴 당일치기</name><Style id="r1211"><LineStyle><color>ff96877c</color><width>4</width></LineStyle></Style>
-<Placemark><name>12/11 동선</name><styleUrl>#r1211</styleUrl><LineString><coordinates>14.4314,50.0821,0 14.431,50.0817,0 14.4314,50.0821,0</coordinates></LineString></Placemark>
-<Placemark><name>12/11-1 10:15 마에스트로 바이 아드레즈</name><description>10:45 드레스덴행 출발 · 버스가 2시간이라 커피·빵 테이크아웃해서 출발 (지도의 드레스덴 탭에 상세 동선)</description><Point><coordinates>14.4314,50.0821,0</coordinates></Point></Placemark>
-<Placemark><name>12/11-2 22:15 브레도프스키 드부르</name><description>드레스덴 19:50 버스는 약 21:55 프라하 도착 (버스 티켓에서 도착 시간 확인) · 출출하면 숙소 옆 늦은 식사 (선택, 마감 시간 확인)</description><Point><coordinates>14.431,50.0817,0</coordinates></Point></Placemark>
-<Placemark><name>12/11-3 23:00 마에스트로 바이 아드레즈</name><description></description><Point><coordinates>14.4314,50.0821,0</coordinates></Point></Placemark>
+<Placemark><name>12/11 동선</name><styleUrl>#r1211</styleUrl><LineString><coordinates>14.4314,50.0821,0 14.4353,50.0831,0 14.4398,50.0897,0 14.431,50.0817,0 14.4314,50.0821,0</coordinates></LineString></Placemark>
+<Placemark><name>12/11-1 10:15 마에스트로 바이 아드레즈</name><description>출발 · 버스가 2시간이라 커피·빵 테이크아웃 · 중앙역 앞 버스 정류장까지 도보 약 10분</description><Point><coordinates>14.4314,50.0821,0</coordinates></Point></Placemark>
+<Placemark><name>12/11-2 10:30 프라하 중앙역</name><description>10:45 드레스덴행 플릭스버스 (좌석 1A·1B, 12:55 도착) · 정류장은 공사로 역 서쪽 오플레탈로바 거리 · 15분 전 도착 · 드레스덴 탭에 이어짐</description><Point><coordinates>14.4353,50.0831,0</coordinates></Point></Placemark>
+<Placemark><name>12/11-3 21:40 플로렌츠 버스터미널</name><description>드레스덴발 플릭스버스 도착 · 숙소 쪽으로 도보 약 15분 또는 지하철 C선 한 정거장</description><Point><coordinates>14.4398,50.0897,0</coordinates></Point></Placemark>
+<Placemark><name>12/11-4 22:00 브레도프스키 드부르</name><description>출출하면 숙소 옆 늦은 식사 (선택, 마감 시간 확인)</description><Point><coordinates>14.431,50.0817,0</coordinates></Point></Placemark>
+<Placemark><name>12/11-5 22:45 마에스트로 바이 아드레즈</name><description></description><Point><coordinates>14.4314,50.0821,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/12 프라하 성 · 말라스트라나 · 레스토랑 디너</name><Style id="r1212"><LineStyle><color>ffcd5f3a</color><width>4</width></LineStyle></Style>
 <Placemark><name>12/12 동선</name><styleUrl>#r1212</styleUrl><LineString><coordinates>14.4314,50.0821,0 14.3951,50.0836,0 14.3916,50.089,0 14.3893,50.0863,0 14.3985,50.0896,0 14.4005,50.0903,0 14.4005,50.0903,0 14.3996,50.0909,0 14.4037,50.092,0 14.402,50.0907,0 14.4062,50.0918,0 14.4108,50.0905,0 14.4033,50.0878,0 14.4113,50.0879,0 14.4072,50.0806,0 14.4067,50.0862,0 14.4086,50.085,0 14.4141,50.0755,0 14.4136,50.0811,0 14.415,50.0866,0 14.4114,50.0865,0 14.4147,50.0846,0 14.4314,50.0821,0</coordinates></LineString></Placemark>
