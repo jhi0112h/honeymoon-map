@@ -91,8 +91,20 @@ https://www.google.com/maps/search/?api=1&amp;query=Disney%20Adventure%20World%2
 <Folder><name>식당</name>
 <Placemark><name>발 데 유럽 쇼핑센터 식당가</name><description>Val d'Europe shopping centre · 발 데 유럽 · 저녁
 12/5 저녁 · 숙소 근처 (시트에 식당 미정)
-팁: 도착일 밤이라 멀리 가지 않고 숙소 근처에서. 쇼핑센터 식당은 일찍 닫는 곳이 있어 20시 전후 도착 시 영업시간 확인
+팁: 도착일 밤이라 멀리 가지 않고 숙소 근처에서. 쇼핑센터 식당은 일찍 닫는 곳이 있어 20시 전후 도착 시 영업시간 확인 · 대안 (근처): 원더우즈 (에페메라) · 퍼 14 · 비스트로 51 (목시 호텔)
 https://www.google.com/maps/search/?api=1&amp;query=Val%20d%27Europe%20shopping%20centre%20Paris</description><styleUrl>#food</styleUrl><Point><coordinates>2.782,48.8535,0</coordinates></Point></Placemark>
+<Placemark><name>원더우즈 (에페메라)</name><description>Wonderwoods by Ephemera · 발 데 유럽
+12/5 저녁 발 데 유럽 쇼핑센터 식당가 대안 · 목시 호텔에서 도보 약 6분
+팁: 식당가 영업이 끝났거나 붐비면 대안. 마법의 숲 콘셉트 몰입형 프렌치 비스트로 · 트러플 포카치아·부라타·콩테 리조토 · 허니문 첫날 저녁 분위기 · 영업 토 18:30–22:45 · 온라인 예약(SevenRooms) · 크리스마스 시즌이라 예약 권장, 워크인도 가능 · €30–45 · 주소 1 Rue de l'Hymne à la Joie, 77700 Serris
+https://www.google.com/maps/search/?api=1&amp;query=Wonderwoods%20by%20Ephemera%20Paris</description><styleUrl>#food</styleUrl><Point><coordinates>2.7749,48.8542,0</coordinates></Point></Placemark>
+<Placemark><name>퍼 14</name><description>Phở 14 Val d'Europe · 발 데 유럽
+12/5 저녁 발 데 유럽 쇼핑센터 식당가 대안 · 목시 호텔에서 도보 약 4분
+팁: 식당가 영업이 끝났거나 붐비면 대안. 베트남 쌀국수·반꾸온 · 비행 후 따뜻한 국물로 빠르게 · 영업 토 11:00–22:30 (공식 확인 못 함) · 예약 없이 입장 · 전화 +33 1 60 43 49 65 · €12–20 · 주소 8 Rue d'Ariane, 77700 Chessy
+https://www.google.com/maps/search/?api=1&amp;query=Ph%E1%BB%9F%2014%20Val%20d%27Europe%20Paris</description><styleUrl>#food</styleUrl><Point><coordinates>2.7725,48.8567,0</coordinates></Point></Placemark>
+<Placemark><name>비스트로 51 (목시 호텔)</name><description>Bistrot 51 · 발 데 유럽
+12/5 저녁 발 데 유럽 쇼핑센터 식당가 대안 · 목시 호텔 1층
+팁: 식당가 영업이 끝났거나 붐비면 대안. 호텔 안 비스트로노미 · 가볍게 재해석한 프렌치 클래식 · 밖에 나가기 싫을 때 · 영업 토 19:00–22:00 · 전화·호텔 프런트 +33 1 73 08 98 65 · 투숙객이라 워크인 현실적 · €25–40 · 주소 2 Avenue de l'Europe, 77144 Montévrain
+https://www.google.com/maps/search/?api=1&amp;query=Bistrot%2051%20Paris</description><styleUrl>#food</styleUrl><Point><coordinates>2.7694,48.8554,0</coordinates></Point></Placemark>
 <Placemark><name>를레 드 랑트르코트 (마르뵈프)</name><description>Le Relais de l'Entrecote Marbeuf · 샹젤리제 · 저녁
 스테이크 프리트 단일 메뉴 · 바토무슈 선착장 도보 12분
 팁: 예약 안 받아서 오픈 시간(18:45 전후) 맞춰 줄 서기. 굽기만 고르면 되고 리필 한 번 더 나옴
@@ -101,6 +113,14 @@ https://www.google.com/maps/search/?api=1&amp;query=Le%20Relais%20de%20l%27Entre
 알마 광장 에펠탑 뷰 브라스리 · 3 place de l'Alma
 팁: 12/7 18:00 예약 완료 (OpenTable) · 허니문·에펠탑 뷰·19:15까지 나가야 한다고 메모 · 바토무슈 선착장 바로 앞 · 1인 약 31~50유로
 https://www.google.com/maps/search/?api=1&amp;query=Le%20Grand%20Corona%20Paris</description><styleUrl>#food</styleUrl><Point><coordinates>2.3015,48.8645,0</coordinates></Point></Placemark>
+<Placemark><name>오르세 미술관 레스토랑</name><description>Le Restaurant du Musée d'Orsay · 중심가
+12/8 점심 카페 캄파나 (오르세 미술관) 대안 · 오르세 미술관 안 2층
+팁: 캄파나 줄이 길면 (오르세 식당은 예약 안 받음) 대안. 1900년 호텔 연회장의 금빛 천장·샹들리에 아래 프렌치 점심 · 영업 화 11:45–17:30 · 점심 주문 14:30까지, 15시부터 티룸 · 개인 예약 불가 · 입장권 필요 · 14:00 입장 직후 바로 가야 점심 마감에 맞음 · €30–50 · 주소 Musée d'Orsay 2층, 75007 Paris
+https://www.google.com/maps/search/?api=1&amp;query=Le%20Restaurant%20du%20Mus%C3%A9e%20d%27Orsay%20Paris</description><styleUrl>#food</styleUrl><Point><coordinates>2.3264,48.86,0</coordinates></Point></Placemark>
+<Placemark><name>레 장티케르</name><description>Les Antiquaires · 중심가
+12/8 점심 카페 캄파나 (오르세 미술관) 대안 · 오르세 입구에서 도보 약 3분
+팁: 캄파나 줄이 길면 (오르세 식당은 예약 안 받음) 대안. 클래식 파리 비스트로 · 뵈프 부르기뇽·타르타르·에스카르고 · 주방 연속 영업이라 늦은 점심 가능 · 영업 화 07:00–02:00 (주방 11:00–23:30) · 전화 +33 1 42 61 08 36 · 워크인 현실적 · €30–50 · 주소 13 Rue du Bac, 75007 Paris
+https://www.google.com/maps/search/?api=1&amp;query=Les%20Antiquaires%20Paris</description><styleUrl>#food</styleUrl><Point><coordinates>2.3287,48.8586,0</coordinates></Point></Placemark>
 <Placemark><name>부용 샤르티에 (그랑 불바르)</name><description>Bouillon Chartier Grands Boulevards · 오페라 · 저녁
 1896년 문을 연 가성비 프랑스 식당
 팁: 예약 안 받아 줄 서지만 회전 빠름. 에스카르고·뵈프 부르기뇽. 라파예트에서 도보 10분
@@ -127,8 +147,20 @@ https://www.google.com/maps/search/?api=1&amp;query=Five%20Guys%20Disney%20Villa
 https://www.google.com/maps/search/?api=1&amp;query=Bistrot%20Chez%20Remy%20Disneyland%20Paris%20Paris</description><styleUrl>#food</styleUrl><Point><coordinates>2.7808,48.8669,0</coordinates></Point></Placemark>
 <Placemark><name>디즈니 빌리지</name><description>Disney Village · 발 데 유럽 · 저녁
 파크 입구 앞 식당·상점 거리 · 12/6 저녁
-팁: 버거·스테이크·테마 레스토랑이 모여 있음. 일요일 저녁은 붐비니 예약 또는 이른 방문. 2026년 12월 기준 애넷츠 다이너는 휴업(2027년 1분기 재개장), 바피아노는 리모델링, 레인포레스트 카페는 연말 폐업 예정
+팁: 버거·스테이크·테마 레스토랑이 모여 있음. 일요일 저녁은 붐비니 예약 또는 이른 방문. 2026년 12월 기준 애넷츠 다이너는 휴업(2027년 1분기 재개장), 바피아노는 리모델링, 레인포레스트 카페는 연말 폐업 예정 · 대안 (근처): 브라세리 로잘리 · 더 로열 펍 · 카사 줄리아
 https://www.google.com/maps/search/?api=1&amp;query=Disney%20Village%20Paris</description><styleUrl>#food</styleUrl><Point><coordinates>2.7861,48.8703,0</coordinates></Point></Placemark>
+<Placemark><name>브라세리 로잘리</name><description>Brasserie Rosalie · 발 데 유럽
+12/6 저녁 디즈니 빌리지 대안 · 디즈니 빌리지 안 (호수 쪽, 옛 카페 미키 자리)
+팁: 일요일 저녁 디즈니 빌리지가 붐비면 대안. 500석 프렌치 브라세리 · 양파 수프·홍합·굴·에스카르고 · 영업 일 08:00–23:00 · 온라인 예약(Zenchef, brasserierosalie.com) · 전화 01 77 37 89 14 · 일요일 저녁 예약 권장 · €30–50 · 주소 Disney Village, 77700 Chessy
+https://www.google.com/maps/search/?api=1&amp;query=Brasserie%20Rosalie%20Paris</description><styleUrl>#food</styleUrl><Point><coordinates>2.7861,48.8693,0</coordinates></Point></Placemark>
+<Placemark><name>더 로열 펍</name><description>The Royal Pub · 발 데 유럽
+12/6 저녁 디즈니 빌리지 대안 · 디즈니 빌리지 안 (옛 킹 루트비히 캐슬 자리)
+팁: 일요일 저녁 디즈니 빌리지가 붐비면 대안. 영국 펍 · 피시앤칩스·버거 · 캐주얼하게 빨리 · 영업 대략 11:30–23:00 (일요일 공식 미확인) · 전화 +33 1 60 42 71 80 · 워크인 후기 많음 · €20–35 · 주소 Place des Passagers du Vent, Disney Village, 77700 Chessy
+https://www.google.com/maps/search/?api=1&amp;query=The%20Royal%20Pub%20Paris</description><styleUrl>#food</styleUrl><Point><coordinates>2.7841,48.8691,0</coordinates></Point></Placemark>
+<Placemark><name>카사 줄리아</name><description>Casa Giulia · 발 데 유럽
+12/6 저녁 디즈니 빌리지 대안 · 디즈니 빌리지 입구 (옛 플래닛 할리우드 자리)
+팁: 일요일 저녁 디즈니 빌리지가 붐비면 대안. 2026/12/1 개업 2층 이탈리안 · 부라타·트러플 피자·티라미수 · 옆 Giulia Express 조각 피자 포장 · 영업 일요일 시간 공식 미확인 · 디즈니랜드 파리 앱/식당 사이트 예약 안내 (시스템 미확인) · 막 열어 매우 붐빌 듯 · €25–45 · 주소 2 Avenue Paul Séramy, 77700 Chessy
+https://www.google.com/maps/search/?api=1&amp;query=Casa%20Giulia%20Paris</description><styleUrl>#food</styleUrl><Point><coordinates>2.7826,48.8684,0</coordinates></Point></Placemark>
 <Placemark><name>더 스테이크하우스</name><description>The Steakhouse Disney Village · 발 데 유럽 · 저녁
 디즈니 빌리지 스테이크·그릴 레스토랑 · 12/6 저녁 19:45
 팁: 디즈니 빌리지에서 맛·분위기·가격 균형이 가장 좋다는 평. 디즈니랜드 파리 앱에서 예약. 대안: 브라세리 로잘리(프랑스 브라세리·해산물, 500석), 로열 펍(영국식 펍). 정확한 위치는 현장 안내 확인
@@ -137,12 +169,28 @@ https://www.google.com/maps/search/?api=1&amp;query=The%20Steakhouse%20Disney%20
 <Folder><name>카페</name>
 <Placemark><name>안젤리나</name><description>Angelina Paris Rivoli · 중심가
 시트 추천 · 몽블랑 맛집
-팁: 시트 추천 메모: 몽블랑 맛집. 튈르리 정원 맞은편이라 12/7 루브르·오랑주리 동선과 가까움
+팁: 시트 추천 메모: 몽블랑 맛집. 튈르리 정원 맞은편이라 12/7 루브르·오랑주리 동선과 가까움 · 대안 (근처): 르 카페 마를리 · 르 느무르 · 카페 베를레
 https://www.google.com/maps/search/?api=1&amp;query=Angelina%20Paris%20Rivoli%20Paris</description><styleUrl>#cafe</styleUrl><Point><coordinates>2.3284,48.865,0</coordinates></Point></Placemark>
+<Placemark><name>르 카페 마를리</name><description>Le Café Marly · 중심가
+12/7 브런치 안젤리나 대안 · 안젤리나에서 도보 약 9분 · 루브르 피라미드 바로 앞
+팁: 안젤리나 대기 줄이 길면 (리볼리점은 예약 안 받음) 대안. 루브르 회랑 아래 코스테스 카페 · 아침·올데이 메뉴 · 피라미드 뷰 테라스 · 영업 월 08:00–02:00 · 공식 사이트 온라인 예약 · 전화 +33 1 49 26 06 60 · €25–45 · 주소 93 Rue de Rivoli, 75001 Paris
+https://www.google.com/maps/search/?api=1&amp;query=Le%20Caf%C3%A9%20Marly%20Paris</description><styleUrl>#cafe</styleUrl><Point><coordinates>2.3359,48.8616,0</coordinates></Point></Placemark>
+<Placemark><name>르 느무르</name><description>Le Nemours · 중심가
+12/7 브런치 안젤리나 대안 · 안젤리나에서 도보 약 8분 · 루브르까지 3분
+팁: 안젤리나 대기 줄이 길면 (리볼리점은 예약 안 받음) 대안. 팔레 루아얄 앞 클래식 파리 카페 · 크루아상·타르틴·크로크무슈 · 영업 월 07:00–자정 무렵 · 예약 없이 입장 · 회전 빠름 · €15–30 · 주소 2 Place Colette, 75001 Paris
+https://www.google.com/maps/search/?api=1&amp;query=Le%20Nemours%20Paris</description><styleUrl>#cafe</styleUrl><Point><coordinates>2.3365,48.8631,0</coordinates></Point></Placemark>
+<Placemark><name>카페 베를레</name><description>Café Verlet · 중심가
+12/7 브런치 안젤리나 대안 · 안젤리나에서 도보 약 5분
+팁: 안젤리나 대기 줄이 길면 (리볼리점은 예약 안 받음) 대안. 1880년 로스터리 카페 · 직접 볶은 커피 + 와플·프렌치토스트 · 영업 월 10:00–19:00 · 예약 없이 입장 · 좌석 적음 · €12–25 · 주소 256 Rue Saint-Honoré, 75001 Paris
+https://www.google.com/maps/search/?api=1&amp;query=Caf%C3%A9%20Verlet%20Paris</description><styleUrl>#cafe</styleUrl><Point><coordinates>2.3338,48.8641,0</coordinates></Point></Placemark>
 <Placemark><name>카페 캄파나 (오르세 미술관)</name><description>Cafe Campana Musee d'Orsay · 중심가
 오르세 5층 대형 시계 옆 카페
-팁: 미술관 입장권 필요. 12/8 베르사유에서 넘어와 늦은 점심 겸 휴식
+팁: 미술관 입장권 필요. 12/8 베르사유에서 넘어와 늦은 점심 겸 휴식 · 대안 (근처): 오르세 미술관 레스토랑 · 카페 드 라 가르 (오르세) · 레 장티케르
 https://www.google.com/maps/search/?api=1&amp;query=Cafe%20Campana%20Musee%20d%27Orsay%20Paris</description><styleUrl>#cafe</styleUrl><Point><coordinates>2.3258,48.8603,0</coordinates></Point></Placemark>
+<Placemark><name>카페 드 라 가르 (오르세)</name><description>Café de la Gare (Musée d'Orsay) · 중심가
+12/8 점심 카페 캄파나 (오르세 미술관) 대안 · 오르세 미술관 안 (중앙 홀 아래층)
+팁: 캄파나 줄이 길면 (오르세 식당은 예약 안 받음) 대안. 셀프 카페 · 샌드위치·샐러드·디저트로 빠르게 · 영업 화 09:30–17:30 (주문 17:00까지) · 예약 없이 입장 · 입장권 필요 · €10–20 · 주소 Musée d'Orsay 중앙 홀 아래, 75007 Paris
+https://www.google.com/maps/search/?api=1&amp;query=Caf%C3%A9%20de%20la%20Gare%20%28Mus%C3%A9e%20d%27Orsay%29%20Paris</description><styleUrl>#cafe</styleUrl><Point><coordinates>2.3266,48.86,0</coordinates></Point></Placemark>
 <Placemark><name>뒤 팽 에 데 이데</name><description>Du Pain et des Idees · 북역·동역
 피스타치오 에스카르고 빵 · 파리 동역 도보 7분
 팁: 주말 휴무, 12/9 수요일은 영업. 테이크아웃 위주
@@ -162,7 +210,7 @@ https://www.google.com/maps/search/?api=1&amp;query=Bateaux%20Mouches%20Pont%20d
 <Placemark><name>12/5 동선</name><styleUrl>#r125</styleUrl><LineString><coordinates>2.5479,49.0097,0 2.786,48.853,0 2.782,48.8535,0</coordinates></LineString></Placemark>
 <Placemark><name>12/5-1 18:35 샤를 드골 공항</name><description>KE901 도착 · 우버 앱 요금 먼저 확인(Comfort급) → 비싸거나 번거로우면 공식 택시 승강장</description><Point><coordinates>2.5479,49.0097,0</coordinates></Point></Placemark>
 <Placemark><name>12/5-2 20:00 목시 파리 발 데 유럽</name><description>우버 또는 공인 택시로 이동 (약 40~50분) · 체크인</description><Point><coordinates>2.786,48.853,0</coordinates></Point></Placemark>
-<Placemark><name>12/5-3 20:15 발 데 유럽 쇼핑센터 식당가</name><description>저녁 · 숙소 근처 (시트 20:00~22:00 저녁)</description><Point><coordinates>2.782,48.8535,0</coordinates></Point></Placemark>
+<Placemark><name>12/5-3 20:15 발 데 유럽 쇼핑센터 식당가</name><description>저녁 · 숙소 근처 (시트 20:00~22:00 저녁) · 대안 (근처): 원더우즈 (에페메라) · 퍼 14 · 비스트로 51 (목시 호텔)</description><Point><coordinates>2.782,48.8535,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/6 디즈니랜드 파리 · 라발레 빌리지</name><Style id="r126"><LineStyle><color>ff7a3dc4</color><width>4</width></LineStyle></Style>
 <Placemark><name>12/6 동선</name><styleUrl>#r126</styleUrl><LineString><coordinates>2.786,48.853,0 2.7758,48.8722,0 2.7834,48.8679,0 2.7797,48.8677,0 2.7758,48.8722,0 2.79,48.854,0 2.7855,48.8701,0 2.7758,48.8722,0 2.786,48.853,0</coordinates></LineString></Placemark>
@@ -172,7 +220,7 @@ https://www.google.com/maps/search/?api=1&amp;query=Bateaux%20Mouches%20Pont%20d
 <Placemark><name>12/6-4 14:15 디즈니 어드벤처 월드</name><description>라따뚜이 어드벤처 → 월드 오브 프로즌 아렌델 마을</description><Point><coordinates>2.7797,48.8677,0</coordinates></Point></Placemark>
 <Placemark><name>12/6-5 16:45 디즈니랜드 파리 (디즈니랜드 파크)</name><description>메인 스트리트 크리스마스 조명·퍼레이드 (시간은 앱 확인)</description><Point><coordinates>2.7758,48.8722,0</coordinates></Point></Placemark>
 <Placemark><name>12/6-6 17:45 라발레 빌리지 아울렛</name><description>라발레 빌리지 아울렛 (시트 일정) · 숙소 바로 옆</description><Point><coordinates>2.79,48.854,0</coordinates></Point></Placemark>
-<Placemark><name>12/6-7 19:45 더 스테이크하우스</name><description>저녁 · 디즈니 빌리지 더 스테이크하우스 (디즈니랜드 파리 앱으로 예약 추천) · 대안: 브라세리 로잘리(500석이라 예약 없이도 가능성 높음), 로열 펍</description><Point><coordinates>2.7855,48.8701,0</coordinates></Point></Placemark>
+<Placemark><name>12/6-7 19:45 더 스테이크하우스</name><description>저녁 · 디즈니 빌리지 더 스테이크하우스 (디즈니랜드 파리 앱으로 예약 추천) · 대안 (근처): 브라세리 로잘리 · 더 로열 펍 · 카사 줄리아</description><Point><coordinates>2.7855,48.8701,0</coordinates></Point></Placemark>
 <Placemark><name>12/6-8 21:00 디즈니랜드 파리 (디즈니랜드 파크)</name><description>성 야간 쇼 (폐장 시간 맞춰, 앱 확인)</description><Point><coordinates>2.7758,48.8722,0</coordinates></Point></Placemark>
 <Placemark><name>12/6-9 22:00 목시 파리 발 데 유럽</name><description>숙소 복귀</description><Point><coordinates>2.786,48.853,0</coordinates></Point></Placemark>
 </Folder>
@@ -180,7 +228,7 @@ https://www.google.com/maps/search/?api=1&amp;query=Bateaux%20Mouches%20Pont%20d
 <Placemark><name>12/7 동선</name><styleUrl>#r127</styleUrl><LineString><coordinates>2.786,48.853,0 2.284,48.88,0 2.3284,48.865,0 2.3376,48.8606,0 2.3227,48.8638,0 2.3015,48.8645,0 2.306,48.864,0 2.3165,48.8672,0 2.3275,48.8635,0 2.284,48.88,0</coordinates></LineString></Placemark>
 <Placemark><name>12/7-1 08:00 목시 파리 발 데 유럽</name><description>우버 예약(Comfort급, 요금 확정)으로 하얏트 이동 · 출근 시간이라 약 1시간 20분</description><Point><coordinates>2.786,48.853,0</coordinates></Point></Placemark>
 <Placemark><name>12/7-2 10:00 하얏트 리젠시 파리 에투알</name><description>짐 맡기기 → 지하철 1호선 포르트 마요역 → 튈르리역 (갈아타기 없이 7정거장, 약 20분)</description><Point><coordinates>2.284,48.88,0</coordinates></Point></Placemark>
-<Placemark><name>12/7-3 10:45 안젤리나</name><description>브런치 + 몽블랑 (시트 추천) · 튈르리역에서 도보 1분 · 루브르까지 도보 5분</description><Point><coordinates>2.3284,48.865,0</coordinates></Point></Placemark>
+<Placemark><name>12/7-3 10:45 안젤리나</name><description>브런치 + 몽블랑 (시트 추천) · 튈르리역에서 도보 1분 · 루브르까지 도보 5분 · 대안 (근처): 르 카페 마를리 · 르 느무르 · 카페 베를레</description><Point><coordinates>2.3284,48.865,0</coordinates></Point></Placemark>
 <Placemark><name>12/7-4 12:00 루브르 박물관</name><description>12:00~15:00 (티켓 예약 완료)</description><Point><coordinates>2.3376,48.8606,0</coordinates></Point></Placemark>
 <Placemark><name>12/7-5 15:00 오랑주리 미술관</name><description>15:00~18:00 (티켓 예약 완료)</description><Point><coordinates>2.3227,48.8638,0</coordinates></Point></Placemark>
 <Placemark><name>12/7-6 18:00 르 그랑 코로나</name><description>저녁 · 르 그랑 코로나 18:00 예약 완료 (랑트르코트 예약 불가로 변경) · 19:15 나와서 선착장까지 도보 약 3분</description><Point><coordinates>2.3015,48.8645,0</coordinates></Point></Placemark>
@@ -194,7 +242,7 @@ https://www.google.com/maps/search/?api=1&amp;query=Bateaux%20Mouches%20Pont%20d
 <Placemark><name>12/8-1 08:00 하얏트 리젠시 파리 에투알</name><description>호텔 출발</description><Point><coordinates>2.284,48.88,0</coordinates></Point></Placemark>
 <Placemark><name>12/8-2 10:00 베르사유 궁전</name><description>10:00~13:00 · RER C (티켓 예약 완료)</description><Point><coordinates>2.1204,48.8049,0</coordinates></Point></Placemark>
 <Placemark><name>12/8-3 14:00 오르세 미술관</name><description>이동 13:00~14:00 · 관람 14:00~16:00 (줄이 길어 예약 시간 맞춰)</description><Point><coordinates>2.3266,48.86,0</coordinates></Point></Placemark>
-<Placemark><name>12/8-4 14:00 카페 캄파나 (오르세 미술관)</name><description>관람 중 늦은 점심 · 대형 시계 옆 카페</description><Point><coordinates>2.3258,48.8603,0</coordinates></Point></Placemark>
+<Placemark><name>12/8-4 14:00 카페 캄파나 (오르세 미술관)</name><description>관람 중 늦은 점심 · 대형 시계 옆 카페 · 대안 (근처): 오르세 미술관 레스토랑 · 카페 드 라 가르 (오르세) · 레 장티케르</description><Point><coordinates>2.3258,48.8603,0</coordinates></Point></Placemark>
 <Placemark><name>12/8-5 16:15 푸샤르 파리</name><description>향수 부티크 구경 (16:15~16:50) · 오르세에서 도보 약 10분</description><Point><coordinates>2.3296,48.8551,0</coordinates></Point></Placemark>
 <Placemark><name>12/8-6 17:15 갤러리 라파예트</name><description>쇼핑 17:15~18:30 · 생제르맹에서 메트로 약 20분</description><Point><coordinates>2.332,48.8738,0</coordinates></Point></Placemark>
 <Placemark><name>12/8-7 18:45 피제리아 포포라레</name><description>저녁 · 피제리아 포포라레 18:45 예약 완료 (샤르티에 예약 불가로 변경)</description><Point><coordinates>2.3436,48.8686,0</coordinates></Point></Placemark>
