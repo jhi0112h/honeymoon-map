@@ -608,7 +608,7 @@ loadMaps();
   grab.addEventListener('pointermove',e=>{if(startY===null)return; const dy=startY-e.clientY; moved=Math.max(moved,Math.abs(dy)); const h=Math.max(90,Math.min(innerHeight*0.92,startH+dy)); document.documentElement.style.setProperty('--sheet-h',h+'px');});
   const end=e=>{ if(startY===null)return; side.classList.remove('dragging');
     const h=side.getBoundingClientRect().height; startY=null;
-    if(moved<6){ set(order[(order.indexOf(state)+1)%3]); return; }
+    if(moved<6){ if(!card.hidden){ set('peek'); return; } set(order[(order.indexOf(state)+1)%3]); return; }
     let best='half',bd=1e9; for(const st of order){const d=Math.abs(hFor(st)-h); if(d<bd){bd=d;best=st;}} set(best); };
   grab.addEventListener('pointerup',end); grab.addEventListener('pointercancel',end);
   new MutationObserver(()=>{ if(mq.matches && !card.hidden) set('peek'); }).observe(card,{attributes:true,attributeFilter:['hidden']});
@@ -617,12 +617,15 @@ loadMaps();
   // 목록을 터치하면 목록 펼치기, 지도를 터치하면 지도 넓히기 (모바일)
   // 장소 줄을 탭하면 카드가 열리며 지도가 넓어지므로 바로 펼치지 않고, 끌어서 스크롤할 때 펼침
   let touching=false;
-  side.addEventListener('pointerdown',e=>{ touching=true; if(!mq.matches||e.target.closest('.grab')||state==='full') return;
+  const nearGrab=e=>e.clientY-side.getBoundingClientRect().top<40;
+  side.addEventListener('pointerdown',e=>{ touching=!nearGrab(e)&&card.hidden; if(!mq.matches||e.target.closest('.grab')||nearGrab(e)||!card.hidden||state==='full') return;
     const rowTap=e.target.closest('#list [data-id]')&&!e.target.closest('.stop.editing');
     if(!rowTap) set('full'); },{passive:true});
-  side.addEventListener('touchstart',()=>{touching=true;},{passive:true});
+  side.addEventListener('touchstart',e=>{touching=card.hidden&&!(e.touches[0]&&e.touches[0].clientY-side.getBoundingClientRect().top<40);},{passive:true});
   addEventListener('touchend',()=>{touching=false;},{passive:true}); addEventListener('mouseup',()=>{touching=false;},{passive:true});
-  listEl.addEventListener('scroll',()=>{ if(touching&&mq.matches&&state!=='full') set('full'); },{passive:true});
+  listEl.addEventListener('scroll',()=>{ if(touching&&card.hidden&&mq.matches&&state!=='full') set('full'); },{passive:true});
+  // 장소 카드를 탭하면 시트를 최소로 내려 카드를 크게
+  card.addEventListener('pointerdown',e=>{ if(!mq.matches||state==='peek'||e.target.closest('.x')) return; set('peek'); },{passive:true});
   const wrap=document.getElementById('wrap');
   if(wrap) wrap.addEventListener('pointerdown',e=>{ if(!mq.matches||e.target.closest('.card,.ctl,.setup,.notice')||state==='peek') return; set('peek'); },{passive:true});
 })();
