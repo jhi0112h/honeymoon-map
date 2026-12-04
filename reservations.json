@@ -263,15 +263,6 @@
 {
 "city": "budapest",
 "d": "12/17",
-"time": "09:00",
-"k": "b-parliament",
-"what": "국회의사당 가이드 투어",
-"st": "must",
-"note": "jegymester.hu에서 시간·언어 지정 예매"
-},
-{
-"city": "budapest",
-"d": "12/17",
 "time": "12:00",
 "k": "b-menza",
 "what": "멘자 점심",
