@@ -247,7 +247,74 @@
 "lat": 51.049,
 "lng": 13.7412,
 "t": "작센 전통 요리 · 슈트리첼마르크트 옆",
-"tip": "자우어브라텐(새콤한 소고기 찜), 거위 요리. 12월 저녁은 붐벼서 점심 방문 추천"
+"tip": "자우어브라텐(새콤한 소고기 찜), 거위 요리. 12월 저녁은 붐벼서 점심 방문 추천 · 대안 (근처): 드레스덴 1900 · 쿠처셴케 · 안나 임 슐로스"
+},
+{
+"k": "dd-alt6-1",
+"n": "드레스덴 1900",
+"en": "Dresden 1900",
+"c": "food",
+"a": "알트슈타트",
+"lat": 51.0513,
+"lng": 13.7413,
+"t": "12/11 점심 겐제디프 대안 · 겐제디프에서 도보 약 4분",
+"tip": "겐제디프 예약이 안 됐거나 만석이면 대안. 옛 트램 차량을 실내에 들인 작센 가정식 · 드레스드너 바첸·차장 슈니첼, 겨울엔 거위 구이 · 영업 매일 09:00 개점 (마감 시간 미확인) · 공식 사이트 예약 요청 폼 · 전화 +49 351 48205858 · buchung@dresden1900.de · 1인 약 €18–30 (추정) · 주소 An der Frauenkirche 20, 01067 Dresden",
+"links": [
+{
+"t": "공식/정보",
+"u": "https://www.dresden1900.de/"
+},
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=Dresden%201900%20An%20der%20Frauenkirche%2020%2C%2001067%20Dresden"
+}
+]
+},
+{
+"k": "dd-alt6-2",
+"n": "쿠처셴케",
+"en": "Kutscherschänke",
+"c": "food",
+"a": "알트슈타트",
+"lat": 51.0531,
+"lng": 13.7414,
+"t": "12/11 점심 겐제디프 대안 · 겐제디프에서 도보 약 7분 (프라우엔 교회 뒤 뮌츠가세)",
+"tip": "겐제디프 예약이 안 됐거나 만석이면 대안. 작센 선술집 요리 · 로스트브레텔, 크바르크카일헨, 아인토프 · 영업 금 10:00–24:00 · 온라인 예약(OpenTable) · 전화 +49 351 4965123 · 1인 약 €18–28 (추정) · 주소 Münzgasse 10, 01067 Dresden",
+"links": [
+{
+"t": "공식/정보",
+"u": "https://kutscherschaenke-dresden.de/"
+},
+{
+"t": "참고",
+"u": "https://www.opentable.com/r/kutscherschanke-dresden"
+},
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=Kutschersch%C3%A4nke%20M%C3%BCnzgasse%2010%2C%2001067%20Dresden"
+}
+]
+},
+{
+"k": "dd-alt6-3",
+"n": "안나 임 슐로스",
+"en": "Anna im Schloss",
+"c": "food",
+"a": "알트슈타트",
+"lat": 51.0529,
+"lng": 13.7374,
+"t": "12/11 점심 겐제디프 대안 · 겐제디프에서 도보 약 7분 (레지덴츠 궁전 안)",
+"tip": "겐제디프 예약이 안 됐거나 만석이면 대안. 궁전 옛 궁정 와인 저장고 아치 홀 · 크바르크카일헨·쾨니히스베르크 클롭세 등 작센 요리 · 영업 금 11:00–22:00 (출처마다 달라 전화 확인 권장) · 전화 예약 +49 351 79511535 (온라인 미확인) · 1인 약 €18–30 (추정) · 주소 Schloßstraße 27, 01067 Dresden",
+"links": [
+{
+"t": "공식/정보",
+"u": "https://www.schlemmer-atlas.de/restaurants/deutschland/dresden/restaurant-anna-im-schloss/"
+},
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=Anna%20im%20Schloss%20Schlo%C3%9Fstra%C3%9Fe%2027%2C%2001067%20Dresden"
+}
+]
 },
 {
 "k": "dd-sophien",

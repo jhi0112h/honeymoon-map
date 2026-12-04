@@ -1,0 +1,462 @@
+[
+ {
+  "slot": 1,
+  "city": "paris",
+  "name_ko": "원더우즈 (에페메라)",
+  "name": "Wonderwoods by Ephemera",
+  "address": "1 Rue de l'Hymne à la Joie, 77700 Serris",
+  "lat": 48.8542,
+  "lng": 2.7749,
+  "walk": "목시 호텔에서 도보 약 6분",
+  "what": "마법의 숲 콘셉트 몰입형 프렌치 비스트로 · 트러플 포카치아·부라타·콩테 리조토 · 허니문 첫날 저녁 분위기",
+  "hours": "토 18:30–22:45",
+  "booking": "온라인 예약(SevenRooms) · 크리스마스 시즌이라 예약 권장, 워크인도 가능",
+  "price": "€30–45",
+  "source": [
+   "https://ephemera-group.com/nos-restaurants/wonderwoods-val-d-europe"
+  ]
+ },
+ {
+  "slot": 1,
+  "city": "paris",
+  "name_ko": "퍼 14",
+  "name": "Phở 14 Val d'Europe",
+  "address": "8 Rue d'Ariane, 77700 Chessy",
+  "lat": 48.8567,
+  "lng": 2.7725,
+  "walk": "목시 호텔에서 도보 약 4분",
+  "what": "베트남 쌀국수·반꾸온 · 비행 후 따뜻한 국물로 빠르게",
+  "hours": "토 11:00–22:30 (공식 확인 못 함)",
+  "booking": "예약 없이 입장 · 전화 +33 1 60 43 49 65",
+  "price": "€12–20",
+  "source": [
+   "https://www.sluurpy.fr/chessy/restaurant/8548213/pho-14"
+  ]
+ },
+ {
+  "slot": 1,
+  "city": "paris",
+  "name_ko": "비스트로 51 (목시 호텔)",
+  "name": "Bistrot 51",
+  "address": "2 Avenue de l'Europe, 77144 Montévrain",
+  "lat": 48.8554,
+  "lng": 2.7694,
+  "walk": "목시 호텔 1층",
+  "what": "호텔 안 비스트로노미 · 가볍게 재해석한 프렌치 클래식 · 밖에 나가기 싫을 때",
+  "hours": "토 19:00–22:00",
+  "booking": "전화·호텔 프런트 +33 1 73 08 98 65 · 투숙객이라 워크인 현실적",
+  "price": "€25–40",
+  "source": [
+   "https://www.marriott.com/en-us/hotels/parol-moxy-paris-val-deurope/dining/bistrot-51"
+  ]
+ },
+ {
+  "slot": 2,
+  "city": "paris",
+  "name_ko": "브라세리 로잘리",
+  "name": "Brasserie Rosalie",
+  "address": "Disney Village, 77700 Chessy",
+  "lat": 48.8693,
+  "lng": 2.7861,
+  "walk": "디즈니 빌리지 안 (호수 쪽, 옛 카페 미키 자리)",
+  "what": "500석 프렌치 브라세리 · 양파 수프·홍합·굴·에스카르고",
+  "hours": "일 08:00–23:00",
+  "booking": "온라인 예약(Zenchef, brasserierosalie.com) · 전화 01 77 37 89 14 · 일요일 저녁 예약 권장",
+  "price": "€30–50",
+  "source": [
+   "https://www.brasserierosalie.com"
+  ]
+ },
+ {
+  "slot": 2,
+  "city": "paris",
+  "name_ko": "더 로열 펍",
+  "name": "The Royal Pub",
+  "address": "Place des Passagers du Vent, Disney Village, 77700 Chessy",
+  "lat": 48.8691,
+  "lng": 2.7841,
+  "walk": "디즈니 빌리지 안 (옛 킹 루트비히 캐슬 자리)",
+  "what": "영국 펍 · 피시앤칩스·버거 · 캐주얼하게 빨리",
+  "hours": "대략 11:30–23:00 (일요일 공식 미확인)",
+  "booking": "전화 +33 1 60 42 71 80 · 워크인 후기 많음",
+  "price": "€20–35",
+  "source": [
+   "https://www.sortiraparis.com/en/where-to-eat-in-paris/restaurant/articles/286859-disney-village-the-royal-pub-the-new-restaurant-inspired-by-an-english-pub"
+  ]
+ },
+ {
+  "slot": 2,
+  "city": "paris",
+  "name_ko": "카사 줄리아",
+  "name": "Casa Giulia",
+  "address": "2 Avenue Paul Séramy, 77700 Chessy",
+  "lat": 48.8684,
+  "lng": 2.7826,
+  "walk": "디즈니 빌리지 입구 (옛 플래닛 할리우드 자리)",
+  "what": "2026/12/1 개업 2층 이탈리안 · 부라타·트러플 피자·티라미수 · 옆 Giulia Express 조각 피자 포장",
+  "hours": "일요일 시간 공식 미확인",
+  "booking": "디즈니랜드 파리 앱/식당 사이트 예약 안내 (시스템 미확인) · 막 열어 매우 붐빌 듯",
+  "price": "€25–45",
+  "source": [
+   "https://www.laughingplace.com/disney-parks/casa-giulia-opens-disneyland-paris-village/"
+  ]
+ },
+ {
+  "slot": 3,
+  "city": "paris",
+  "name_ko": "르 카페 마를리",
+  "name": "Le Café Marly",
+  "address": "93 Rue de Rivoli, 75001 Paris",
+  "lat": 48.8616,
+  "lng": 2.3359,
+  "walk": "안젤리나에서 도보 약 9분 · 루브르 피라미드 바로 앞",
+  "what": "루브르 회랑 아래 코스테스 카페 · 아침·올데이 메뉴 · 피라미드 뷰 테라스",
+  "hours": "월 08:00–02:00",
+  "booking": "공식 사이트 온라인 예약 · 전화 +33 1 49 26 06 60",
+  "price": "€25–45",
+  "source": [
+   "https://www.cafe-marly.com/en/restaurant"
+  ]
+ },
+ {
+  "slot": 3,
+  "city": "paris",
+  "name_ko": "르 느무르",
+  "name": "Le Nemours",
+  "address": "2 Place Colette, 75001 Paris",
+  "lat": 48.8631,
+  "lng": 2.3365,
+  "walk": "안젤리나에서 도보 약 8분 · 루브르까지 3분",
+  "what": "팔레 루아얄 앞 클래식 파리 카페 · 크루아상·타르틴·크로크무슈",
+  "hours": "월 07:00–자정 무렵",
+  "booking": "예약 없이 입장 · 회전 빠름",
+  "price": "€15–30",
+  "source": [
+   "https://www.parisbouge.com/places/2762"
+  ]
+ },
+ {
+  "slot": 3,
+  "city": "paris",
+  "name_ko": "카페 베를레",
+  "name": "Café Verlet",
+  "address": "256 Rue Saint-Honoré, 75001 Paris",
+  "lat": 48.8641,
+  "lng": 2.3338,
+  "walk": "안젤리나에서 도보 약 5분",
+  "what": "1880년 로스터리 카페 · 직접 볶은 커피 + 와플·프렌치토스트",
+  "hours": "월 10:00–19:00",
+  "booking": "예약 없이 입장 · 좌석 적음",
+  "price": "€12–25",
+  "source": [
+   "https://mesprestiges.com/en/paris/places/cafe-verlet"
+  ]
+ },
+ {
+  "slot": 4,
+  "city": "paris",
+  "name_ko": "오르세 미술관 레스토랑",
+  "name": "Le Restaurant du Musée d'Orsay",
+  "address": "Musée d'Orsay 2층, 75007 Paris",
+  "lat": 48.86,
+  "lng": 2.3264,
+  "walk": "오르세 미술관 안 2층",
+  "what": "1900년 호텔 연회장의 금빛 천장·샹들리에 아래 프렌치 점심",
+  "hours": "화 11:45–17:30 · 점심 주문 14:30까지, 15시부터 티룸",
+  "booking": "개인 예약 불가 · 입장권 필요 · 14:00 입장 직후 바로 가야 점심 마감에 맞음",
+  "price": "€30–50",
+  "source": [
+   "https://www.musee-orsay.fr/fr/visite/restauration"
+  ]
+ },
+ {
+  "slot": 4,
+  "city": "paris",
+  "name_ko": "카페 드 라 가르 (오르세)",
+  "name": "Café de la Gare (Musée d'Orsay)",
+  "address": "Musée d'Orsay 중앙 홀 아래, 75007 Paris",
+  "lat": 48.86,
+  "lng": 2.3266,
+  "walk": "오르세 미술관 안 (중앙 홀 아래층)",
+  "what": "셀프 카페 · 샌드위치·샐러드·디저트로 빠르게",
+  "hours": "화 09:30–17:30 (주문 17:00까지)",
+  "booking": "예약 없이 입장 · 입장권 필요",
+  "price": "€10–20",
+  "source": [
+   "https://www.musee-orsay.fr/fr/visite/restauration"
+  ]
+ },
+ {
+  "slot": 4,
+  "city": "paris",
+  "name_ko": "레 장티케르",
+  "name": "Les Antiquaires",
+  "address": "13 Rue du Bac, 75007 Paris",
+  "lat": 48.8586,
+  "lng": 2.3287,
+  "walk": "오르세 입구에서 도보 약 3분",
+  "what": "클래식 파리 비스트로 · 뵈프 부르기뇽·타르타르·에스카르고 · 주방 연속 영업이라 늦은 점심 가능",
+  "hours": "화 07:00–02:00 (주방 11:00–23:30)",
+  "booking": "전화 +33 1 42 61 08 36 · 워크인 현실적",
+  "price": "€30–50",
+  "source": [
+   "https://fr.gaultmillau.com/fr/restaurants/les-antiquaires-75007"
+  ]
+ },
+ {
+  "slot": 5,
+  "city": "prague",
+  "name_ko": "콜코브나 첼니체",
+  "name": "Kolkovna Celnice",
+  "address": "V Celnici 1031/4, 110 00 Praha 1",
+  "lat": 50.0778,
+  "lng": 14.43,
+  "walk": "칸티나에서 도보 약 8분 (공화국 광장 쪽)",
+  "what": "필스너 우르켈 직영 계열 체코 비어홀 · 스비치코바·필젠식 굴라시·오리구이 · 넓고 회전 빨라 도착 첫날 저녁에 무난",
+  "hours": "수 11:00–24:00",
+  "booking": "공식 사이트 온라인 예약 · 전화 +420 224 212 240",
+  "price": "1인 약 350–600 Kč",
+  "source": [
+   "https://celnice.kolkovna.cz/"
+  ]
+ },
+ {
+  "slot": 5,
+  "city": "prague",
+  "name_ko": "체르베니 옐렌",
+  "name": "Červený Jelen",
+  "address": "Hybernská 1034/5, 110 00 Praha 1",
+  "lat": 50.0875,
+  "lng": 14.4308,
+  "walk": "칸티나에서 도보 약 8분",
+  "what": "천장 높은 옛 건물의 대형 레스토랑 · 장작 그릴 고기와 재해석한 체코 요리, 탱크 필스너 · 좌석 많고 분위기 좋음",
+  "hours": "수 11:30–23:00",
+  "booking": "온라인 예약(Apetee, cervenyjelen.apetee.com) · 전화 +420 735 123 647",
+  "price": "1인 약 500–900 Kč (추정)",
+  "source": [
+   "https://www.cervenyjelen.cz/"
+  ]
+ },
+ {
+  "slot": 5,
+  "city": "prague",
+  "name_ko": "체스트르",
+  "name": "Čestr",
+  "address": "Legerova 57/75, 110 00 Praha 1",
+  "lat": 50.0797,
+  "lng": 14.4325,
+  "walk": "칸티나에서 도보 약 8분 (국립박물관 방향)",
+  "what": "칸티나와 같은 암비엔테 그룹의 체코산 소고기 스테이크하우스 · 한 단계 높은 선택지",
+  "hours": "수 11:30–23:00 (주문 22:00까지)",
+  "booking": "온라인 예약(cestr.ambi.cz/en/reservation) · 전화 +420 739 266 287 · 주변 공사 중 공지",
+  "price": "1인 약 900–1,800 Kč (추정)",
+  "source": [
+   "https://www.cestr.ambi.cz/en/contact"
+  ]
+ },
+ {
+  "slot": 6,
+  "city": "dresden",
+  "name_ko": "드레스덴 1900",
+  "name": "Dresden 1900",
+  "address": "An der Frauenkirche 20, 01067 Dresden",
+  "lat": 51.0513,
+  "lng": 13.7413,
+  "walk": "겐제디프에서 도보 약 4분",
+  "what": "옛 트램 차량을 실내에 들인 작센 가정식 · 드레스드너 바첸·차장 슈니첼, 겨울엔 거위 구이",
+  "hours": "매일 09:00 개점 (마감 시간 미확인)",
+  "booking": "공식 사이트 예약 요청 폼 · 전화 +49 351 48205858 · buchung@dresden1900.de",
+  "price": "1인 약 €18–30 (추정)",
+  "source": [
+   "https://www.dresden1900.de/"
+  ]
+ },
+ {
+  "slot": 6,
+  "city": "dresden",
+  "name_ko": "쿠처셴케",
+  "name": "Kutscherschänke",
+  "address": "Münzgasse 10, 01067 Dresden",
+  "lat": 51.0531,
+  "lng": 13.7414,
+  "walk": "겐제디프에서 도보 약 7분 (프라우엔 교회 뒤 뮌츠가세)",
+  "what": "작센 선술집 요리 · 로스트브레텔, 크바르크카일헨, 아인토프",
+  "hours": "금 10:00–24:00",
+  "booking": "온라인 예약(OpenTable) · 전화 +49 351 4965123",
+  "price": "1인 약 €18–28 (추정)",
+  "source": [
+   "https://kutscherschaenke-dresden.de/",
+   "https://www.opentable.com/r/kutscherschanke-dresden"
+  ]
+ },
+ {
+  "slot": 6,
+  "city": "dresden",
+  "name_ko": "안나 임 슐로스",
+  "name": "Anna im Schloss",
+  "address": "Schloßstraße 27, 01067 Dresden",
+  "lat": 51.0529,
+  "lng": 13.7374,
+  "walk": "겐제디프에서 도보 약 7분 (레지덴츠 궁전 안)",
+  "what": "궁전 옛 궁정 와인 저장고 아치 홀 · 크바르크카일헨·쾨니히스베르크 클롭세 등 작센 요리",
+  "hours": "금 11:00–22:00 (출처마다 달라 전화 확인 권장)",
+  "booking": "전화 예약 +49 351 79511535 (온라인 미확인)",
+  "price": "1인 약 €18–30 (추정)",
+  "source": [
+   "https://www.schlemmer-atlas.de/restaurants/deutschland/dresden/restaurant-anna-im-schloss/"
+  ]
+ },
+ {
+  "slot": 7,
+  "city": "prague",
+  "name_ko": "로칼 우 빌레 쿠젤키",
+  "name": "Lokál U Bílé kuželky",
+  "address": "Míšeňská 12, 118 00 Praha 1",
+  "lat": 50.0877,
+  "lng": 14.4075,
+  "walk": "쿤스트할레에서 도보 약 9분 (카를교 말라스트라나 쪽)",
+  "what": "로칼 말라스트라나 지점 · 탱크 필스너 + 굴라시·슈니첼·스마제니 시르 · 저녁 전 가볍게",
+  "hours": "토 11:00–24:00",
+  "booking": "예약 없이 입장 가능 · 온라인 예약(암비엔테 사이트) · 전화 +420 257 212 014",
+  "price": "1인 약 300–500 Kč (추정)",
+  "source": [
+   "https://lokal-ubilekuzelky.ambi.cz/en"
+  ]
+ },
+ {
+  "slot": 7,
+  "city": "prague",
+  "name_ko": "말로스트란스카 베세다",
+  "name": "Malostranská beseda",
+  "address": "Malostranské náměstí 35/21, 118 00 Praha 1",
+  "lat": 50.0883,
+  "lng": 14.4049,
+  "walk": "쿤스트할레에서 도보 약 9분 (말라스트라나 광장)",
+  "what": "옛 시청 건물의 필스너 레스토랑 · 맥주 굴라시·스비치코바·오리구이",
+  "hours": "토 11:00–23:00",
+  "booking": "공식 사이트 예약 폼 · 전화 +420 257 409 112",
+  "price": "1인 약 350–600 Kč",
+  "source": [
+   "https://www.malostranska-beseda.cz/restaurant/contacts"
+  ]
+ },
+ {
+  "slot": 7,
+  "city": "prague",
+  "name_ko": "우 흐로하",
+  "name": "Pivnice U Hrocha",
+  "address": "Thunovská 178/10, 118 00 Praha 1",
+  "lat": 50.0892,
+  "lng": 14.4032,
+  "walk": "쿤스트할레에서 도보 약 10분 (성 계단 아래)",
+  "what": "현지인 단골 많은 작은 선술집 · 필스너 + 간단한 체코 안주",
+  "hours": "토 12:00–23:30",
+  "booking": "예약 없이 입장 (좌석 적음)",
+  "price": "1인 약 250–450 Kč (추정)",
+  "source": [
+   "https://prague.eu/en/object/food/338/pivnice-u-hrocha"
+  ]
+ },
+ {
+  "slot": 8,
+  "city": "vienna",
+  "name_ko": "네니 암 나슈마르크트",
+  "name": "NENI am Naschmarkt",
+  "address": "Naschmarkt Stand 510, 1060 Wien",
+  "lat": 48.1979,
+  "lng": 16.3621,
+  "walk": "나슈마르크트 안 (중앙부)",
+  "what": "이스라엘·중동 퓨전 · 후무스·사비흐 · 점심 회전 빠름",
+  "hours": "화 08:00–23:00",
+  "booking": "전화 +43 1 5852020 / 이메일 예약 · 예약금 요구 WhatsApp 사기 주의 공지",
+  "price": "1인 약 €20–35 (추정)",
+  "source": [
+   "https://nenifood.com/restaurants/naschmarkt"
+  ]
+ },
+ {
+  "slot": 8,
+  "city": "vienna",
+  "name_ko": "우마르 피시",
+  "name": "Umar Fisch",
+  "address": "Naschmarkt Stand 76–79, 1060 Wien",
+  "lat": 48.1997,
+  "lng": 16.3655,
+  "walk": "나슈마르크트 안 (카를스플라츠 쪽 끝)",
+  "what": "미쉐린 가이드 수록 시장 해산물 식당 · 굴·참치 타르타르·생선 그릴",
+  "hours": "화 11:00–22:00",
+  "booking": "공식 사이트 온라인 예약 · 전화 +43 1 587 04 56",
+  "price": "1인 약 €35–60 (추정)",
+  "source": [
+   "https://www.umarfisch.at/"
+  ]
+ },
+ {
+  "slot": 8,
+  "city": "vienna",
+  "name_ko": "카페 드레슐러",
+  "name": "Café Drechsler",
+  "address": "Linke Wienzeile 22, 1060 Wien",
+  "lat": 48.1985,
+  "lng": 16.3624,
+  "walk": "나슈마르크트 길 건너 (도보 1분)",
+  "what": "시장 옆 오래된 비엔나 카페하우스 · 종일 브런치·카페 메뉴 · 앉아서 쉬어 가기 좋음",
+  "hours": "화 08:00–16:00 (Falter 기준)",
+  "booking": "예약 없이 입장",
+  "price": "1인 약 €15–25 (추정)",
+  "source": [
+   "https://www.falter.at/lokal/764/cafe-drechsler"
+  ]
+ },
+ {
+  "slot": 9,
+  "city": "budapest",
+  "name_ko": "파카날 (중앙시장 2층)",
+  "name": "Fakanál Étterem",
+  "address": "Vámház krt. 1–3, 1093 Budapest",
+  "lat": 47.4871,
+  "lng": 19.0584,
+  "walk": "포세일 펍에서 도보 1분 (길 건너 시장 2층)",
+  "what": "시장 2층 헝가리 가정식 셀프서비스 · 굴라시 수프·파프리카시·슈트루델 · 점심 라이브 음악",
+  "hours": "금 09:00–17:30",
+  "booking": "예약 없이 입장 (12시대 붐빔)",
+  "price": "1인 약 4,000–7,000 HUF (추정)",
+  "source": [
+   "https://fakanaletterem.hu/en/"
+  ]
+ },
+ {
+  "slot": 9,
+  "city": "budapest",
+  "name_ko": "마켓 1897",
+  "name": "Market 1897 by Borbíróság",
+  "address": "Csarnok tér 5, 1093 Budapest",
+  "lat": 47.4867,
+  "lng": 19.0602,
+  "walk": "포세일 펍에서 도보 약 3분 (중앙시장 옆)",
+  "what": "현대 헝가리 비스트로 · 송아지 족 커틀릿·돼지머리 테린 · 헝가리 와인 강함",
+  "hours": "금 11:30–22:30",
+  "booking": "온라인 예약(SevenRooms) · 전화 +36 30 240 9020",
+  "price": "1인 약 8,000–14,000 HUF",
+  "source": [
+   "https://market1897.com/en/"
+  ]
+ },
+ {
+  "slot": 9,
+  "city": "budapest",
+  "name_ko": "첸트랄 카베하즈",
+  "name": "Centrál Kávéház",
+  "address": "Károlyi utca 9, 1053 Budapest",
+  "lat": 47.492,
+  "lng": 19.0567,
+  "walk": "포세일 펍에서 도보 약 8분",
+  "what": "1887년 문학 카페하우스 · 굴라시 수프·닭 파프리카시·슈니첼 · 점심 피아노 · 뉴욕 카페보다 한산",
+  "hours": "금 09:00–24:00",
+  "booking": "온라인 예약(centralgrandcafe.hu) · 24시간 이내는 전화 +36 30 945 8058",
+  "price": "1인 약 6,000–12,000 HUF (서비스료 15% 포함)",
+  "source": [
+   "https://hungaryunlocked.com/central-cafe-budapest/"
+  ]
+ }
+]

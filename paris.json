@@ -279,7 +279,7 @@
 "lat": 48.865,
 "lng": 2.3284,
 "t": "시트 추천 · 몽블랑 맛집",
-"tip": "시트 추천 메모: 몽블랑 맛집. 튈르리 정원 맞은편이라 12/7 루브르·오랑주리 동선과 가까움",
+"tip": "시트 추천 메모: 몽블랑 맛집. 튈르리 정원 맞은편이라 12/7 루브르·오랑주리 동선과 가까움 · 대안 (근처): 르 카페 마를리 · 르 느무르 · 카페 베를레",
 "links": [
 {
 "t": "구글 지도 (시트 링크)",
@@ -287,6 +287,69 @@
 }
 ],
 "w": "Angelina (restaurant)"
+},
+{
+"k": "p-alt3-1",
+"n": "르 카페 마를리",
+"en": "Le Café Marly",
+"c": "cafe",
+"a": "중심가",
+"lat": 48.8616,
+"lng": 2.3359,
+"t": "12/7 브런치 안젤리나 대안 · 안젤리나에서 도보 약 9분 · 루브르 피라미드 바로 앞",
+"tip": "안젤리나 대기 줄이 길면 (리볼리점은 예약 안 받음) 대안. 루브르 회랑 아래 코스테스 카페 · 아침·올데이 메뉴 · 피라미드 뷰 테라스 · 영업 월 08:00–02:00 · 공식 사이트 온라인 예약 · 전화 +33 1 49 26 06 60 · €25–45 · 주소 93 Rue de Rivoli, 75001 Paris",
+"links": [
+{
+"t": "공식/정보",
+"u": "https://www.cafe-marly.com/en/restaurant"
+},
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=Le%20Caf%C3%A9%20Marly%2093%20Rue%20de%20Rivoli%2C%2075001%20Paris"
+}
+]
+},
+{
+"k": "p-alt3-2",
+"n": "르 느무르",
+"en": "Le Nemours",
+"c": "cafe",
+"a": "중심가",
+"lat": 48.8631,
+"lng": 2.3365,
+"t": "12/7 브런치 안젤리나 대안 · 안젤리나에서 도보 약 8분 · 루브르까지 3분",
+"tip": "안젤리나 대기 줄이 길면 (리볼리점은 예약 안 받음) 대안. 팔레 루아얄 앞 클래식 파리 카페 · 크루아상·타르틴·크로크무슈 · 영업 월 07:00–자정 무렵 · 예약 없이 입장 · 회전 빠름 · €15–30 · 주소 2 Place Colette, 75001 Paris",
+"links": [
+{
+"t": "공식/정보",
+"u": "https://www.parisbouge.com/places/2762"
+},
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=Le%20Nemours%202%20Place%20Colette%2C%2075001%20Paris"
+}
+]
+},
+{
+"k": "p-alt3-3",
+"n": "카페 베를레",
+"en": "Café Verlet",
+"c": "cafe",
+"a": "중심가",
+"lat": 48.8641,
+"lng": 2.3338,
+"t": "12/7 브런치 안젤리나 대안 · 안젤리나에서 도보 약 5분",
+"tip": "안젤리나 대기 줄이 길면 (리볼리점은 예약 안 받음) 대안. 1880년 로스터리 카페 · 직접 볶은 커피 + 와플·프렌치토스트 · 영업 월 10:00–19:00 · 예약 없이 입장 · 좌석 적음 · €12–25 · 주소 256 Rue Saint-Honoré, 75001 Paris",
+"links": [
+{
+"t": "공식/정보",
+"u": "https://mesprestiges.com/en/paris/places/cafe-verlet"
+},
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Verlet%20256%20Rue%20Saint-Honor%C3%A9%2C%2075001%20Paris"
+}
+]
 },
 {
 "k": "p-valdeurope",
@@ -298,7 +361,70 @@
 "lat": 48.8535,
 "lng": 2.782,
 "t": "12/5 저녁 · 숙소 근처 (시트에 식당 미정)",
-"tip": "도착일 밤이라 멀리 가지 않고 숙소 근처에서. 쇼핑센터 식당은 일찍 닫는 곳이 있어 20시 전후 도착 시 영업시간 확인"
+"tip": "도착일 밤이라 멀리 가지 않고 숙소 근처에서. 쇼핑센터 식당은 일찍 닫는 곳이 있어 20시 전후 도착 시 영업시간 확인 · 대안 (근처): 원더우즈 (에페메라) · 퍼 14 · 비스트로 51 (목시 호텔)"
+},
+{
+"k": "p-alt1-1",
+"n": "원더우즈 (에페메라)",
+"en": "Wonderwoods by Ephemera",
+"c": "food",
+"a": "발 데 유럽",
+"lat": 48.8542,
+"lng": 2.7749,
+"t": "12/5 저녁 발 데 유럽 쇼핑센터 식당가 대안 · 목시 호텔에서 도보 약 6분",
+"tip": "식당가 영업이 끝났거나 붐비면 대안. 마법의 숲 콘셉트 몰입형 프렌치 비스트로 · 트러플 포카치아·부라타·콩테 리조토 · 허니문 첫날 저녁 분위기 · 영업 토 18:30–22:45 · 온라인 예약(SevenRooms) · 크리스마스 시즌이라 예약 권장, 워크인도 가능 · €30–45 · 주소 1 Rue de l'Hymne à la Joie, 77700 Serris",
+"links": [
+{
+"t": "공식/정보",
+"u": "https://ephemera-group.com/nos-restaurants/wonderwoods-val-d-europe"
+},
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=Wonderwoods%20by%20Ephemera%201%20Rue%20de%20l%27Hymne%20%C3%A0%20la%20Joie%2C%2077700%20Serris"
+}
+]
+},
+{
+"k": "p-alt1-2",
+"n": "퍼 14",
+"en": "Phở 14 Val d'Europe",
+"c": "food",
+"a": "발 데 유럽",
+"lat": 48.8567,
+"lng": 2.7725,
+"t": "12/5 저녁 발 데 유럽 쇼핑센터 식당가 대안 · 목시 호텔에서 도보 약 4분",
+"tip": "식당가 영업이 끝났거나 붐비면 대안. 베트남 쌀국수·반꾸온 · 비행 후 따뜻한 국물로 빠르게 · 영업 토 11:00–22:30 (공식 확인 못 함) · 예약 없이 입장 · 전화 +33 1 60 43 49 65 · €12–20 · 주소 8 Rue d'Ariane, 77700 Chessy",
+"links": [
+{
+"t": "공식/정보",
+"u": "https://www.sluurpy.fr/chessy/restaurant/8548213/pho-14"
+},
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=Ph%E1%BB%9F%2014%20Val%20d%27Europe%208%20Rue%20d%27Ariane%2C%2077700%20Chessy"
+}
+]
+},
+{
+"k": "p-alt1-3",
+"n": "비스트로 51 (목시 호텔)",
+"en": "Bistrot 51",
+"c": "food",
+"a": "발 데 유럽",
+"lat": 48.8554,
+"lng": 2.7694,
+"t": "12/5 저녁 발 데 유럽 쇼핑센터 식당가 대안 · 목시 호텔 1층",
+"tip": "식당가 영업이 끝났거나 붐비면 대안. 호텔 안 비스트로노미 · 가볍게 재해석한 프렌치 클래식 · 밖에 나가기 싫을 때 · 영업 토 19:00–22:00 · 전화·호텔 프런트 +33 1 73 08 98 65 · 투숙객이라 워크인 현실적 · €25–40 · 주소 2 Avenue de l'Europe, 77144 Montévrain",
+"links": [
+{
+"t": "공식/정보",
+"u": "https://www.marriott.com/en-us/hotels/parol-moxy-paris-val-deurope/dining/bistrot-51"
+},
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=Bistrot%2051%202%20Avenue%20de%20l%27Europe%2C%2077144%20Mont%C3%A9vrain"
+}
+]
 },
 {
 "k": "p-entrecote",
@@ -336,8 +462,71 @@
 "lat": 48.8603,
 "lng": 2.3258,
 "t": "오르세 5층 대형 시계 옆 카페",
-"tip": "미술관 입장권 필요. 12/8 베르사유에서 넘어와 늦은 점심 겸 휴식",
+"tip": "미술관 입장권 필요. 12/8 베르사유에서 넘어와 늦은 점심 겸 휴식 · 대안 (근처): 오르세 미술관 레스토랑 · 카페 드 라 가르 (오르세) · 레 장티케르",
 "w": "Musée d'Orsay"
+},
+{
+"k": "p-alt4-1",
+"n": "오르세 미술관 레스토랑",
+"en": "Le Restaurant du Musée d'Orsay",
+"c": "food",
+"a": "중심가",
+"lat": 48.86,
+"lng": 2.3264,
+"t": "12/8 점심 카페 캄파나 (오르세 미술관) 대안 · 오르세 미술관 안 2층",
+"tip": "캄파나 줄이 길면 (오르세 식당은 예약 안 받음) 대안. 1900년 호텔 연회장의 금빛 천장·샹들리에 아래 프렌치 점심 · 영업 화 11:45–17:30 · 점심 주문 14:30까지, 15시부터 티룸 · 개인 예약 불가 · 입장권 필요 · 14:00 입장 직후 바로 가야 점심 마감에 맞음 · €30–50 · 주소 Musée d'Orsay 2층, 75007 Paris",
+"links": [
+{
+"t": "공식/정보",
+"u": "https://www.musee-orsay.fr/fr/visite/restauration"
+},
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=Le%20Restaurant%20du%20Mus%C3%A9e%20d%27Orsay%20Mus%C3%A9e%20d%27Orsay%202%EC%B8%B5%2C%2075007%20Paris"
+}
+]
+},
+{
+"k": "p-alt4-2",
+"n": "카페 드 라 가르 (오르세)",
+"en": "Café de la Gare (Musée d'Orsay)",
+"c": "cafe",
+"a": "중심가",
+"lat": 48.86,
+"lng": 2.3266,
+"t": "12/8 점심 카페 캄파나 (오르세 미술관) 대안 · 오르세 미술관 안 (중앙 홀 아래층)",
+"tip": "캄파나 줄이 길면 (오르세 식당은 예약 안 받음) 대안. 셀프 카페 · 샌드위치·샐러드·디저트로 빠르게 · 영업 화 09:30–17:30 (주문 17:00까지) · 예약 없이 입장 · 입장권 필요 · €10–20 · 주소 Musée d'Orsay 중앙 홀 아래, 75007 Paris",
+"links": [
+{
+"t": "공식/정보",
+"u": "https://www.musee-orsay.fr/fr/visite/restauration"
+},
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20de%20la%20Gare%20%28Mus%C3%A9e%20d%27Orsay%29%20Mus%C3%A9e%20d%27Orsay%20%EC%A4%91%EC%95%99%20%ED%99%80%20%EC%95%84%EB%9E%98%2C%2075007%20Paris"
+}
+]
+},
+{
+"k": "p-alt4-3",
+"n": "레 장티케르",
+"en": "Les Antiquaires",
+"c": "food",
+"a": "중심가",
+"lat": 48.8586,
+"lng": 2.3287,
+"t": "12/8 점심 카페 캄파나 (오르세 미술관) 대안 · 오르세 입구에서 도보 약 3분",
+"tip": "캄파나 줄이 길면 (오르세 식당은 예약 안 받음) 대안. 클래식 파리 비스트로 · 뵈프 부르기뇽·타르타르·에스카르고 · 주방 연속 영업이라 늦은 점심 가능 · 영업 화 07:00–02:00 (주방 11:00–23:30) · 전화 +33 1 42 61 08 36 · 워크인 현실적 · €30–50 · 주소 13 Rue du Bac, 75007 Paris",
+"links": [
+{
+"t": "공식/정보",
+"u": "https://fr.gaultmillau.com/fr/restaurants/les-antiquaires-75007"
+},
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=Les%20Antiquaires%2013%20Rue%20du%20Bac%2C%2075007%20Paris"
+}
+]
 },
 {
 "k": "p-chartier",
@@ -488,7 +677,70 @@
 "lat": 48.8703,
 "lng": 2.7861,
 "t": "파크 입구 앞 식당·상점 거리 · 12/6 저녁",
-"tip": "버거·스테이크·테마 레스토랑이 모여 있음. 일요일 저녁은 붐비니 예약 또는 이른 방문. 2026년 12월 기준 애넷츠 다이너는 휴업(2027년 1분기 재개장), 바피아노는 리모델링, 레인포레스트 카페는 연말 폐업 예정"
+"tip": "버거·스테이크·테마 레스토랑이 모여 있음. 일요일 저녁은 붐비니 예약 또는 이른 방문. 2026년 12월 기준 애넷츠 다이너는 휴업(2027년 1분기 재개장), 바피아노는 리모델링, 레인포레스트 카페는 연말 폐업 예정 · 대안 (근처): 브라세리 로잘리 · 더 로열 펍 · 카사 줄리아"
+},
+{
+"k": "p-alt2-1",
+"n": "브라세리 로잘리",
+"en": "Brasserie Rosalie",
+"c": "food",
+"a": "발 데 유럽",
+"lat": 48.8693,
+"lng": 2.7861,
+"t": "12/6 저녁 디즈니 빌리지 대안 · 디즈니 빌리지 안 (호수 쪽, 옛 카페 미키 자리)",
+"tip": "일요일 저녁 디즈니 빌리지가 붐비면 대안. 500석 프렌치 브라세리 · 양파 수프·홍합·굴·에스카르고 · 영업 일 08:00–23:00 · 온라인 예약(Zenchef, brasserierosalie.com) · 전화 01 77 37 89 14 · 일요일 저녁 예약 권장 · €30–50 · 주소 Disney Village, 77700 Chessy",
+"links": [
+{
+"t": "공식/정보",
+"u": "https://www.brasserierosalie.com"
+},
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=Brasserie%20Rosalie%20Disney%20Village%2C%2077700%20Chessy"
+}
+]
+},
+{
+"k": "p-alt2-2",
+"n": "더 로열 펍",
+"en": "The Royal Pub",
+"c": "food",
+"a": "발 데 유럽",
+"lat": 48.8691,
+"lng": 2.7841,
+"t": "12/6 저녁 디즈니 빌리지 대안 · 디즈니 빌리지 안 (옛 킹 루트비히 캐슬 자리)",
+"tip": "일요일 저녁 디즈니 빌리지가 붐비면 대안. 영국 펍 · 피시앤칩스·버거 · 캐주얼하게 빨리 · 영업 대략 11:30–23:00 (일요일 공식 미확인) · 전화 +33 1 60 42 71 80 · 워크인 후기 많음 · €20–35 · 주소 Place des Passagers du Vent, Disney Village, 77700 Chessy",
+"links": [
+{
+"t": "공식/정보",
+"u": "https://www.sortiraparis.com/en/where-to-eat-in-paris/restaurant/articles/286859-disney-village-the-royal-pub-the-new-restaurant-inspired-by-an-english-pub"
+},
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=The%20Royal%20Pub%20Place%20des%20Passagers%20du%20Vent%2C%20Disney%20Village%2C%2077700%20Chessy"
+}
+]
+},
+{
+"k": "p-alt2-3",
+"n": "카사 줄리아",
+"en": "Casa Giulia",
+"c": "food",
+"a": "발 데 유럽",
+"lat": 48.8684,
+"lng": 2.7826,
+"t": "12/6 저녁 디즈니 빌리지 대안 · 디즈니 빌리지 입구 (옛 플래닛 할리우드 자리)",
+"tip": "일요일 저녁 디즈니 빌리지가 붐비면 대안. 2026/12/1 개업 2층 이탈리안 · 부라타·트러플 피자·티라미수 · 옆 Giulia Express 조각 피자 포장 · 영업 일요일 시간 공식 미확인 · 디즈니랜드 파리 앱/식당 사이트 예약 안내 (시스템 미확인) · 막 열어 매우 붐빌 듯 · €25–45 · 주소 2 Avenue Paul Séramy, 77700 Chessy",
+"links": [
+{
+"t": "공식/정보",
+"u": "https://www.laughingplace.com/disney-parks/casa-giulia-opens-disneyland-paris-village/"
+},
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=Casa%20Giulia%202%20Avenue%20Paul%20S%C3%A9ramy%2C%2077700%20Chessy"
+}
+]
 },
 {
 "k": "p-steakhouse",
