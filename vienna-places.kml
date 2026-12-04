@@ -224,7 +224,7 @@ https://www.google.com/maps/search/?api=1&amp;query=Krampuslauf%20Baden%20bei%20
 </Folder>
 <Folder><name>12/15 쇤브룬 궁전 · 카페 자허 (시트)</name><Style id="r1215"><LineStyle><color>ffcd5f3a</color><width>4</width></LineStyle></Style>
 <Placemark><name>12/15 동선</name><styleUrl>#r1215</styleUrl><LineString><coordinates>16.379,48.183,0 16.3122,48.1849,0 16.3127,48.1857,0 16.3089,48.1781,0 16.3428,48.196,0 16.3634,48.1987,0 16.3667,48.2061,0 16.3699,48.2039,0 16.394,48.2073,0 16.38086,48.19667,0 16.379,48.183,0</coordinates></LineString></Placemark>
-<Placemark><name>12/15-1 08:30 아디나 아파트먼트 호텔 비엔나 벨베데레</name><description>출발 · 지하철로 쇤브룬역 (약 30분)</description><Point><coordinates>16.379,48.183,0</coordinates></Point></Placemark>
+<Placemark><name>12/15-1 08:15 아디나 아파트먼트 호텔 비엔나 벨베데레</name><description>출발 · 지하철로 쇤브룬역 약 30분 + 역에서 궁전 입구 도보 약 10분 (9:00 시간 지정 투어)</description><Point><coordinates>16.379,48.183,0</coordinates></Point></Placemark>
 <Placemark><name>12/15-2 09:00 쇤브룬 궁전</name><description>그랜드 투어 (시간 지정 티켓 예매)</description><Point><coordinates>16.3122,48.1849,0</coordinates></Point></Placemark>
 <Placemark><name>12/15-3 10:30 쇤브룬 크리스마스 마켓</name><description>궁전 앞 크리스마스 마켓 (시트)</description><Point><coordinates>16.3127,48.1857,0</coordinates></Point></Placemark>
 <Placemark><name>12/15-4 11:00 글로리에테</name><description>정원 언덕 오르기 · 카페에서 커피와 전망</description><Point><coordinates>16.3089,48.1781,0</coordinates></Point></Placemark>

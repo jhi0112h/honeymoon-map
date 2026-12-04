@@ -209,20 +209,21 @@ https://www.google.com/maps/search/?api=1&amp;query=Bateaux%20Mouches%20Pont%20d
 <Folder><name>12/5 파리 도착</name><Style id="r125"><LineStyle><color>ff2f91e0</color><width>4</width></LineStyle></Style>
 <Placemark><name>12/5 동선</name><styleUrl>#r125</styleUrl><LineString><coordinates>2.5479,49.0097,0 2.786,48.853,0 2.782,48.8535,0</coordinates></LineString></Placemark>
 <Placemark><name>12/5-1 18:35 샤를 드골 공항</name><description>KE901 도착 · 우버 앱 요금 먼저 확인(Comfort급) → 비싸거나 번거로우면 공식 택시 승강장</description><Point><coordinates>2.5479,49.0097,0</coordinates></Point></Placemark>
-<Placemark><name>12/5-2 20:00 목시 파리 발 데 유럽</name><description>우버 또는 공인 택시로 이동 (약 40~50분) · 체크인</description><Point><coordinates>2.786,48.853,0</coordinates></Point></Placemark>
-<Placemark><name>12/5-3 20:15 발 데 유럽 쇼핑센터 식당가</name><description>저녁 · 숙소 근처 (시트 20:00~22:00 저녁) · 대안 (근처): 원더우즈 (에페메라) · 퍼 14 · 비스트로 51 (목시 호텔)</description><Point><coordinates>2.782,48.8535,0</coordinates></Point></Placemark>
+<Placemark><name>12/5-2 20:30 목시 파리 발 데 유럽</name><description>우버 또는 공인 택시로 이동 (입국·짐 찾기 약 1시간 + 이동 약 40~50분) · 체크인</description><Point><coordinates>2.786,48.853,0</coordinates></Point></Placemark>
+<Placemark><name>12/5-3 20:45 발 데 유럽 쇼핑센터 식당가</name><description>저녁 · 숙소 근처 (시트 20:00~22:00 저녁) · 대안 (근처): 원더우즈 (에페메라) · 퍼 14 · 비스트로 51 (목시 호텔)</description><Point><coordinates>2.782,48.8535,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/6 디즈니랜드 파리 · 라발레 빌리지</name><Style id="r126"><LineStyle><color>ff7a3dc4</color><width>4</width></LineStyle></Style>
-<Placemark><name>12/6 동선</name><styleUrl>#r126</styleUrl><LineString><coordinates>2.786,48.853,0 2.7758,48.8722,0 2.7834,48.8679,0 2.7797,48.8677,0 2.7758,48.8722,0 2.79,48.854,0 2.7855,48.8701,0 2.7758,48.8722,0 2.786,48.853,0</coordinates></LineString></Placemark>
-<Placemark><name>12/6-1 08:30 목시 파리 발 데 유럽</name><description>RER A 한 정거장(마른라발레-셰시) 또는 도보 20분</description><Point><coordinates>2.786,48.853,0</coordinates></Point></Placemark>
-<Placemark><name>12/6-2 09:00 디즈니랜드 파리 (디즈니랜드 파크)</name><description>오픈런: 피터팬 → 성·용의 동굴 → 앨리스의 미로 → 보트·스몰 월드 → 노틸러스호 (상세 일정 버튼 참고)</description><Point><coordinates>2.7758,48.8722,0</coordinates></Point></Placemark>
-<Placemark><name>12/6-3 13:00 파이브가이즈 디즈니 빌리지</name><description>점심 · 파이브가이즈 (파크 입구 앞 디즈니 빌리지, 도보 약 5분) · 예약 없이 주문</description><Point><coordinates>2.7834,48.8679,0</coordinates></Point></Placemark>
-<Placemark><name>12/6-4 14:15 디즈니 어드벤처 월드</name><description>라따뚜이 어드벤처 → 월드 오브 프로즌 아렌델 마을</description><Point><coordinates>2.7797,48.8677,0</coordinates></Point></Placemark>
-<Placemark><name>12/6-5 16:45 디즈니랜드 파리 (디즈니랜드 파크)</name><description>메인 스트리트 크리스마스 조명·퍼레이드 (시간은 앱 확인)</description><Point><coordinates>2.7758,48.8722,0</coordinates></Point></Placemark>
-<Placemark><name>12/6-6 17:45 라발레 빌리지 아울렛</name><description>라발레 빌리지 아울렛 (시트 일정) · 숙소 바로 옆</description><Point><coordinates>2.79,48.854,0</coordinates></Point></Placemark>
-<Placemark><name>12/6-7 19:45 더 스테이크하우스</name><description>저녁 · 디즈니 빌리지 더 스테이크하우스 (디즈니랜드 파리 앱으로 예약 추천) · 대안 (근처): 브라세리 로잘리 · 더 로열 펍 · 카사 줄리아</description><Point><coordinates>2.7855,48.8701,0</coordinates></Point></Placemark>
-<Placemark><name>12/6-8 21:00 디즈니랜드 파리 (디즈니랜드 파크)</name><description>성 야간 쇼 (폐장 시간 맞춰, 앱 확인)</description><Point><coordinates>2.7758,48.8722,0</coordinates></Point></Placemark>
-<Placemark><name>12/6-9 22:00 목시 파리 발 데 유럽</name><description>숙소 복귀</description><Point><coordinates>2.786,48.853,0</coordinates></Point></Placemark>
+<Placemark><name>12/6 동선</name><styleUrl>#r126</styleUrl><LineString><coordinates>2.786,48.853,0 2.79,48.854,0 2.786,48.853,0 2.7834,48.8679,0 2.7797,48.8677,0 2.7758,48.8722,0 2.7758,48.8722,0 2.7861,48.8703,0 2.7758,48.8722,0 2.786,48.853,0</coordinates></LineString></Placemark>
+<Placemark><name>12/6-1 09:45 목시 파리 발 데 유럽</name><description>출발 · 아울렛은 숙소 바로 옆 (도보 약 5분)</description><Point><coordinates>2.786,48.853,0</coordinates></Point></Placemark>
+<Placemark><name>12/6-2 10:00 라발레 빌리지 아울렛</name><description>라발레 빌리지 아울렛 10:00~11:30 (10시 개장)</description><Point><coordinates>2.79,48.854,0</coordinates></Point></Placemark>
+<Placemark><name>12/6-3 11:40 목시 파리 발 데 유럽</name><description>쇼핑한 짐 숙소에 두기</description><Point><coordinates>2.786,48.853,0</coordinates></Point></Placemark>
+<Placemark><name>12/6-4 12:15 파이브가이즈 디즈니 빌리지</name><description>점심 · 파이브가이즈 (역에서 파크 가는 길 디즈니 빌리지 초입) · 예약 없이 카운터 주문 · 숙소에서 RER A 한 정거장 또는 도보 약 20분</description><Point><coordinates>2.7834,48.8679,0</coordinates></Point></Placemark>
+<Placemark><name>12/6-5 13:00 디즈니 어드벤처 월드</name><description>디즈니 입장 (보안검색) · 어드벤처 월드부터 → 라따뚜이 어드벤처 → 월드 오브 프로즌 아렌델 마을 · 16:15쯤 디즈니랜드 파크로 (입구끼리 도보 5분)</description><Point><coordinates>2.7797,48.8677,0</coordinates></Point></Placemark>
+<Placemark><name>12/6-6 16:45 디즈니랜드 파리 (디즈니랜드 파크)</name><description>메인 스트리트 크리스마스 조명·퍼레이드 (시간은 앱 확인)</description><Point><coordinates>2.7758,48.8722,0</coordinates></Point></Placemark>
+<Placemark><name>12/6-7 17:30 디즈니랜드 파리 (디즈니랜드 파크)</name><description>해 진 뒤 피터팬 → 성·용의 동굴 → 앨리스의 미로 (낮보다 대기 짧은 편 · 꼭 탈 기구는 프리미어 액세스 고려, 상세 일정 버튼 참고)</description><Point><coordinates>2.7758,48.8722,0</coordinates></Point></Placemark>
+<Placemark><name>12/6-8 19:45 디즈니 빌리지</name><description>저녁 · 디즈니 빌리지 식당가 · 대안 (근처): 브라세리 로잘리 · 더 로열 펍 · 카사 줄리아</description><Point><coordinates>2.7861,48.8703,0</coordinates></Point></Placemark>
+<Placemark><name>12/6-9 21:00 디즈니랜드 파리 (디즈니랜드 파크)</name><description>성 야간 쇼 (폐장 시간에 맞춰 열림, 정확한 시간은 당일 앱 확인)</description><Point><coordinates>2.7758,48.8722,0</coordinates></Point></Placemark>
+<Placemark><name>12/6-10 22:00 목시 파리 발 데 유럽</name><description>쇼 끝나고 숙소 복귀 (RER A 한 정거장)</description><Point><coordinates>2.786,48.853,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/7 루브르 · 오랑주리 · 바토무슈 · 튈르리 마켓</name><Style id="r127"><LineStyle><color>ffcd5f3a</color><width>4</width></LineStyle></Style>
 <Placemark><name>12/7 동선</name><styleUrl>#r127</styleUrl><LineString><coordinates>2.786,48.853,0 2.284,48.88,0 2.3284,48.865,0 2.3376,48.8606,0 2.3227,48.8638,0 2.3015,48.8645,0 2.306,48.864,0 2.3165,48.8672,0 2.3275,48.8635,0 2.284,48.88,0</coordinates></LineString></Placemark>
@@ -230,7 +231,7 @@ https://www.google.com/maps/search/?api=1&amp;query=Bateaux%20Mouches%20Pont%20d
 <Placemark><name>12/7-2 10:00 하얏트 리젠시 파리 에투알</name><description>짐 맡기기 → 지하철 1호선 포르트 마요역 → 튈르리역 (갈아타기 없이 7정거장, 약 20분)</description><Point><coordinates>2.284,48.88,0</coordinates></Point></Placemark>
 <Placemark><name>12/7-3 10:45 안젤리나</name><description>브런치 + 몽블랑 (시트 추천) · 튈르리역에서 도보 1분 · 루브르까지 도보 5분 · 대안 (근처): 르 카페 마를리 · 르 느무르 · 카페 베를레</description><Point><coordinates>2.3284,48.865,0</coordinates></Point></Placemark>
 <Placemark><name>12/7-4 12:00 루브르 박물관</name><description>12:00~15:00 (티켓 예약 완료)</description><Point><coordinates>2.3376,48.8606,0</coordinates></Point></Placemark>
-<Placemark><name>12/7-5 15:00 오랑주리 미술관</name><description>15:00~18:00 (티켓 예약 완료)</description><Point><coordinates>2.3227,48.8638,0</coordinates></Point></Placemark>
+<Placemark><name>12/7-5 15:00 오랑주리 미술관</name><description>15:00~16:30 (티켓 예약 완료 · 마지막 입장 17:15, 18시 폐관) · 나와서 콩코르드 광장 → 센강변 따라 알마 광장까지 산책 (약 2km, 40분) 또는 택시</description><Point><coordinates>2.3227,48.8638,0</coordinates></Point></Placemark>
 <Placemark><name>12/7-6 18:00 르 그랑 코로나</name><description>저녁 · 르 그랑 코로나 18:00 예약 완료 (랑트르코트 예약 불가로 변경) · 19:15 나와서 선착장까지 도보 약 3분</description><Point><coordinates>2.3015,48.8645,0</coordinates></Point></Placemark>
 <Placemark><name>12/7-7 19:30 바토무슈 선착장</name><description>바토무슈 탑승 19:30~21:00</description><Point><coordinates>2.306,48.864,0</coordinates></Point></Placemark>
 <Placemark><name>12/7-8 21:00 샹젤리제 크리스마스 마켓</name><description>10년 만의 샹젤리제 마켓 (월요일 22시 종료) · 선착장에서 콩코르드 방향</description><Point><coordinates>2.3165,48.8672,0</coordinates></Point></Placemark>
