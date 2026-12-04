@@ -213,7 +213,7 @@ https://www.google.com/maps/search/?api=1&amp;query=Bateaux%20Mouches%20Pont%20d
 <Placemark><name>12/5-3 20:45 발 데 유럽 쇼핑센터 식당가</name><description>저녁 · 숙소 근처 (시트 20:00~22:00 저녁) · 대안 (근처): 원더우즈 (에페메라) · 퍼 14 · 비스트로 51 (목시 호텔)</description><Point><coordinates>2.782,48.8535,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/6 디즈니랜드 파리 · 라발레 빌리지</name><Style id="r126"><LineStyle><color>ff7a3dc4</color><width>4</width></LineStyle></Style>
-<Placemark><name>12/6 동선</name><styleUrl>#r126</styleUrl><LineString><coordinates>2.786,48.853,0 2.79,48.854,0 2.786,48.853,0 2.7834,48.8679,0 2.7797,48.8677,0 2.7758,48.8722,0 2.7758,48.8722,0 2.7861,48.8703,0 2.7758,48.8722,0 2.786,48.853,0</coordinates></LineString></Placemark>
+<Placemark><name>12/6 동선</name><styleUrl>#r126</styleUrl><LineString><coordinates>2.786,48.853,0 2.79,48.854,0 2.786,48.853,0 2.7834,48.8679,0 2.7797,48.8677,0 2.7758,48.8722,0 2.7758,48.8722,0 2.7855,48.8701,0 2.7758,48.8722,0 2.786,48.853,0</coordinates></LineString></Placemark>
 <Placemark><name>12/6-1 09:45 목시 파리 발 데 유럽</name><description>출발 · 아울렛은 숙소 바로 옆 (도보 약 5분)</description><Point><coordinates>2.786,48.853,0</coordinates></Point></Placemark>
 <Placemark><name>12/6-2 10:00 라발레 빌리지 아울렛</name><description>라발레 빌리지 아울렛 10:00~11:30 (10시 개장)</description><Point><coordinates>2.79,48.854,0</coordinates></Point></Placemark>
 <Placemark><name>12/6-3 11:40 목시 파리 발 데 유럽</name><description>쇼핑한 짐 숙소에 두기</description><Point><coordinates>2.786,48.853,0</coordinates></Point></Placemark>
@@ -221,7 +221,7 @@ https://www.google.com/maps/search/?api=1&amp;query=Bateaux%20Mouches%20Pont%20d
 <Placemark><name>12/6-5 13:00 디즈니 어드벤처 월드</name><description>디즈니 입장 (보안검색) · 어드벤처 월드부터 → 라따뚜이 어드벤처 → 월드 오브 프로즌 아렌델 마을 · 16:15쯤 디즈니랜드 파크로 (입구끼리 도보 5분)</description><Point><coordinates>2.7797,48.8677,0</coordinates></Point></Placemark>
 <Placemark><name>12/6-6 16:45 디즈니랜드 파리 (디즈니랜드 파크)</name><description>메인 스트리트 크리스마스 조명·퍼레이드 (시간은 앱 확인)</description><Point><coordinates>2.7758,48.8722,0</coordinates></Point></Placemark>
 <Placemark><name>12/6-7 17:30 디즈니랜드 파리 (디즈니랜드 파크)</name><description>해 진 뒤 피터팬 → 성·용의 동굴 → 앨리스의 미로 (낮보다 대기 짧은 편 · 꼭 탈 기구는 프리미어 액세스 고려, 상세 일정 버튼 참고)</description><Point><coordinates>2.7758,48.8722,0</coordinates></Point></Placemark>
-<Placemark><name>12/6-8 19:45 디즈니 빌리지</name><description>저녁 · 디즈니 빌리지 식당가 · 대안 (근처): 브라세리 로잘리 · 더 로열 펍 · 카사 줄리아</description><Point><coordinates>2.7861,48.8703,0</coordinates></Point></Placemark>
+<Placemark><name>12/6-8 19:45 더 스테이크하우스</name><description>저녁 · 더 스테이크하우스 19:45 예약 완료 (디즈니 빌리지) · 21:00 성 야간 쇼 전에 나오기</description><Point><coordinates>2.7855,48.8701,0</coordinates></Point></Placemark>
 <Placemark><name>12/6-9 21:00 디즈니랜드 파리 (디즈니랜드 파크)</name><description>성 야간 쇼 (폐장 시간에 맞춰 열림, 정확한 시간은 당일 앱 확인)</description><Point><coordinates>2.7758,48.8722,0</coordinates></Point></Placemark>
 <Placemark><name>12/6-10 22:00 목시 파리 발 데 유럽</name><description>쇼 끝나고 숙소 복귀 (RER A 한 정거장)</description><Point><coordinates>2.786,48.853,0</coordinates></Point></Placemark>
 </Folder>
@@ -236,7 +236,7 @@ https://www.google.com/maps/search/?api=1&amp;query=Bateaux%20Mouches%20Pont%20d
 <Placemark><name>12/7-7 19:30 바토무슈 선착장</name><description>바토무슈 탑승 19:30~21:00</description><Point><coordinates>2.306,48.864,0</coordinates></Point></Placemark>
 <Placemark><name>12/7-8 21:00 샹젤리제 크리스마스 마켓</name><description>10년 만의 샹젤리제 마켓 (월요일 22시 종료) · 선착장에서 콩코르드 방향</description><Point><coordinates>2.3165,48.8672,0</coordinates></Point></Placemark>
 <Placemark><name>12/7-9 21:40 튈르리 크리스마스 마켓</name><description>콩코르드 광장 건너 튈르리 마켓 (시트 일정)</description><Point><coordinates>2.3275,48.8635,0</coordinates></Point></Placemark>
-<Placemark><name>12/7-10 22:00 하얏트 리젠시 파리 에투알</name><description>호텔 이동</description><Point><coordinates>2.284,48.88,0</coordinates></Point></Placemark>
+<Placemark><name>12/7-10 22:00 하얏트 리젠시 파리 에투알</name><description>호텔 이동 · 지하철 1호선 튈르리역 → 포르트 마요역 약 15분 (갈아타기 없음), 또는 택시 약 15분</description><Point><coordinates>2.284,48.88,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/8 베르사유 · 오르세 · 라파예트</name><Style id="r128"><LineStyle><color>ff7a9a2f</color><width>4</width></LineStyle></Style>
 <Placemark><name>12/8 동선</name><styleUrl>#r128</styleUrl><LineString><coordinates>2.284,48.88,0 2.1204,48.8049,0 2.3266,48.86,0 2.3258,48.8603,0 2.3296,48.8551,0 2.332,48.8738,0 2.3436,48.8686,0 2.284,48.88,0</coordinates></LineString></Placemark>
