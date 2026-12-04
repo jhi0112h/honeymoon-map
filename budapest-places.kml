@@ -7,10 +7,10 @@
 <Style id="cafe"><IconStyle><color>ff2b5a8a</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
 <Style id="night"><IconStyle><color>ffa83a7a</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
 <Folder><name>숙소·역</name>
-<Placemark><name>부다페스트 켈레티역</name><description>Budapest Keleti railway station · 페스트 동쪽
-12/16 빈발 기차 도착 (약 2시간 40분)
-팁: 숙소까지 택시 약 20분 (볼트 앱 사용 가능)
-https://www.google.com/maps/search/?api=1&amp;query=Budapest%20Keleti%20railway%20station%20Budapest</description><styleUrl>#hotel</styleUrl><Point><coordinates>19.0838,47.5003,0</coordinates></Point></Placemark>
+<Placemark><name>부다페스트 켈렌푈드역</name><description>Budapest-Kelenföld railway station · 부다 남서쪽
+12/16 12:58 빈발 기차 도착 (RJ 1031 · 4호차 3·4번, 10:27 출발)
+팁: 켈레티역이 아니라 켈렌푈드역에서 내림 (부다 쪽, 종점 전 역) · 숙소까지 택시(볼트 앱) 약 15~20분 · 지하철 M4 역과 연결
+https://www.google.com/maps/search/?api=1&amp;query=Budapest-Kelenf%C3%B6ld%20railway%20station%20Budapest</description><styleUrl>#hotel</styleUrl><Point><coordinates>19.0198,47.4644,0</coordinates></Point></Placemark>
 <Placemark><name>노보텔 부다페스트 다누베</name><description>Novotel Budapest Danube · 부다 강변
 숙소 12/16~12/19 · Bem rakpart 33-34 · 체크인 15:00 / 체크아웃 12:00
 팁: 강 건너 국회의사당이 정면으로 보이는 위치. 어부의 요새까지 오르막 도보 15분
@@ -175,9 +175,9 @@ https://www.google.com/maps/search/?api=1&amp;query=Danube%20night%20cruise%20Vi
 https://www.google.com/maps/search/?api=1&amp;query=Szimpla%20Kert%20Budapest</description><styleUrl>#night</styleUrl><Point><coordinates>19.0634,47.497,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/16 부다페스트 도착 · 부다 성 · 첫 야경</name><Style id="r1216"><LineStyle><color>ff2f91e0</color><width>4</width></LineStyle></Style>
-<Placemark><name>12/16 동선</name><styleUrl>#r1216</styleUrl><LineString><coordinates>19.0838,47.5003,0 19.0381,47.5091,0 19.03276,47.49774,0 19.0343,47.5017,0 19.0349,47.5022,0 19.0396,47.4962,0 19.0438,47.499,0 19.03164,47.49724,0 19.039,47.5065,0 19.0381,47.5091,0</coordinates></LineString></Placemark>
-<Placemark><name>12/16-1 12:40 부다페스트 켈레티역</name><description>빈발 기차 도착 (10:00 출발, 약 2시간 40분)</description><Point><coordinates>19.0838,47.5003,0</coordinates></Point></Placemark>
-<Placemark><name>12/16-2 13:15 노보텔 부다페스트 다누베</name><description>택시 20분 · 짐 맡기기 (체크인은 오후)</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
+<Placemark><name>12/16 동선</name><styleUrl>#r1216</styleUrl><LineString><coordinates>19.0198,47.4644,0 19.0381,47.5091,0 19.03276,47.49774,0 19.0343,47.5017,0 19.0349,47.5022,0 19.0396,47.4962,0 19.0438,47.499,0 19.03164,47.49724,0 19.039,47.5065,0 19.0381,47.5091,0</coordinates></LineString></Placemark>
+<Placemark><name>12/16-1 12:58 부다페스트 켈렌푈드역</name><description>빈발 기차 도착 (RJ 1031 · 4호차 3·4번, 10:27 출발) · 켈레티역 아님, 켈렌푈드역에서 내리기</description><Point><coordinates>19.0198,47.4644,0</coordinates></Point></Placemark>
+<Placemark><name>12/16-2 13:30 노보텔 부다페스트 다누베</name><description>켈렌푈드역에서 택시(볼트 앱) 약 15~20분 · 짐 맡기기 (체크인은 오후)</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
 <Placemark><name>12/16-3 14:00 스탠드25 비스트로</name><description>점심 (14:00 예약 완료) · 숙소에서 택시 약 7분 또는 도보 약 22분</description><Point><coordinates>19.03276,47.49774,0</coordinates></Point></Placemark>
 <Placemark><name>12/16-4 15:05 마차시 성당</name><description>마차시 성당 모자이크 지붕 · 스탠드25에서 오르막 도보 약 10분</description><Point><coordinates>19.0343,47.5017,0</coordinates></Point></Placemark>
 <Placemark><name>12/16-5 15:25 어부의 요새</name><description>일몰 15:55 · 국회의사당 뷰 (아래층 테라스 무료, 위층은 19시 이후 무료)</description><Point><coordinates>19.0349,47.5022,0</coordinates></Point></Placemark>
