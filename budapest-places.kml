@@ -166,8 +166,8 @@ https://www.google.com/maps/search/?api=1&amp;query=Szechenyi%20Chain%20Bridge%2
 팁: 오르막 약 30분. 추운 날은 택시로 올라가고 걸어서 내려오기
 https://www.google.com/maps/search/?api=1&amp;query=Gellert%20Hill%20Citadella%20Budapest</description><styleUrl>#night</styleUrl><Point><coordinates>19.0473,47.4868,0</coordinates></Point></Placemark>
 <Placemark><name>도나우 강 야경 크루즈</name><description>Danube night cruise Vigado ter · 페스트 중심
-국회의사당·왕궁 조명 사이로 1시간
-팁: 비거도 광장 선착장. 실내석 있는 배로 예약, 갑판에서 사진
+Legenda 고급 야경 크루즈 1시간 (예약 완료)
+팁: 페스트 7번 선착장(인터컨티넨탈~메리어트 사이) · 15분 전 도착 · 실내 선실에서 보다가 사진은 갑판에서
 https://www.google.com/maps/search/?api=1&amp;query=Danube%20night%20cruise%20Vigado%20ter%20Budapest</description><styleUrl>#night</styleUrl><Point><coordinates>19.0485,47.4955,0</coordinates></Point></Placemark>
 <Placemark><name>심플라 케르트</name><description>Szimpla Kert · 유대인 지구
 원조 루인 바
@@ -213,9 +213,9 @@ https://www.google.com/maps/search/?api=1&amp;query=Szimpla%20Kert%20Budapest</d
 <Placemark><name>12/18-6 14:15 자유의 다리</name><description>자유의 다리 건너기</description><Point><coordinates>19.0556,47.4859,0</coordinates></Point></Placemark>
 <Placemark><name>12/18-7 14:30 겔레르트 언덕 · 시타델라</name><description>시타델라에서 일몰 15:55 · 다리들 야경 (추우면 택시로 올라가기)</description><Point><coordinates>19.0473,47.4868,0</coordinates></Point></Placemark>
 <Placemark><name>12/18-8 16:45 뵈뢰슈머르티 광장 마켓</name><description>마지막 쇼핑 · 마켓과 바치 거리 (시트: 마지막 쇼핑)</description><Point><coordinates>19.0505,47.4969,0</coordinates></Point></Placemark>
-<Placemark><name>12/18-9 18:00 보르코냐</name><description>허니문 디너 · 미쉐린 와인 키친 (몇 주 전 예약)</description><Point><coordinates>19.052,47.4998,0</coordinates></Point></Placemark>
-<Placemark><name>12/18-10 20:30 도나우 강 야경 크루즈</name><description>도나우 강 야경 크루즈 1시간</description><Point><coordinates>19.0485,47.4955,0</coordinates></Point></Placemark>
-<Placemark><name>12/18-11 21:45 노보텔 부다페스트 다누베</name><description></description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
+<Placemark><name>12/18-9 18:00 보르코냐</name><description>허니문 디너 · 미쉐린 와인 키친 (예약 완료) · 20:10쯤 나와 선착장까지 도보 약 12분</description><Point><coordinates>19.052,47.4998,0</coordinates></Point></Placemark>
+<Placemark><name>12/18-10 20:40 도나우 강 야경 크루즈</name><description>도나우 강 야경 크루즈 20:40 예약 완료 (마이리얼트립 · Legenda 고급, 음료 1잔) · 페스트 7번 선착장(인터컨티넨탈~메리어트 호텔 사이) · 20:25까지 도착 · 바우처는 마이리얼트립 채팅</description><Point><coordinates>19.0485,47.4955,0</coordinates></Point></Placemark>
+<Placemark><name>12/18-11 21:50 노보텔 부다페스트 다누베</name><description>크루즈 21:40쯤 끝 · 택시 약 5분 또는 세체니 다리 건너 도보 약 25분</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/19 자유 시간 · 출국</name><Style id="r1219"><LineStyle><color>ff96877c</color><width>4</width></LineStyle></Style>
 <Placemark><name>12/19 동선</name><styleUrl>#r1219</styleUrl><LineString><coordinates>19.0381,47.5091,0 19.0498,47.4971,0 19.0535,47.5005,0 19.0476,47.4988,0 19.0381,47.5091,0 19.2556,47.4369,0</coordinates></LineString></Placemark>
