@@ -40,8 +40,8 @@ https://www.google.com/maps/search/?api=1&amp;query=Matthias%20Church%20Budapest
 팁: 왕궁 테라스에서 세체니 다리와 페스트 시가지 전망
 https://www.google.com/maps/search/?api=1&amp;query=Buda%20Castle%20Budapest</description><styleUrl>#sight</styleUrl><Point><coordinates>19.0396,47.4962,0</coordinates></Point></Placemark>
 <Placemark><name>국회의사당</name><description>Hungarian Parliament Building · 페스트 강변
-내부 가이드 투어 (온라인 예약)
-팁: 투어 시간 지정 예약. 보안검색 있어 15분 전 도착
+외관 · 코슈트 광장 정면과 강변 파사드 (실내 투어는 공식 매진이라 안 감)
+팁: 건너편 버차니 광장에서 보는 야경이 더 유명 · 실내는 당일 08:00 방문자 센터 현장표가 소량 있음
 https://www.google.com/maps/search/?api=1&amp;query=Hungarian%20Parliament%20Building%20Budapest</description><styleUrl>#sight</styleUrl><Point><coordinates>19.0457,47.5072,0</coordinates></Point></Placemark>
 <Placemark><name>도나우 강변의 신발</name><description>Shoes on the Danube Bank · 페스트 강변
 홀로코스트 추모 조형물
@@ -189,8 +189,8 @@ https://www.google.com/maps/search/?api=1&amp;query=Szimpla%20Kert%20Budapest</d
 </Folder>
 <Folder><name>12/17 국회의사당 · 대성당 · 온천 · 대성당 마켓</name><Style id="r1217"><LineStyle><color>ff7a3dc4</color><width>4</width></LineStyle></Style>
 <Placemark><name>12/17 동선</name><styleUrl>#r1217</styleUrl><LineString><coordinates>19.0381,47.5091,0 19.0457,47.5072,0 19.045,47.5045,0 19.0539,47.5009,0 19.0583,47.5025,0 19.0632,47.504,0 19.0778,47.515,0 19.0814,47.5186,0 19.0815,47.516,0 19.0633,47.4979,0 19.0634,47.497,0 19.0535,47.5005,0 19.0381,47.5091,0</coordinates></LineString></Placemark>
-<Placemark><name>12/17-1 08:20 노보텔 부다페스트 다누베</name><description>출발 · 투어 15분 전(8:45) 도착 · 버차니 광장역(도보 5분)에서 M2 한 정거장 코슈트 광장역, 또는 택시 약 10분</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
-<Placemark><name>12/17-2 09:00 국회의사당</name><description>국회의사당 가이드 투어 약 45분 (jegymester.hu 예약, 15분 전 도착)</description><Point><coordinates>19.0457,47.5072,0</coordinates></Point></Placemark>
+<Placemark><name>12/17-1 09:30 노보텔 부다페스트 다누베</name><description>출발 · 버차니 광장역(도보 5분)에서 M2 한 정거장 코슈트 광장역, 또는 강변 따라 머르기트 다리 건너 도보 약 30분</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
+<Placemark><name>12/17-2 09:45 국회의사당</name><description>외관 사진 · 코슈트 광장에서 정면, 강변 쪽으로 돌아 도나우 강 쪽 파사드 (실내 투어는 매진으로 안 감)</description><Point><coordinates>19.0457,47.5072,0</coordinates></Point></Placemark>
 <Placemark><name>12/17-3 10:15 도나우 강변의 신발</name><description>도나우 강변의 신발</description><Point><coordinates>19.045,47.5045,0</coordinates></Point></Placemark>
 <Placemark><name>12/17-4 10:45 성 이슈트반 대성당</name><description>성당 + 돔 전망대</description><Point><coordinates>19.0539,47.5009,0</coordinates></Point></Placemark>
 <Placemark><name>12/17-5 11:45 헝가리 국립 오페라극장</name><description>언드라시 거리 · 오페라극장 외관 (점심 가는 길에 지나가며)</description><Point><coordinates>19.0583,47.5025,0</coordinates></Point></Placemark>
