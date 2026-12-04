@@ -332,9 +332,72 @@
 "lat": 47.4875,
 "lng": 19.059,
 "t": "벽마다 메모, 바닥엔 땅콩 껍질",
-"tip": "양이 많아 2인 1~2메뉴. 중앙 시장 바로 맞은편",
+"tip": "양이 많아 2인 1~2메뉴. 중앙 시장 바로 맞은편 · 대안 (근처): 파카날 (중앙시장 2층) · 마켓 1897 · 첸트랄 카베하즈",
 "w": "Lángos",
 "img": "img/b-forsale.jpg"
+},
+{
+"k": "b-alt9-1",
+"n": "파카날 (중앙시장 2층)",
+"en": "Fakanál Étterem",
+"c": "food",
+"a": "페스트 남쪽",
+"lat": 47.4871,
+"lng": 19.0584,
+"t": "12/18 점심 포세일 펍 대안 · 포세일 펍에서 도보 1분 (길 건너 시장 2층)",
+"tip": "포세일 펍 줄이 길면 대안. 시장 2층 헝가리 가정식 셀프서비스 · 굴라시 수프·파프리카시·슈트루델 · 점심 라이브 음악 · 영업 금 09:00–17:30 · 예약 없이 입장 (12시대 붐빔) · 1인 약 4,000–7,000 HUF (추정) · 주소 Vámház krt. 1–3, 1093 Budapest",
+"links": [
+{
+"t": "공식/정보",
+"u": "https://fakanaletterem.hu/en/"
+},
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=Fakan%C3%A1l%20%C3%89tterem%20V%C3%A1mh%C3%A1z%20krt.%201%E2%80%933%2C%201093%20Budapest"
+}
+]
+},
+{
+"k": "b-alt9-2",
+"n": "마켓 1897",
+"en": "Market 1897 by Borbíróság",
+"c": "food",
+"a": "페스트 남쪽",
+"lat": 47.4867,
+"lng": 19.0602,
+"t": "12/18 점심 포세일 펍 대안 · 포세일 펍에서 도보 약 3분 (중앙시장 옆)",
+"tip": "포세일 펍 줄이 길면 대안. 현대 헝가리 비스트로 · 송아지 족 커틀릿·돼지머리 테린 · 헝가리 와인 강함 · 영업 금 11:30–22:30 · 온라인 예약(SevenRooms) · 전화 +36 30 240 9020 · 1인 약 8,000–14,000 HUF · 주소 Csarnok tér 5, 1093 Budapest",
+"links": [
+{
+"t": "공식/정보",
+"u": "https://market1897.com/en/"
+},
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=Market%201897%20by%20Borb%C3%ADr%C3%B3s%C3%A1g%20Csarnok%20t%C3%A9r%205%2C%201093%20Budapest"
+}
+]
+},
+{
+"k": "b-alt9-3",
+"n": "첸트랄 카베하즈",
+"en": "Centrál Kávéház",
+"c": "cafe",
+"a": "페스트 남쪽",
+"lat": 47.492,
+"lng": 19.0567,
+"t": "12/18 점심 포세일 펍 대안 · 포세일 펍에서 도보 약 8분",
+"tip": "포세일 펍 줄이 길면 대안. 1887년 문학 카페하우스 · 굴라시 수프·닭 파프리카시·슈니첼 · 점심 피아노 · 뉴욕 카페보다 한산 · 영업 금 09:00–24:00 · 온라인 예약(centralgrandcafe.hu) · 24시간 이내는 전화 +36 30 945 8058 · 1인 약 6,000–12,000 HUF (서비스료 15% 포함) · 주소 Károlyi utca 9, 1053 Budapest",
+"links": [
+{
+"t": "공식/정보",
+"u": "https://hungaryunlocked.com/central-cafe-budapest/"
+},
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=Centr%C3%A1l%20K%C3%A1v%C3%A9h%C3%A1z%20K%C3%A1rolyi%20utca%209%2C%201053%20Budapest"
+}
+]
 },
 {
 "k": "b-pestbuda",

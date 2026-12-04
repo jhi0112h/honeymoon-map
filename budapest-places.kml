@@ -95,8 +95,16 @@ https://www.google.com/maps/search/?api=1&amp;query=Getto%20Gulyas%20Budapest</d
 https://www.google.com/maps/search/?api=1&amp;query=Menza%20Budapest%20Budapest</description><styleUrl>#food</styleUrl><Point><coordinates>19.0632,47.504,0</coordinates></Point></Placemark>
 <Placemark><name>포세일 펍</name><description>For Sale Pub · 페스트 남쪽 · 점심·저녁
 벽마다 메모, 바닥엔 땅콩 껍질
-팁: 양이 많아 2인 1~2메뉴. 중앙 시장 바로 맞은편
+팁: 양이 많아 2인 1~2메뉴. 중앙 시장 바로 맞은편 · 대안 (근처): 파카날 (중앙시장 2층) · 마켓 1897 · 첸트랄 카베하즈
 https://www.google.com/maps/search/?api=1&amp;query=For%20Sale%20Pub%20Budapest</description><styleUrl>#food</styleUrl><Point><coordinates>19.059,47.4875,0</coordinates></Point></Placemark>
+<Placemark><name>파카날 (중앙시장 2층)</name><description>Fakanál Étterem · 페스트 남쪽
+12/18 점심 포세일 펍 대안 · 포세일 펍에서 도보 1분 (길 건너 시장 2층)
+팁: 포세일 펍 줄이 길면 대안. 시장 2층 헝가리 가정식 셀프서비스 · 굴라시 수프·파프리카시·슈트루델 · 점심 라이브 음악 · 영업 금 09:00–17:30 · 예약 없이 입장 (12시대 붐빔) · 1인 약 4,000–7,000 HUF (추정) · 주소 Vámház krt. 1–3, 1093 Budapest
+https://www.google.com/maps/search/?api=1&amp;query=Fakan%C3%A1l%20%C3%89tterem%20Budapest</description><styleUrl>#food</styleUrl><Point><coordinates>19.0584,47.4871,0</coordinates></Point></Placemark>
+<Placemark><name>마켓 1897</name><description>Market 1897 by Borbíróság · 페스트 남쪽
+12/18 점심 포세일 펍 대안 · 포세일 펍에서 도보 약 3분 (중앙시장 옆)
+팁: 포세일 펍 줄이 길면 대안. 현대 헝가리 비스트로 · 송아지 족 커틀릿·돼지머리 테린 · 헝가리 와인 강함 · 영업 금 11:30–22:30 · 온라인 예약(SevenRooms) · 전화 +36 30 240 9020 · 1인 약 8,000–14,000 HUF · 주소 Csarnok tér 5, 1093 Budapest
+https://www.google.com/maps/search/?api=1&amp;query=Market%201897%20by%20Borb%C3%ADr%C3%B3s%C3%A1g%20Budapest</description><styleUrl>#food</styleUrl><Point><coordinates>19.0602,47.4867,0</coordinates></Point></Placemark>
 <Placemark><name>페스트-부다 비스트로</name><description>Pest-Buda Bistro · 부다 성 지구 · 점심
 부다 성 지구 안 헝가리 비스트로 (12/16 예약 불가로 일정에서 제외)
 팁: 어부의 요새 가기 전 점심. 예약 추천
@@ -123,6 +131,10 @@ https://www.google.com/maps/search/?api=1&amp;query=Spoon%20The%20Boat%20Budapes
 https://www.google.com/maps/search/?api=1&amp;query=KOLL%C3%81ZS%20Brasserie%20%26%20Bar%20Budapest</description><styleUrl>#food</styleUrl><Point><coordinates>19.0476,47.4988,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>카페</name>
+<Placemark><name>첸트랄 카베하즈</name><description>Centrál Kávéház · 페스트 남쪽
+12/18 점심 포세일 펍 대안 · 포세일 펍에서 도보 약 8분
+팁: 포세일 펍 줄이 길면 대안. 1887년 문학 카페하우스 · 굴라시 수프·닭 파프리카시·슈니첼 · 점심 피아노 · 뉴욕 카페보다 한산 · 영업 금 09:00–24:00 · 온라인 예약(centralgrandcafe.hu) · 24시간 이내는 전화 +36 30 945 8058 · 1인 약 6,000–12,000 HUF (서비스료 15% 포함) · 주소 Károlyi utca 9, 1053 Budapest
+https://www.google.com/maps/search/?api=1&amp;query=Centr%C3%A1l%20K%C3%A1v%C3%A9h%C3%A1z%20Budapest</description><styleUrl>#cafe</styleUrl><Point><coordinates>19.0567,47.492,0</coordinates></Point></Placemark>
 <Placemark><name>제르보</name><description>Gerbeaud Budapest · 페스트 중심
 1858년 창업 카페 · 뵈뢰슈머르티 광장
 팁: 도보시 토르테·에스테르하지 케이크. 마켓 바로 앞
@@ -195,7 +207,7 @@ https://www.google.com/maps/search/?api=1&amp;query=Szimpla%20Kert%20Budapest</d
 <Placemark><name>12/18-1 09:00 중앙 시장</name><description>2층 랑고시 아침 · 파프리카 기념품</description><Point><coordinates>19.0583,47.487,0</coordinates></Point></Placemark>
 <Placemark><name>12/18-2 10:15 도하니 시나고그</name><description>금요일은 14시에 닫아서 오전에 (트램+도보 15분)</description><Point><coordinates>19.0606,47.4958,0</coordinates></Point></Placemark>
 <Placemark><name>12/18-3 11:30 뉴욕 카페</name><description>커피·디저트만 추천 (음식은 비싸고 평범하다는 평)</description><Point><coordinates>19.0705,47.4985,0</coordinates></Point></Placemark>
-<Placemark><name>12/18-4 12:45 포세일 펍</name><description>점심 · 양 많으니 2인 1~2메뉴</description><Point><coordinates>19.059,47.4875,0</coordinates></Point></Placemark>
+<Placemark><name>12/18-4 12:45 포세일 펍</name><description>점심 · 양 많으니 2인 1~2메뉴 · 대안 (근처): 파카날 (중앙시장 2층) · 마켓 1897 · 첸트랄 카베하즈</description><Point><coordinates>19.059,47.4875,0</coordinates></Point></Placemark>
 <Placemark><name>12/18-5 14:15 자유의 다리</name><description>자유의 다리 건너기</description><Point><coordinates>19.0556,47.4859,0</coordinates></Point></Placemark>
 <Placemark><name>12/18-6 14:30 겔레르트 언덕 · 시타델라</name><description>시타델라에서 일몰 15:55 · 다리들 야경 (추우면 택시로 올라가기)</description><Point><coordinates>19.0473,47.4868,0</coordinates></Point></Placemark>
 <Placemark><name>12/18-7 16:45 뵈뢰슈머르티 광장 마켓</name><description>마지막 쇼핑 · 마켓과 바치 거리 (시트: 마지막 쇼핑)</description><Point><coordinates>19.0505,47.4969,0</coordinates></Point></Placemark>

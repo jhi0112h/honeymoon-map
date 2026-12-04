@@ -57,7 +57,7 @@ https://www.google.com/maps/search/?api=1&amp;query=Spittelberg%20Christmas%20Ma
 https://www.google.com/maps/search/?api=1&amp;query=Upper%20Belvedere%20Vienna</description><styleUrl>#sight</styleUrl><Point><coordinates>16.3809,48.1915,0</coordinates></Point></Placemark>
 <Placemark><name>나슈마르크트</name><description>Naschmarkt Vienna · 카를스플라츠
 빈 최대 상설 시장 · 일요일 휴무
-팁: 치즈·올리브·말린 과일 시식. 노점 식당에서 가벼운 점심 가능
+팁: 치즈·올리브·말린 과일 시식. 노점 식당에서 가벼운 점심 가능 · 대안 (근처): 네니 암 나슈마르크트 · 우마르 피시 · 카페 드레슐러
 https://www.google.com/maps/search/?api=1&amp;query=Naschmarkt%20Vienna%20Vienna</description><styleUrl>#sight</styleUrl><Point><coordinates>16.3634,48.1987,0</coordinates></Point></Placemark>
 <Placemark><name>빈 국립 오페라극장</name><description>Vienna State Opera · 링 도로
 세계 3대 오페라극장
@@ -105,6 +105,14 @@ https://www.google.com/maps/search/?api=1&amp;query=Peterskirche%20Vienna%20Vien
 https://www.google.com/maps/search/?api=1&amp;query=LEPORELLO%20die%20Buchhandlung%20Singerstrasse%207%20Vienna</description><styleUrl>#sight</styleUrl><Point><coordinates>16.3732,48.2077,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>식당</name>
+<Placemark><name>네니 암 나슈마르크트</name><description>NENI am Naschmarkt · 카를스플라츠
+12/15 점심 나슈마르크트 대안 · 나슈마르크트 안 (중앙부)
+팁: 노점이 붐비거나 앉아서 먹고 싶으면 대안. 이스라엘·중동 퓨전 · 후무스·사비흐 · 점심 회전 빠름 · 영업 화 08:00–23:00 · 전화 +43 1 5852020 / 이메일 예약 · 예약금 요구 WhatsApp 사기 주의 공지 · 1인 약 €20–35 (추정) · 주소 Naschmarkt Stand 510, 1060 Wien
+https://www.google.com/maps/search/?api=1&amp;query=NENI%20am%20Naschmarkt%20Vienna</description><styleUrl>#food</styleUrl><Point><coordinates>16.3621,48.1979,0</coordinates></Point></Placemark>
+<Placemark><name>우마르 피시</name><description>Umar Fisch · 카를스플라츠
+12/15 점심 나슈마르크트 대안 · 나슈마르크트 안 (카를스플라츠 쪽 끝)
+팁: 노점이 붐비거나 앉아서 먹고 싶으면 대안. 미쉐린 가이드 수록 시장 해산물 식당 · 굴·참치 타르타르·생선 그릴 · 영업 화 11:00–22:00 · 공식 사이트 온라인 예약 · 전화 +43 1 587 04 56 · 1인 약 €35–60 (추정) · 주소 Naschmarkt Stand 76–79, 1060 Wien
+https://www.google.com/maps/search/?api=1&amp;query=Umar%20Fisch%20Vienna</description><styleUrl>#food</styleUrl><Point><coordinates>16.3655,48.1997,0</coordinates></Point></Placemark>
 <Placemark><name>피글뮐러</name><description>Figlmuller Wollzeile · 구시가 (슈테판플라츠) · 점심·저녁
 접시보다 큰 슈니첼
 팁: 예약 필수(온라인). 1인 1슈니첼 대신 2인 1개+샐러드도 충분
@@ -135,6 +143,10 @@ https://www.google.com/maps/search/?api=1&amp;query=Zum%20Schwarzen%20Kameel%20V
 https://www.google.com/maps/search/?api=1&amp;query=Bitzinger%20Wurstelstand%20Albertina%20Vienna</description><styleUrl>#food</styleUrl><Point><coordinates>16.3688,48.2041,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>카페</name>
+<Placemark><name>카페 드레슐러</name><description>Café Drechsler · 카를스플라츠
+12/15 점심 나슈마르크트 대안 · 나슈마르크트 길 건너 (도보 1분)
+팁: 노점이 붐비거나 앉아서 먹고 싶으면 대안. 시장 옆 오래된 비엔나 카페하우스 · 종일 브런치·카페 메뉴 · 앉아서 쉬어 가기 좋음 · 영업 화 08:00–16:00 (Falter 기준) · 예약 없이 입장 · 1인 약 €15–25 (추정) · 주소 Linke Wienzeile 22, 1060 Wien
+https://www.google.com/maps/search/?api=1&amp;query=Caf%C3%A9%20Drechsler%20Vienna</description><styleUrl>#cafe</styleUrl><Point><coordinates>16.3624,48.1985,0</coordinates></Point></Placemark>
 <Placemark><name>카페 자허</name><description>Cafe Sacher Wien · 링 도로
 원조 자허토르테 (시트)
 팁: 줄이 길어 오픈 직후나 늦은 오후. 포장 전용 매장은 줄이 짧음
@@ -180,7 +192,7 @@ https://www.google.com/maps/search/?api=1&amp;query=Krampuslauf%20Baden%20bei%20
 </Folder>
 <Folder><name>12/13 빈 도착 · 릴스 야경 코스 · 시청 광장 마켓</name><Style id="r1213"><LineStyle><color>ff2f91e0</color><width>4</width></LineStyle></Style>
 <Placemark><name>12/13 동선</name><styleUrl>#r1213</styleUrl><LineString><coordinates>16.3762,48.1851,0 16.379,48.183,0 16.3808,48.1922,0 16.3691,48.2031,0 16.3685,48.2045,0 16.3662,48.2047,0 16.3632,48.2063,0 16.361,48.2045,0 16.357,48.2108,0 16.379,48.183,0</coordinates></LineString></Placemark>
-<Placemark><name>12/13-1 16:19 빈 중앙역</name><description>프라하발 기차 도착 (12:36 출발)</description><Point><coordinates>16.3762,48.1851,0</coordinates></Point></Placemark>
+<Placemark><name>12/13-1 16:19 빈 중앙역</name><description>프라하발 기차 도착 (12:36 출발) · 점심은 기차 안에서 간단히 먹고 옴</description><Point><coordinates>16.3762,48.1851,0</coordinates></Point></Placemark>
 <Placemark><name>12/13-2 16:40 아디나 아파트먼트 호텔 비엔나 벨베데레</name><description>체크인 (중앙역에서 도보 5분)</description><Point><coordinates>16.379,48.183,0</coordinates></Point></Placemark>
 <Placemark><name>12/13-3 17:00 벨베데레 크리스마스 마켓</name><description>벨베데레 마켓 마지막 날 (숙소에서 도보 10분)</description><Point><coordinates>16.3808,48.1922,0</coordinates></Point></Placemark>
 <Placemark><name>12/13-4 17:30 빈 국립 오페라극장</name><description>트램 D로 이동 · 조명 켜진 오페라극장 (릴스 코스 시작)</description><Point><coordinates>16.3691,48.2031,0</coordinates></Point></Placemark>
@@ -216,7 +228,7 @@ https://www.google.com/maps/search/?api=1&amp;query=Krampuslauf%20Baden%20bei%20
 <Placemark><name>12/15-3 10:30 쇤브룬 크리스마스 마켓</name><description>궁전 앞 크리스마스 마켓 (시트)</description><Point><coordinates>16.3127,48.1857,0</coordinates></Point></Placemark>
 <Placemark><name>12/15-4 11:00 글로리에테</name><description>정원 언덕 오르기 · 카페에서 커피와 전망</description><Point><coordinates>16.3089,48.1781,0</coordinates></Point></Placemark>
 <Placemark><name>12/15-5 12:30 프라이라움 (곰인형 크리스마스 포토스팟)</name><description>곰인형 크리스마스 포토스팟 (지하철 U4→U6 베스트반호프역, 도보 5분)</description><Point><coordinates>16.3428,48.196,0</coordinates></Point></Placemark>
-<Placemark><name>12/15-6 13:15 나슈마르크트</name><description>마리아힐퍼 거리 따라 걷거나 U3로 이동 · 시장 노점에서 늦은 점심</description><Point><coordinates>16.3634,48.1987,0</coordinates></Point></Placemark>
+<Placemark><name>12/15-6 13:15 나슈마르크트</name><description>마리아힐퍼 거리 따라 걷거나 U3로 이동 · 시장 노점에서 늦은 점심 · 대안 (근처): 네니 암 나슈마르크트 · 우마르 피시 · 카페 드레슐러</description><Point><coordinates>16.3634,48.1987,0</coordinates></Point></Placemark>
 <Placemark><name>12/15-7 14:30 오스트리아 국립도서관 대회당</name><description>국립도서관 대회당 (화요일 개관)</description><Point><coordinates>16.3667,48.2061,0</coordinates></Point></Placemark>
 <Placemark><name>12/15-8 15:45 카페 자허</name><description>원조 자허토르테 (시트)</description><Point><coordinates>16.3699,48.2039,0</coordinates></Point></Placemark>
 <Placemark><name>12/15-9 17:15 훈데르트바서 하우스</name><description>트램으로 이동 · 알록달록 외관</description><Point><coordinates>16.394,48.2073,0</coordinates></Point></Placemark>
