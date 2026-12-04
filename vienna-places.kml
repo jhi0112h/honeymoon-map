@@ -8,8 +8,8 @@
 <Style id="night"><IconStyle><color>ffa83a7a</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
 <Folder><name>숙소·역</name>
 <Placemark><name>빈 중앙역</name><description>Wien Hauptbahnhof · 중앙역·벨베데레
-12/13 16:19 프라하발 기차 도착 · 12/16 10:00 부다페스트행 출발
-팁: 숙소까지 도보 약 10분. 부다페스트행 기차는 예약 필요(시트 메모)
+12/13 16:19 프라하발 기차 도착 · 12/16 10:27 부다페스트행 출발 (RJ 1031 · 4호차 3·4번)
+팁: 숙소까지 도보 약 5~10분. 12/16 기차는 부다페스트 켈렌푈드역(12:58) 도착
 https://www.google.com/maps/search/?api=1&amp;query=Wien%20Hauptbahnhof%20Vienna</description><styleUrl>#hotel</styleUrl><Point><coordinates>16.3762,48.1851,0</coordinates></Point></Placemark>
 <Placemark><name>아디나 아파트먼트 호텔 비엔나 벨베데레</name><description>Adina Apartment Hotel Vienna Belvedere · 중앙역·벨베데레
 숙소 12/13~12/16 · Canettistraße 3 (중앙역 남쪽) · 체크인 15:00 / 체크아웃 11:00
@@ -238,7 +238,7 @@ https://www.google.com/maps/search/?api=1&amp;query=Krampuslauf%20Baden%20bei%20
 </Folder>
 <Folder><name>12/16 빈 → 부다페스트</name><Style id="r1216"><LineStyle><color>ff96877c</color><width>4</width></LineStyle></Style>
 <Placemark><name>12/16 동선</name><styleUrl>#r1216</styleUrl><LineString><coordinates>16.379,48.183,0 16.3762,48.1851,0</coordinates></LineString></Placemark>
-<Placemark><name>12/16-1 09:15 아디나 아파트먼트 호텔 비엔나 벨베데레</name><description>체크아웃 (체크아웃 11:00이라 여유)</description><Point><coordinates>16.379,48.183,0</coordinates></Point></Placemark>
-<Placemark><name>12/16-2 10:00 빈 중앙역</name><description>부다페스트행 기차 (약 2시간 40분, 예약 필요) · 부다페스트 탭에 이어짐</description><Point><coordinates>16.3762,48.1851,0</coordinates></Point></Placemark>
+<Placemark><name>12/16-1 09:45 아디나 아파트먼트 호텔 비엔나 벨베데레</name><description>체크아웃 (11:00 마감) → 중앙역 도보 약 5분</description><Point><coordinates>16.379,48.183,0</coordinates></Point></Placemark>
+<Placemark><name>12/16-2 10:05 빈 중앙역</name><description>10:27 부다페스트행 기차 (RJ 1031 · 4호차 3·4번, 2시간 31분) · 12:58 켈렌푈드역 도착 · 부다페스트 탭에 이어짐</description><Point><coordinates>16.3762,48.1851,0</coordinates></Point></Placemark>
 </Folder>
 </Document></kml>
