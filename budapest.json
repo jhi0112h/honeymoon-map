@@ -1,16 +1,15 @@
 [
 {
-"k": "b-keleti",
-"n": "부다페스트 켈레티역",
-"en": "Budapest Keleti railway station",
+"k": "b-kelenfold",
+"n": "부다페스트 켈렌푈드역",
+"en": "Budapest-Kelenföld railway station",
 "c": "hotel",
-"a": "페스트 동쪽",
-"lat": 47.5003,
-"lng": 19.0838,
-"t": "12/16 빈발 기차 도착 (약 2시간 40분)",
-"tip": "숙소까지 택시 약 20분 (볼트 앱 사용 가능)",
-"w": "Budapest Keleti railway station",
-"img": "img/b-keleti.jpg"
+"a": "부다 남서쪽",
+"lat": 47.4644,
+"lng": 19.0198,
+"t": "12/16 12:58 빈발 기차 도착 (RJ 1031 · 4호차 3·4번, 10:27 출발)",
+"tip": "켈레티역이 아니라 켈렌푈드역에서 내림 (부다 쪽, 종점 전 역) · 숙소까지 택시(볼트 앱) 약 15~20분 · 지하철 M4 역과 연결",
+"w": "Budapest-Kelenföld railway station"
 },
 {
 "k": "b-hotel",
