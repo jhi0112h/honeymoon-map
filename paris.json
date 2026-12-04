@@ -165,6 +165,27 @@
 "w": "Musée d'Orsay"
 },
 {
+"k": "p-pouchard",
+"n": "푸샤르 파리",
+"en": "Pouchard Paris",
+"c": "sight",
+"a": "생제르맹",
+"lat": 48.8551,
+"lng": 2.3296,
+"t": "12/8 16:15 · 향수 부티크 (50 rue des Saints-Pères)",
+"tip": "옛 향수를 고증해 되살리는 니치 향수 하우스의 리브 고슈 매장. 화~토 11~19시(일·월 휴무로 알려짐, 방문 전 공식 사이트 확인) · 오르세에서 도보 약 10분",
+"links": [
+{
+"t": "공식 사이트",
+"u": "https://www.pouchardparis.com"
+},
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=Pouchard%2050%20rue%20des%20Saints-P%C3%A8res%20Paris"
+}
+]
+},
+{
 "k": "p-lafayette",
 "n": "갤러리 라파예트",
 "en": "Galeries Lafayette Haussmann",
@@ -172,7 +193,7 @@
 "a": "오페라",
 "lat": 48.8738,
 "lng": 2.332,
-"t": "12/8 16:30~18:30 쇼핑",
+"t": "12/8 17:15~18:30 쇼핑",
 "tip": "시트 추천 메모: 내부가 엄청 예쁨. 12월엔 돔 아래 대형 크리스마스 트리, 옥상 테라스 전망",
 "links": [
 {

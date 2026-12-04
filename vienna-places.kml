@@ -192,7 +192,7 @@ https://www.google.com/maps/search/?api=1&amp;query=Krampuslauf%20Baden%20bei%20
 </Folder>
 <Folder><name>12/13 빈 도착 · 릴스 야경 코스 · 시청 광장 마켓</name><Style id="r1213"><LineStyle><color>ff2f91e0</color><width>4</width></LineStyle></Style>
 <Placemark><name>12/13 동선</name><styleUrl>#r1213</styleUrl><LineString><coordinates>16.3762,48.1851,0 16.379,48.183,0 16.3808,48.1922,0 16.3691,48.2031,0 16.3685,48.2045,0 16.3662,48.2047,0 16.3632,48.2063,0 16.361,48.2045,0 16.357,48.2108,0 16.379,48.183,0</coordinates></LineString></Placemark>
-<Placemark><name>12/13-1 16:19 빈 중앙역</name><description>프라하발 기차 도착 (12:36 출발)</description><Point><coordinates>16.3762,48.1851,0</coordinates></Point></Placemark>
+<Placemark><name>12/13-1 16:19 빈 중앙역</name><description>프라하발 기차 도착 (12:36 출발) · 점심은 기차 안에서 간단히 먹고 옴</description><Point><coordinates>16.3762,48.1851,0</coordinates></Point></Placemark>
 <Placemark><name>12/13-2 16:40 아디나 아파트먼트 호텔 비엔나 벨베데레</name><description>체크인 (중앙역에서 도보 5분)</description><Point><coordinates>16.379,48.183,0</coordinates></Point></Placemark>
 <Placemark><name>12/13-3 17:00 벨베데레 크리스마스 마켓</name><description>벨베데레 마켓 마지막 날 (숙소에서 도보 10분)</description><Point><coordinates>16.3808,48.1922,0</coordinates></Point></Placemark>
 <Placemark><name>12/13-4 17:30 빈 국립 오페라극장</name><description>트램 D로 이동 · 조명 켜진 오페라극장 (릴스 코스 시작)</description><Point><coordinates>16.3691,48.2031,0</coordinates></Point></Placemark>
