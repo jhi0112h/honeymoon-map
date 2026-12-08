@@ -193,7 +193,7 @@
 "a": "오페라",
 "lat": 48.8738,
 "lng": 2.332,
-"t": "12/8 18:15~18:30 유리 돔과 크리스마스 트리",
+"t": "12/8 18:00~18:15 유리 돔과 크리스마스 트리",
 "tip": "시트 추천 메모: 내부가 엄청 예쁨. 12월엔 돔 아래 대형 크리스마스 트리, 옥상 테라스 전망",
 "links": [
 {
@@ -203,6 +203,28 @@
 ],
 "w": "Galeries Lafayette",
 "img": "img/p-lafayette.jpg"
+},
+{
+"k": "p-polene",
+"n": "폴렌느 리슐리외점",
+"en": "Polène Paris Richelieu",
+"c": "sight",
+"a": "오페라",
+"lat": 48.8685,
+"lng": 2.338,
+"t": "12/8 18:25~18:40 · 가방 브랜드 본점 격 매장 · 라파예트에서 도보 약 10분",
+"tip": "69 rue de Richelieu. 매일 10:00~19:30 (공식 사이트). 포포라레까지 도보 약 5분. 다른 파리 매장: 봉 마르셰 백화점 1층(24 rue de Sèvres), 샹젤리제 롱푸앵(2 Rond-Point des Champs-Élysées)",
+"links": [
+{
+"t": "공식 매장 안내",
+"u": "https://nl.polene-paris.com/blogs/stores/paris"
+},
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=Pol%C3%A8ne%2069%20rue%20de%20Richelieu%2075002%20Paris"
+}
+],
+"w": "Polène Paris"
 },
 {
 "k": "p-marais",
