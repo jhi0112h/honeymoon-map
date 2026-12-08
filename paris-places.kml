@@ -26,11 +26,11 @@ https://www.google.com/maps/search/?api=1&amp;query=Gare%20de%20l%27Est%20luggag
 </Folder>
 <Folder><name>크리스마스 마켓</name>
 <Placemark><name>튈르리 크리스마스 마켓</name><description>Tuileries Christmas Market · 중심가
-12/7 21:00~22:00
-팁: 튈르리 정원 리볼리 거리 쪽. 운영 기간·마감 시간은 출발 전 확인
+12/8 21:15~22:15 · 2026.11.14~2027.1.3
+팁: 튈르리 정원 리볼리 거리 쪽. 매일 11시~23:30쯤 (paris.fr은 23:45). 입장 무료, 놀이기구는 유료
 https://www.google.com/maps/search/?api=1&amp;query=Tuileries%20Christmas%20Market%20Paris</description><styleUrl>#xmas</styleUrl><Point><coordinates>2.3275,48.8635,0</coordinates></Point></Placemark>
 <Placemark><name>샹젤리제 크리스마스 마켓</name><description>Champs-Elysees Christmas Market · 샹젤리제
-10년 만에 다시 열리는 마켓 · 2026.11.22~2027.1.4
+12/8 20:00~21:15 · 10년 만에 다시 열리는 마켓 · 2026.11.22~2027.1.4
 팁: 샹젤리제~콩코르드 광장 사이. 월~목 10~22시, 금~일 10~23시, 12/24 20시 종료·12/31 휴장. 공예품 오두막, 뱅쇼, 공연, 아이스링크
 https://www.google.com/maps/search/?api=1&amp;query=Champs-Elysees%20Christmas%20Market%20Paris</description><styleUrl>#xmas</styleUrl><Point><coordinates>2.3165,48.8672,0</coordinates></Point></Placemark>
 </Folder>
@@ -223,8 +223,8 @@ https://www.google.com/maps/search/?api=1&amp;query=Bateaux%20Mouches%20Pont%20d
 <Placemark><name>12/6-7 21:00 디즈니랜드 파리 (디즈니랜드 파크)</name><description>성 야간 쇼 (폐장 시간에 맞춰 열림, 정확한 시간은 당일 앱 확인)</description><Point><coordinates>2.7758,48.8722,0</coordinates></Point></Placemark>
 <Placemark><name>12/6-8 22:00 목시 파리 발 데 유럽</name><description>쇼 끝나고 숙소 복귀 (RER A 한 정거장)</description><Point><coordinates>2.786,48.853,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>12/7 루브르 · 오랑주리 · 바토무슈 · 튈르리 마켓</name><Style id="r127"><LineStyle><color>ffcd5f3a</color><width>4</width></LineStyle></Style>
-<Placemark><name>12/7 동선</name><styleUrl>#r127</styleUrl><LineString><coordinates>2.786,48.853,0 2.284,48.88,0 2.3284,48.865,0 2.3376,48.8606,0 2.3227,48.8638,0 2.3015,48.8645,0 2.306,48.864,0 2.3165,48.8672,0 2.3275,48.8635,0 2.284,48.88,0</coordinates></LineString></Placemark>
+<Folder><name>12/7 루브르 · 오랑주리 · 바토무슈</name><Style id="r127"><LineStyle><color>ffcd5f3a</color><width>4</width></LineStyle></Style>
+<Placemark><name>12/7 동선</name><styleUrl>#r127</styleUrl><LineString><coordinates>2.786,48.853,0 2.284,48.88,0 2.3284,48.865,0 2.3376,48.8606,0 2.3227,48.8638,0 2.3015,48.8645,0 2.306,48.864,0 2.284,48.88,0</coordinates></LineString></Placemark>
 <Placemark><name>12/7-1 08:00 목시 파리 발 데 유럽</name><description>우버 예약(Comfort급, 요금 확정)으로 하얏트 이동 · 출근 시간이라 약 1시간 20분</description><Point><coordinates>2.786,48.853,0</coordinates></Point></Placemark>
 <Placemark><name>12/7-2 10:00 하얏트 리젠시 파리 에투알</name><description>짐 맡기기 → 지하철 1호선 포르트 마요역 → 튈르리역 (갈아타기 없이 7정거장, 약 20분)</description><Point><coordinates>2.284,48.88,0</coordinates></Point></Placemark>
 <Placemark><name>12/7-3 10:45 안젤리나</name><description>브런치 + 몽블랑 (시트 추천) · 튈르리역에서 도보 1분 · 루브르까지 도보 5분 · 대안 (근처): 르 카페 마를리 · 르 느무르 · 카페 베를레</description><Point><coordinates>2.3284,48.865,0</coordinates></Point></Placemark>
@@ -232,12 +232,10 @@ https://www.google.com/maps/search/?api=1&amp;query=Bateaux%20Mouches%20Pont%20d
 <Placemark><name>12/7-5 15:00 오랑주리 미술관</name><description>15:00~16:30 (티켓 예약 완료 · 마지막 입장 17:15, 18시 폐관) · 나와서 콩코르드 광장 → 센강변 따라 알마 광장까지 산책 (약 2km, 40분) 또는 택시</description><Point><coordinates>2.3227,48.8638,0</coordinates></Point></Placemark>
 <Placemark><name>12/7-6 18:00 르 그랑 코로나</name><description>저녁 · 르 그랑 코로나 18:00 예약 완료 (랑트르코트 예약 불가로 변경) · 19:15 나와서 선착장까지 도보 약 3분</description><Point><coordinates>2.3015,48.8645,0</coordinates></Point></Placemark>
 <Placemark><name>12/7-7 19:30 바토무슈 선착장</name><description>바토무슈 탑승 19:30~21:00</description><Point><coordinates>2.306,48.864,0</coordinates></Point></Placemark>
-<Placemark><name>12/7-8 21:00 샹젤리제 크리스마스 마켓</name><description>10년 만의 샹젤리제 마켓 (월요일 22시 종료) · 선착장에서 콩코르드 방향</description><Point><coordinates>2.3165,48.8672,0</coordinates></Point></Placemark>
-<Placemark><name>12/7-9 21:40 튈르리 크리스마스 마켓</name><description>콩코르드 광장 건너 튈르리 마켓 (시트 일정)</description><Point><coordinates>2.3275,48.8635,0</coordinates></Point></Placemark>
-<Placemark><name>12/7-10 22:00 하얏트 리젠시 파리 에투알</name><description>호텔 이동 · 지하철 1호선 튈르리역 → 포르트 마요역 약 15분 (갈아타기 없음), 또는 택시 약 15분</description><Point><coordinates>2.284,48.88,0</coordinates></Point></Placemark>
+<Placemark><name>12/7-8 21:00 하얏트 리젠시 파리 에투알</name><description>호텔 이동 · 선착장에서 택시 약 15분 (크리스마스 마켓은 12/8 저녁으로 옮김)</description><Point><coordinates>2.284,48.88,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>12/8 베르사유 · 오르세 · 라파예트</name><Style id="r128"><LineStyle><color>ff7a9a2f</color><width>4</width></LineStyle></Style>
-<Placemark><name>12/8 동선</name><styleUrl>#r128</styleUrl><LineString><coordinates>2.284,48.88,0 2.1204,48.8049,0 2.3266,48.86,0 2.3258,48.8603,0 2.3296,48.8551,0 2.332,48.8738,0 2.3436,48.8686,0 2.284,48.88,0</coordinates></LineString></Placemark>
+<Folder><name>12/8 베르사유 · 오르세 · 라파예트 · 크리스마스 마켓</name><Style id="r128"><LineStyle><color>ff7a9a2f</color><width>4</width></LineStyle></Style>
+<Placemark><name>12/8 동선</name><styleUrl>#r128</styleUrl><LineString><coordinates>2.284,48.88,0 2.1204,48.8049,0 2.3266,48.86,0 2.3258,48.8603,0 2.3296,48.8551,0 2.332,48.8738,0 2.3436,48.8686,0 2.3165,48.8672,0 2.3275,48.8635,0 2.284,48.88,0</coordinates></LineString></Placemark>
 <Placemark><name>12/8-1 08:00 하얏트 리젠시 파리 에투알</name><description>호텔 출발</description><Point><coordinates>2.284,48.88,0</coordinates></Point></Placemark>
 <Placemark><name>12/8-2 10:00 베르사유 궁전</name><description>10:00~13:00 · RER C (티켓 예약 완료)</description><Point><coordinates>2.1204,48.8049,0</coordinates></Point></Placemark>
 <Placemark><name>12/8-3 14:00 오르세 미술관</name><description>이동 13:00~14:00 · 관람 14:00~16:00 (줄이 길어 예약 시간 맞춰)</description><Point><coordinates>2.3266,48.86,0</coordinates></Point></Placemark>
@@ -245,7 +243,9 @@ https://www.google.com/maps/search/?api=1&amp;query=Bateaux%20Mouches%20Pont%20d
 <Placemark><name>12/8-5 16:15 푸샤르 파리</name><description>향수 부티크 구경 (16:15~16:50) · 오르세에서 도보 약 10분</description><Point><coordinates>2.3296,48.8551,0</coordinates></Point></Placemark>
 <Placemark><name>12/8-6 17:15 갤러리 라파예트</name><description>쇼핑 17:15~18:30 · 생제르맹에서 메트로 약 20분</description><Point><coordinates>2.332,48.8738,0</coordinates></Point></Placemark>
 <Placemark><name>12/8-7 18:45 피제리아 포포라레</name><description>저녁 · 피제리아 포포라레 18:45 예약 완료 (샤르티에 예약 불가로 변경)</description><Point><coordinates>2.3436,48.8686,0</coordinates></Point></Placemark>
-<Placemark><name>12/8-8  하얏트 리젠시 파리 에투알</name><description></description><Point><coordinates>2.284,48.88,0</coordinates></Point></Placemark>
+<Placemark><name>12/8-8 20:00 샹젤리제 크리스마스 마켓</name><description>샹젤리제 크리스마스 마켓 (화요일 22시 종료라 먼저) · 포포라레에서 택시 약 15분 · 콩코르드 광장 쪽으로 걸으며 구경</description><Point><coordinates>2.3165,48.8672,0</coordinates></Point></Placemark>
+<Placemark><name>12/8-9 21:15 튈르리 크리스마스 마켓</name><description>콩코르드 광장 건너 튈르리 마켓 (23:30쯤까지) · 뱅쇼·관람차</description><Point><coordinates>2.3275,48.8635,0</coordinates></Point></Placemark>
+<Placemark><name>12/8-10 22:15 하얏트 리젠시 파리 에투알</name><description>호텔 이동 · 지하철 1호선 튈르리역 → 포르트 마요역 약 15분 (갈아타기 없음), 또는 택시 약 15분</description><Point><coordinates>2.284,48.88,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/9 마레 쇼핑 · 프라하로</name><Style id="r129"><LineStyle><color>ff96877c</color><width>4</width></LineStyle></Style>
 <Placemark><name>12/9 동선</name><styleUrl>#r129</styleUrl><LineString><coordinates>2.284,48.88,0 2.3592,48.8768,0 2.3634,48.8714,0 2.362,48.859,0 2.3657,48.8556,0 2.3592,48.8768,0 2.5479,49.0097,0 2.5479,49.0097,0</coordinates></LineString></Placemark>
