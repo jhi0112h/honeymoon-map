@@ -135,7 +135,7 @@
 "a": "베르사유",
 "lat": 48.8049,
 "lng": 2.1204,
-"t": "12/8 10:00~13:00 · RER C · 티켓 예약 완료",
+"t": "12/8 10:00~11:30 · RER C · 티켓 예약 완료",
 "tip": "시트 추천 메모: 실내는 괜찮지만 겨울이라 정원은 볼 거 없음. 월요일 휴관(12/8 화요일 OK)",
 "links": [
 {
@@ -193,7 +193,7 @@
 "a": "오페라",
 "lat": 48.8738,
 "lng": 2.332,
-"t": "12/8 17:15~18:30 쇼핑",
+"t": "12/8 16:00~16:25 유리 돔과 크리스마스 트리",
 "tip": "시트 추천 메모: 내부가 엄청 예쁨. 12월엔 돔 아래 대형 크리스마스 트리, 옥상 테라스 전망",
 "links": [
 {
@@ -475,6 +475,51 @@
 "w": "Le Grand Corona Paris"
 },
 {
+"k": "p-bonneexcuse",
+"n": "라 본 엑스퀴즈",
+"en": "La Bonne Excuse",
+"c": "food",
+"m": "점심",
+"a": "중심가",
+"lat": 48.8585,
+"lng": 2.3285,
+"t": "12/8 12:30 점심 · 프렌치 비스트로 · 평점 4.7 (리뷰 약 790개) · 오르세에서 도보 약 5분",
+"tip": "48 rue de Verneuil. 작은 식당이라 오전에 전화 예약 추천 (+33 1 42 61 50 21) · 일·월 휴무로 알려져 있어 화요일 점심 OK (영업시간 공식 확인 못 함) · 대안 (근처): 아사나벨 · 레 장티케르",
+"links": [
+{
+"t": "Gault&Millau",
+"u": "https://fr.gaultmillau.com/fr/restaurant/la-bonne-excuse"
+},
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=La%20Bonne%20Excuse%2048%20rue%20de%20Verneuil%2075007%20Paris"
+}
+],
+"w": "La Bonne Excuse"
+},
+{
+"k": "p-assanabel",
+"n": "아사나벨 생제르맹",
+"en": "Assanabel Saint-Germain",
+"c": "food",
+"a": "중심가",
+"lat": 48.8556,
+"lng": 2.3343,
+"t": "12/8 점심 라 본 엑스퀴즈 대안 · 레바논 음식 · 평점 4.8 · 오르세에서 도보 약 10분",
+"tip": "38 rue Jacob. 점심 12:00~14:30 · 메제·그릴, 비프 부르기뇽도 평이 좋음 · 오픈테이블 예약 가능",
+"links": [
+{
+"t": "오픈테이블",
+"u": "https://opentable.ca/r/restaurant-assanabel-saint-germain-des-pres-cuisine-libanaise-paris"
+},
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=Assanabel%2038%20rue%20Jacob%2075006%20Paris"
+}
+],
+"w": "Assanabel Saint-Germain"
+},
+{
 "k": "p-campana",
 "n": "카페 캄파나 (오르세 미술관)",
 "en": "Cafe Campana Musee d'Orsay",
@@ -482,8 +527,8 @@
 "a": "중심가",
 "lat": 48.8603,
 "lng": 2.3258,
-"t": "오르세 5층 대형 시계 옆 카페",
-"tip": "미술관 입장권 필요. 12/8 베르사유에서 넘어와 늦은 점심 겸 휴식 · 대안 (근처): 오르세 미술관 레스토랑 · 카페 드 라 가르 (오르세) · 레 장티케르",
+"t": "오르세 5층 대형 시계 옆 카페 · 12/8 관람 중 쉬어 가기 (선택)",
+"tip": "미술관 입장권 필요. 관람 중 커피·디저트로 쉬어 가기 · 12/8 점심은 오르세 밖 라 본 엑스퀴즈로 변경",
 "w": "Musée d'Orsay"
 },
 {
