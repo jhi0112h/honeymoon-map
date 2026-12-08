@@ -64,9 +64,13 @@ https://www.google.com/maps/search/?api=1&amp;query=Musee%20d%27Orsay%20Paris</d
 팁: 옛 향수를 고증해 되살리는 니치 향수 하우스의 리브 고슈 매장. 화~토 11~19시(일·월 휴무로 알려짐, 방문 전 공식 사이트 확인) · 오르세에서 도보 약 10분
 https://www.google.com/maps/search/?api=1&amp;query=Pouchard%20Paris%20Paris</description><styleUrl>#sight</styleUrl><Point><coordinates>2.3296,48.8551,0</coordinates></Point></Placemark>
 <Placemark><name>갤러리 라파예트</name><description>Galeries Lafayette Haussmann · 오페라
-12/8 18:15~18:30 유리 돔과 크리스마스 트리
+12/8 18:00~18:15 유리 돔과 크리스마스 트리
 팁: 시트 추천 메모: 내부가 엄청 예쁨. 12월엔 돔 아래 대형 크리스마스 트리, 옥상 테라스 전망
 https://www.google.com/maps/search/?api=1&amp;query=Galeries%20Lafayette%20Haussmann%20Paris</description><styleUrl>#sight</styleUrl><Point><coordinates>2.332,48.8738,0</coordinates></Point></Placemark>
+<Placemark><name>폴렌느 리슐리외점</name><description>Polène Paris Richelieu · 오페라
+12/8 18:25~18:40 · 가방 브랜드 본점 격 매장 · 라파예트에서 도보 약 10분
+팁: 69 rue de Richelieu. 매일 10:00~19:30 (공식 사이트). 포포라레까지 도보 약 5분. 다른 파리 매장: 봉 마르셰 백화점 1층(24 rue de Sèvres), 샹젤리제 롱푸앵(2 Rond-Point des Champs-Élysées)
+https://www.google.com/maps/search/?api=1&amp;query=Pol%C3%A8ne%20Paris%20Richelieu%20Paris</description><styleUrl>#sight</styleUrl><Point><coordinates>2.338,48.8685,0</coordinates></Point></Placemark>
 <Placemark><name>마레 지구</name><description>Le Marais Paris · 마레
 12/9 08:00~11:00 쇼핑
 팁: 시트 메모: 짐 맡길 곳 찾아야 함 → 파리 동역 짐 보관소. 상점은 10~11시에 여는 곳이 많아 너무 이르면 문 닫혀 있음
@@ -246,19 +250,20 @@ https://www.google.com/maps/search/?api=1&amp;query=Arc%20de%20Triomphe%20Paris<
 <Placemark><name>12/7-7 19:30 바토무슈 선착장</name><description>바토무슈 탑승 19:30~21:00</description><Point><coordinates>2.306,48.864,0</coordinates></Point></Placemark>
 <Placemark><name>12/7-8 21:00 하얏트 리젠시 파리 에투알</name><description>호텔 이동 · 선착장에서 택시 약 15분 (크리스마스 마켓은 12/8 저녁으로 옮김)</description><Point><coordinates>2.284,48.88,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>12/8 베르사유 · 오르세 · 마레 · 라파예트 · 샹젤리제 마켓 · 개선문</name><Style id="r128"><LineStyle><color>ff7a9a2f</color><width>4</width></LineStyle></Style>
-<Placemark><name>12/8 동선</name><styleUrl>#r128</styleUrl><LineString><coordinates>2.284,48.88,0 2.1204,48.8049,0 2.3285,48.8585,0 2.3266,48.86,0 2.3296,48.8551,0 2.362,48.859,0 2.332,48.8738,0 2.3436,48.8686,0 2.3165,48.8672,0 2.295,48.8738,0 2.284,48.88,0</coordinates></LineString></Placemark>
+<Folder><name>12/8 베르사유 · 오르세 · 마레 · 라파예트 · 폴렌느 · 샹젤리제 마켓 · 개선문</name><Style id="r128"><LineStyle><color>ff7a9a2f</color><width>4</width></LineStyle></Style>
+<Placemark><name>12/8 동선</name><styleUrl>#r128</styleUrl><LineString><coordinates>2.284,48.88,0 2.1204,48.8049,0 2.3285,48.8585,0 2.3266,48.86,0 2.3296,48.8551,0 2.362,48.859,0 2.332,48.8738,0 2.338,48.8685,0 2.3436,48.8686,0 2.3165,48.8672,0 2.295,48.8738,0 2.284,48.88,0</coordinates></LineString></Placemark>
 <Placemark><name>12/8-1 08:00 하얏트 리젠시 파리 에투알</name><description>호텔 출발</description><Point><coordinates>2.284,48.88,0</coordinates></Point></Placemark>
 <Placemark><name>12/8-2 10:00 베르사유 궁전</name><description>10:00~11:30 (티켓 예약 완료) · 11:30에 나와서 역까지 도보 10분</description><Point><coordinates>2.1204,48.8049,0</coordinates></Point></Placemark>
 <Placemark><name>12/8-3 12:30 라 본 엑스퀴즈</name><description>점심 12:30~13:45 · RER C 베르사유 샤토 리브 고슈역 11:45쯤 → 뮈제 도르세역 약 40분, 역에서 도보 5분 · 오전에 전화 예약 추천 · 대안 (근처): 아사나벨 · 레 장티케르</description><Point><coordinates>2.3285,48.8585,0</coordinates></Point></Placemark>
 <Placemark><name>12/8-4 14:00 오르세 미술관</name><description>관람 14:00~15:00 (1시간, 예약 시간 맞춰) · 쉬고 싶으면 5층 카페 캄파나</description><Point><coordinates>2.3266,48.86,0</coordinates></Point></Placemark>
 <Placemark><name>12/8-5 15:10 푸샤르 파리</name><description>향수 부티크 구경 15:10~15:40 · 오르세에서 도보 약 10분</description><Point><coordinates>2.3296,48.8551,0</coordinates></Point></Placemark>
-<Placemark><name>12/8-6 16:05 마레 지구</name><description>마레 쇼핑 16:05~17:50 · 푸샤르에서 택시 15~20분 또는 지하철 약 20분 · 상점은 화요일 대부분 19~20시까지</description><Point><coordinates>2.362,48.859,0</coordinates></Point></Placemark>
-<Placemark><name>12/8-7 18:15 갤러리 라파예트</name><description>유리 돔과 크리스마스 트리 18:15~18:30 · 마레에서 8호선 생세바스티앵-프루아사르역 → 오페라역 (문 앞에서 문 앞까지 약 25분) · 저녁 시간대라 붐빔</description><Point><coordinates>2.332,48.8738,0</coordinates></Point></Placemark>
-<Placemark><name>12/8-8 18:45 피제리아 포포라레</name><description>저녁 · 피제리아 포포라레 18:45 예약 완료 · 라파예트에서 도보 약 15분</description><Point><coordinates>2.3436,48.8686,0</coordinates></Point></Placemark>
-<Placemark><name>12/8-9 20:00 샹젤리제 크리스마스 마켓</name><description>샹젤리제 크리스마스 마켓 20:00~22:00 (화요일 22시 종료) · 포포라레에서 택시 약 15분, 콩코르드 광장 쪽에서 내려 롱푸앵(원형 교차로) 방향으로 걸으며 구경</description><Point><coordinates>2.3165,48.8672,0</coordinates></Point></Placemark>
-<Placemark><name>12/8-10 22:15 개선문</name><description>개선문 야경 · 마켓 끝(롱푸앵)에서 샹젤리제 거리 따라 도보 약 15분, 또는 1호선 프랭클린 D. 루스벨트역 → 샤를 드 골-에투알역 2정거장 · 사진 찍고 마무리</description><Point><coordinates>2.295,48.8738,0</coordinates></Point></Placemark>
-<Placemark><name>12/8-11 22:40 하얏트 리젠시 파리 에투알</name><description>호텔 이동 · 지하철 1호선 샤를 드 골-에투알역 → 포르트 마요역 한 정거장 (약 3분), 또는 택시 약 5분</description><Point><coordinates>2.284,48.88,0</coordinates></Point></Placemark>
+<Placemark><name>12/8-6 16:05 마레 지구</name><description>마레 쇼핑 16:05~17:35 · 푸샤르에서 택시 15~20분 또는 지하철 약 20분 · 상점은 화요일 대부분 19~20시까지</description><Point><coordinates>2.362,48.859,0</coordinates></Point></Placemark>
+<Placemark><name>12/8-7 18:00 갤러리 라파예트</name><description>유리 돔과 크리스마스 트리 18:00~18:15 · 마레에서 8호선 생세바스티앵-프루아사르역 → 오페라역 (문 앞에서 문 앞까지 약 25분) · 저녁 시간대라 붐빔</description><Point><coordinates>2.332,48.8738,0</coordinates></Point></Placemark>
+<Placemark><name>12/8-8 18:25 폴렌느 리슐리외점</name><description>폴렌느 리슐리외점 18:25~18:40 (19:30 마감) · 라파예트에서 도보 약 10분</description><Point><coordinates>2.338,48.8685,0</coordinates></Point></Placemark>
+<Placemark><name>12/8-9 18:45 피제리아 포포라레</name><description>저녁 · 피제리아 포포라레 18:45 예약 완료 · 폴렌느에서 도보 약 5분</description><Point><coordinates>2.3436,48.8686,0</coordinates></Point></Placemark>
+<Placemark><name>12/8-10 20:00 샹젤리제 크리스마스 마켓</name><description>샹젤리제 크리스마스 마켓 20:00~22:00 (화요일 22시 종료) · 포포라레에서 택시 약 15분, 콩코르드 광장 쪽에서 내려 롱푸앵(원형 교차로) 방향으로 걸으며 구경</description><Point><coordinates>2.3165,48.8672,0</coordinates></Point></Placemark>
+<Placemark><name>12/8-11 22:15 개선문</name><description>개선문 야경 · 마켓 끝(롱푸앵)에서 샹젤리제 거리 따라 도보 약 15분, 또는 1호선 프랭클린 D. 루스벨트역 → 샤를 드 골-에투알역 2정거장 · 사진 찍고 마무리</description><Point><coordinates>2.295,48.8738,0</coordinates></Point></Placemark>
+<Placemark><name>12/8-12 22:40 하얏트 리젠시 파리 에투알</name><description>호텔 이동 · 지하철 1호선 샤를 드 골-에투알역 → 포르트 마요역 한 정거장 (약 3분), 또는 택시 약 5분</description><Point><coordinates>2.284,48.88,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/9 마레 쇼핑 · 프라하로</name><Style id="r129"><LineStyle><color>ff96877c</color><width>4</width></LineStyle></Style>
 <Placemark><name>12/9 동선</name><styleUrl>#r129</styleUrl><LineString><coordinates>2.284,48.88,0 2.3592,48.8768,0 2.3634,48.8714,0 2.362,48.859,0 2.3657,48.8556,0 2.3592,48.8768,0 2.5479,49.0097,0 2.5479,49.0097,0</coordinates></LineString></Placemark>
