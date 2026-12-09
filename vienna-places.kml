@@ -42,8 +42,8 @@ https://www.google.com/maps/search/?api=1&amp;query=Freiraum%20Mariahilfer%20Str
 팁: 두 박물관 건물 조명 사이의 마켓. 영웅 광장에서 링 도로만 건너면 바로
 https://www.google.com/maps/search/?api=1&amp;query=Maria-Theresien-Platz%20Christmas%20Market%20Vienna</description><styleUrl>#xmas</styleUrl><Point><coordinates>16.361,48.2045,0</coordinates></Point></Placemark>
 <Placemark><name>벨베데레 크리스마스 마켓</name><description>Belvedere Christmas Market · 중앙역·벨베데레
-2026.11.20~12.13 · 상궁 앞 · 이번 일정에서는 빠짐 (12/13은 국립도서관)
-팁: 12/13 도착일이 마켓 마지막 날이라 체크인 후 바로 들르기. 12/14 벨베데레 관람 때는 이미 끝나 있음
+K&amp;K 크리스마스 마켓 · 2026.11.20~12.31 · 상궁 앞 · 12/14 20:05~21:00 야경
+팁: 조명 켜진 벨베데레 상궁과 연못을 배경으로 한 마켓. 시청 광장보다 작은 중간 규모. 21시쯤 마감(행사 안내 기준, 요일마다 10~11시 오픈) · 트램 D 슐로스 벨베데레 정류장 바로 앞 · 숙소까지 도보 약 10분
 https://www.google.com/maps/search/?api=1&amp;query=Belvedere%20Christmas%20Market%20Vienna</description><styleUrl>#xmas</styleUrl><Point><coordinates>16.3808,48.1922,0</coordinates></Point></Placemark>
 <Placemark><name>슈피텔베르크 마켓</name><description>Spittelberg Christmas Market · 링 도로
 2026.11.13~12.23 · 골목 사이 수공예 마켓
@@ -208,7 +208,7 @@ https://www.google.com/maps/search/?api=1&amp;query=Krampuslauf%20Baden%20bei%20
 <Placemark><name>12/13-10 20:45 아디나 아파트먼트 호텔 비엔나 벨베데레</name><description>트램 D로 숙소 복귀</description><Point><coordinates>16.379,48.183,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/14 벨베데레 · 구시가 · 알베르티나</name><Style id="r1214"><LineStyle><color>ff7a3dc4</color><width>4</width></LineStyle></Style>
-<Placemark><name>12/14 동선</name><styleUrl>#r1214</styleUrl><LineString><coordinates>16.379,48.183,0 16.3809,48.1915,0 16.3718,48.1983,0 16.3681,48.2048,0 16.3667,48.2079,0 16.3696,48.2087,0 16.37,48.2093,0 16.3731,48.2085,0 16.3732,48.2077,0 16.3749,48.2023,0 16.3672,48.2086,0 16.3677,48.2108,0 16.3696,48.2087,0 16.3722,48.2083,0 16.3807,48.2085,0 16.379,48.183,0</coordinates></LineString></Placemark>
+<Placemark><name>12/14 동선</name><styleUrl>#r1214</styleUrl><LineString><coordinates>16.379,48.183,0 16.3809,48.1915,0 16.3718,48.1983,0 16.3681,48.2048,0 16.3667,48.2079,0 16.3696,48.2087,0 16.37,48.2093,0 16.3731,48.2085,0 16.3732,48.2077,0 16.3749,48.2023,0 16.3672,48.2086,0 16.3677,48.2108,0 16.3696,48.2087,0 16.3722,48.2083,0 16.3807,48.2085,0 16.3808,48.1922,0 16.379,48.183,0</coordinates></LineString></Placemark>
 <Placemark><name>12/14-1 08:40 아디나 아파트먼트 호텔 비엔나 벨베데레</name><description>출발 · 벨베데레 상궁까지 도보 약 15분 (9시 오픈)</description><Point><coordinates>16.379,48.183,0</coordinates></Point></Placemark>
 <Placemark><name>12/14-2 09:00 벨베데레 궁전 (상궁)</name><description>오픈 입장 · 클림트 '키스' (숙소에서 도보 약 15분 또는 트램)</description><Point><coordinates>16.3809,48.1915,0</coordinates></Point></Placemark>
 <Placemark><name>12/14-3 10:45 카를 성당 · 아트 어드벤트 마켓</name><description>카를 성당 + 아트 어드벤트 마켓 (도보 15분)</description><Point><coordinates>16.3718,48.1983,0</coordinates></Point></Placemark>
@@ -223,8 +223,9 @@ https://www.google.com/maps/search/?api=1&amp;query=Krampuslauf%20Baden%20bei%20
 <Placemark><name>12/14-12 16:45 암 호프 크리스마스 마켓</name><description>해 진 뒤 아늑한 크리스마스 마켓 (데멜에서 도보 4분)</description><Point><coordinates>16.3677,48.2108,0</coordinates></Point></Placemark>
 <Placemark><name>12/14-13 17:30 그라벤 거리 · 페스트 기념탑</name><description>해 진 뒤 샹들리에 조명 켜진 그라벤·콜마르크트 야경 (암 호프에서 도보 4분)</description><Point><coordinates>16.3696,48.2087,0</coordinates></Point></Placemark>
 <Placemark><name>12/14-14 17:50 마너 매장</name><description>슈테판 광장 마너 매장 기념품 (분홍 웨하스) + 대성당 앞 크리스마스 마켓 구경</description><Point><coordinates>16.3722,48.2083,0</coordinates></Point></Placemark>
-<Placemark><name>12/14-15 19:00 플라후타 볼차일레</name><description>저녁 · 타펠슈피츠 (늦은 점심이라 19:00, 예약 추천) · 마너에서 도보 약 10분</description><Point><coordinates>16.3807,48.2085,0</coordinates></Point></Placemark>
-<Placemark><name>12/14-16 20:45 아디나 아파트먼트 호텔 비엔나 벨베데레</name><description>U1 슈테판플라츠 → 중앙역(하우프트반호프) 후 도보, 또는 택시</description><Point><coordinates>16.379,48.183,0</coordinates></Point></Placemark>
+<Placemark><name>12/14-15 18:15 플라후타 볼차일레</name><description>저녁 · 타펠슈피츠 18:15~19:45 (예약할 때 18:15로, 늦은 점심이라 가볍게) · 마너에서 도보 약 10분</description><Point><coordinates>16.3807,48.2085,0</coordinates></Point></Placemark>
+<Placemark><name>12/14-16 20:05 벨베데레 크리스마스 마켓</name><description>벨베데레 마켓 야경 20:05~21:00 · 플라후타에서 링 도로(슈베르트링) 정류장까지 도보 약 7분 → 트램 D로 슐로스 벨베데레 정류장 · 조명 켜진 상궁과 연못</description><Point><coordinates>16.3808,48.1922,0</coordinates></Point></Placemark>
+<Placemark><name>12/14-17 21:10 아디나 아파트먼트 호텔 비엔나 벨베데레</name><description>마켓에서 숙소까지 도보 약 10분 (또는 트램 D 중앙역)</description><Point><coordinates>16.379,48.183,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/15 쇤브룬 궁전 · 판도르프 아웃렛 (카페 자허)</name><Style id="r1215"><LineStyle><color>ffcd5f3a</color><width>4</width></LineStyle></Style>
 <Placemark><name>12/15 동선</name><styleUrl>#r1215</styleUrl><LineString><coordinates>16.379,48.183,0 16.3122,48.1849,0 16.3127,48.1857,0 16.3089,48.1781,0 16.3428,48.196,0 16.8706,47.9714,0 16.379,48.183,0</coordinates></LineString></Placemark>
