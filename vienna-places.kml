@@ -42,7 +42,7 @@ https://www.google.com/maps/search/?api=1&amp;query=Freiraum%20Mariahilfer%20Str
 팁: 두 박물관 건물 조명 사이의 마켓. 영웅 광장에서 링 도로만 건너면 바로
 https://www.google.com/maps/search/?api=1&amp;query=Maria-Theresien-Platz%20Christmas%20Market%20Vienna</description><styleUrl>#xmas</styleUrl><Point><coordinates>16.361,48.2045,0</coordinates></Point></Placemark>
 <Placemark><name>벨베데레 크리스마스 마켓</name><description>Belvedere Christmas Market · 중앙역·벨베데레
-2026.11.20~12.13 · 상궁 앞 · 12/13이 마지막 날
+2026.11.20~12.13 · 상궁 앞 · 이번 일정에서는 빠짐 (12/13은 국립도서관)
 팁: 12/13 도착일이 마켓 마지막 날이라 체크인 후 바로 들르기. 12/14 벨베데레 관람 때는 이미 끝나 있음
 https://www.google.com/maps/search/?api=1&amp;query=Belvedere%20Christmas%20Market%20Vienna</description><styleUrl>#xmas</styleUrl><Point><coordinates>16.3808,48.1922,0</coordinates></Point></Placemark>
 <Placemark><name>슈피텔베르크 마켓</name><description>Spittelberg Christmas Market · 링 도로
@@ -76,8 +76,8 @@ https://www.google.com/maps/search/?api=1&amp;query=Graben%20Vienna%20Vienna</de
 팁: 시시 박물관·황제 아파트는 유료. 미하엘 문과 안뜰 산책은 무료
 https://www.google.com/maps/search/?api=1&amp;query=Hofburg%20Vienna%20Vienna</description><styleUrl>#sight</styleUrl><Point><coordinates>16.3667,48.2079,0</coordinates></Point></Placemark>
 <Placemark><name>오스트리아 국립도서관 대회당</name><description>State Hall Austrian National Library · 구시가 (호프부르크)
-바로크 도서관 '프룽크잘'
-팁: 겨울엔 월요일 휴관 → 화요일 방문
+바로크 도서관 '프룽크잘' · 12/13(일) 17:00~17:45
+팁: 겨울(10~5월) 월요일 휴관, 금~일 09:00~18:00 → 12/13 도착일 18시 마감 전에. 숙소에서 트램 D로 오페라 근처까지 약 10분 + 요제프 광장까지 도보 5분
 https://www.google.com/maps/search/?api=1&amp;query=State%20Hall%20Austrian%20National%20Library%20Vienna</description><styleUrl>#sight</styleUrl><Point><coordinates>16.3667,48.2061,0</coordinates></Point></Placemark>
 <Placemark><name>알베르티나 미술관</name><description>Albertina Vienna · 구시가 (호프부르크)
 모네~피카소 상설전
@@ -99,6 +99,10 @@ https://www.google.com/maps/search/?api=1&amp;query=Mozart%20Monument%20Burggart
 그라벤 옆 화려한 바로크 돔 천장
 팁: 입장 무료. 돔 천장 프레스코가 참고 릴스 첫 장면. 무료 오르간 연주가 열리는 날도 있음
 https://www.google.com/maps/search/?api=1&amp;query=Peterskirche%20Vienna%20Vienna</description><styleUrl>#sight</styleUrl><Point><coordinates>16.37,48.2093,0</coordinates></Point></Placemark>
+<Placemark><name>판도르프 디자이너 아웃렛</name><description>Designer Outlet Parndorf · 근교 (부르겐란트)
+12/15 14:10~21:00 (폐장까지) · 빈 중앙역에서 기차 약 35분 · 안에 카페 자허
+팁: 평일 09:00~21:00, 토 ~18:00, 일요일 휴무 (출처마다 마감 20~21시로 달라 공식 사이트 확인). 가는 법: 빈 중앙역 → 파른도르프 오르트역 기차 약 35분 → B10 버스나 택시 5~10분. 우버·택시면 빈까지 약 40분. 아웃렛 한가운데 카페 자허 파빌리온(원조 자허토르테) + 자허 매장(토르테 3가지 크기 포장). 비EU 거주자는 택스 리펀드 서류 챙기기
+https://www.google.com/maps/search/?api=1&amp;query=Designer%20Outlet%20Parndorf%20Vienna</description><styleUrl>#sight</styleUrl><Point><coordinates>16.8706,47.9714,0</coordinates></Point></Placemark>
 <Placemark><name>레포렐로 서점 (1유로 엽서 자판기)</name><description>LEPORELLO die Buchhandlung Singerstrasse 7 · 구시가 (슈테판플라츠)
 슈테판 대성당 바로 옆 서점 · 1유로 랜덤 엽서 자판기 POSTYBOX
 팁: Singerstraße 7 (Churhausgasse 모퉁이). 1유로 동전 준비. 구글 평점 4.6 (리뷰 104개). 18시 영업 종료(구글 지도 기준), 일요일 영업 여부는 확인 필요
@@ -130,7 +134,7 @@ https://www.google.com/maps/search/?api=1&amp;query=Plachutta%20Wollzeile%20Vien
 팁: 예약 필수. 2인 1미터 립 + 감자
 https://www.google.com/maps/search/?api=1&amp;query=Ribs%20of%20Vienna%20Vienna</description><styleUrl>#food</styleUrl><Point><coordinates>16.375,48.206,0</coordinates></Point></Placemark>
 <Placemark><name>잘름 브로이</name><description>Salm Brau Vienna · 중앙역·벨베데레 · 저녁
-자가양조 맥주 + 립 · 벨베데레 옆 · 12/15 저녁 (Rennweg 8)
+자가양조 맥주 + 립 · 벨베데레 옆 (Rennweg 8) · 이번 일정에서는 빠짐
 팁: 숙소에서 약 1.5km (트램 또는 도보 약 25분). 하우스 맥주 시음. 매일 11~23시(주방 시간은 자료마다 22:30~23시). 예약은 공식 사이트나 전화(+43 1 799 59 92)
 https://www.google.com/maps/search/?api=1&amp;query=Salm%20Brau%20Vienna%20Vienna</description><styleUrl>#food</styleUrl><Point><coordinates>16.38086,48.19667,0</coordinates></Point></Placemark>
 <Placemark><name>춤 슈바르첸 카멜</name><description>Zum Schwarzen Kameel · 구시가 (호프부르크) · 점심
@@ -148,8 +152,8 @@ https://www.google.com/maps/search/?api=1&amp;query=Bitzinger%20Wurstelstand%20A
 팁: 노점이 붐비거나 앉아서 먹고 싶으면 대안. 시장 옆 오래된 비엔나 카페하우스 · 종일 브런치·카페 메뉴 · 앉아서 쉬어 가기 좋음 · 영업 화 08:00–16:00 (Falter 기준) · 예약 없이 입장 · 1인 약 €15–25 (추정) · 주소 Linke Wienzeile 22, 1060 Wien
 https://www.google.com/maps/search/?api=1&amp;query=Caf%C3%A9%20Drechsler%20Vienna</description><styleUrl>#cafe</styleUrl><Point><coordinates>16.3624,48.1985,0</coordinates></Point></Placemark>
 <Placemark><name>카페 자허</name><description>Cafe Sacher Wien · 링 도로
-원조 자허토르테 (시트)
-팁: 온라인 예약 불가(12월 중순은 만석) · 예약 없이 줄서기, 오후 30~40분 · 포장 전용 매장(케른트너 거리)은 줄이 짧음 · 대안: 카페 모차르트(바로 뒤편)
+원조 자허토르테 (시트) · 12/15는 판도르프 아웃렛 안 카페 자허로
+팁: 12/15 판도르프 아웃렛 안에 카페 자허 파빌리온이 있어 거기서 먹기로 변경. 빈 본점은 온라인 예약 불가, 예약 없이 줄서기 (오후 30~40분) · 포장 전용 매장(케른트너 거리)은 줄이 짧음
 https://www.google.com/maps/search/?api=1&amp;query=Cafe%20Sacher%20Wien%20Vienna</description><styleUrl>#cafe</styleUrl><Point><coordinates>16.3699,48.2039,0</coordinates></Point></Placemark>
 <Placemark><name>데멜</name><description>Demel Vienna · 구시가 (호프부르크)
 왕실 납품 제과점
@@ -190,17 +194,17 @@ https://www.google.com/maps/search/?api=1&amp;query=Heldenplatz%20Neue%20Burg%20
 팁: 뿔 달린 탈과 방울 소리, 불꽃이 가득한 오스트리아 겨울 전통 퍼레이드. 12/13은 16:19 빈 도착이라 체크인을 미루고 바로 가야 아슬아슬하게 맞출 수 있음(벨베데레 마켓·야경 코스 포기). 날짜·시간은 바뀔 수 있어 주최 측 확인 필요
 https://www.google.com/maps/search/?api=1&amp;query=Krampuslauf%20Baden%20bei%20Wien%20Vienna</description><styleUrl>#night</styleUrl><Point><coordinates>16.2344,48.0073,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>12/13 빈 도착 · 릴스 야경 코스 · 시청 광장 마켓</name><Style id="r1213"><LineStyle><color>ff2f91e0</color><width>4</width></LineStyle></Style>
-<Placemark><name>12/13 동선</name><styleUrl>#r1213</styleUrl><LineString><coordinates>16.3762,48.1851,0 16.379,48.183,0 16.3808,48.1922,0 16.3691,48.2031,0 16.3685,48.2045,0 16.3662,48.2047,0 16.3632,48.2063,0 16.361,48.2045,0 16.357,48.2108,0 16.379,48.183,0</coordinates></LineString></Placemark>
+<Folder><name>12/13 빈 도착 · 국립도서관 · 릴스 야경 코스 · 시청 광장 마켓</name><Style id="r1213"><LineStyle><color>ff2f91e0</color><width>4</width></LineStyle></Style>
+<Placemark><name>12/13 동선</name><styleUrl>#r1213</styleUrl><LineString><coordinates>16.3762,48.1851,0 16.379,48.183,0 16.3667,48.2061,0 16.3691,48.2031,0 16.3685,48.2045,0 16.3662,48.2047,0 16.3632,48.2063,0 16.361,48.2045,0 16.357,48.2108,0 16.379,48.183,0</coordinates></LineString></Placemark>
 <Placemark><name>12/13-1 16:19 빈 중앙역</name><description>프라하발 기차 도착 (12:36 출발) · 점심은 기차 안에서 간단히 먹고 옴</description><Point><coordinates>16.3762,48.1851,0</coordinates></Point></Placemark>
 <Placemark><name>12/13-2 16:40 아디나 아파트먼트 호텔 비엔나 벨베데레</name><description>체크인 (중앙역에서 도보 5분)</description><Point><coordinates>16.379,48.183,0</coordinates></Point></Placemark>
-<Placemark><name>12/13-3 17:00 벨베데레 크리스마스 마켓</name><description>벨베데레 마켓 마지막 날 (숙소에서 도보 10분)</description><Point><coordinates>16.3808,48.1922,0</coordinates></Point></Placemark>
-<Placemark><name>12/13-4 17:30 빈 국립 오페라극장</name><description>트램 D로 이동 · 조명 켜진 오페라극장 (릴스 코스 시작)</description><Point><coordinates>16.3691,48.2031,0</coordinates></Point></Placemark>
-<Placemark><name>12/13-5 17:45 알베르티나 테라스</name><description>에스컬레이터로 올라가 오페라극장 전경</description><Point><coordinates>16.3685,48.2045,0</coordinates></Point></Placemark>
-<Placemark><name>12/13-6 18:05 부르크가르텐 · 모차르트 동상</name><description>모차르트 동상</description><Point><coordinates>16.3662,48.2047,0</coordinates></Point></Placemark>
-<Placemark><name>12/13-7 18:20 영웅 광장 · 신왕궁 야경</name><description>신왕궁 야경</description><Point><coordinates>16.3632,48.2063,0</coordinates></Point></Placemark>
-<Placemark><name>12/13-8 18:35 마리아 테레지엔 광장 마켓</name><description>링 도로 건너 박물관 사이 마켓</description><Point><coordinates>16.361,48.2045,0</coordinates></Point></Placemark>
-<Placemark><name>12/13-9 19:10 시청 광장 크리스마스 마켓</name><description>시청 광장 크리스마스 마켓 (시트) · 저녁은 마켓 먹거리로</description><Point><coordinates>16.357,48.2108,0</coordinates></Point></Placemark>
+<Placemark><name>12/13-3 17:00 오스트리아 국립도서관 대회당</name><description>국립도서관 대회당 17:00~17:45 (일요일 18시 마감) · 숙소 앞에서 트램 D로 약 10분 + 요제프 광장까지 도보 5분</description><Point><coordinates>16.3667,48.2061,0</coordinates></Point></Placemark>
+<Placemark><name>12/13-4 17:55 빈 국립 오페라극장</name><description>국립도서관에서 도보 5분 · 조명 켜진 오페라극장 (릴스 코스 시작)</description><Point><coordinates>16.3691,48.2031,0</coordinates></Point></Placemark>
+<Placemark><name>12/13-5 18:10 알베르티나 테라스</name><description>에스컬레이터로 올라가 오페라극장 전경</description><Point><coordinates>16.3685,48.2045,0</coordinates></Point></Placemark>
+<Placemark><name>12/13-6 18:30 부르크가르텐 · 모차르트 동상</name><description>모차르트 동상</description><Point><coordinates>16.3662,48.2047,0</coordinates></Point></Placemark>
+<Placemark><name>12/13-7 18:45 영웅 광장 · 신왕궁 야경</name><description>신왕궁 야경</description><Point><coordinates>16.3632,48.2063,0</coordinates></Point></Placemark>
+<Placemark><name>12/13-8 19:00 마리아 테레지엔 광장 마켓</name><description>링 도로 건너 박물관 사이 마켓</description><Point><coordinates>16.361,48.2045,0</coordinates></Point></Placemark>
+<Placemark><name>12/13-9 19:30 시청 광장 크리스마스 마켓</name><description>시청 광장 크리스마스 마켓 (시트) · 저녁은 마켓 먹거리로</description><Point><coordinates>16.357,48.2108,0</coordinates></Point></Placemark>
 <Placemark><name>12/13-10 20:45 아디나 아파트먼트 호텔 비엔나 벨베데레</name><description>트램 D로 숙소 복귀</description><Point><coordinates>16.379,48.183,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/14 벨베데레 · 구시가 · 알베르티나</name><Style id="r1214"><LineStyle><color>ff7a3dc4</color><width>4</width></LineStyle></Style>
@@ -222,19 +226,15 @@ https://www.google.com/maps/search/?api=1&amp;query=Krampuslauf%20Baden%20bei%20
 <Placemark><name>12/14-15 19:00 플라후타 볼차일레</name><description>저녁 · 타펠슈피츠 (늦은 점심이라 19:00, 예약 추천) · 마너에서 도보 약 10분</description><Point><coordinates>16.3807,48.2085,0</coordinates></Point></Placemark>
 <Placemark><name>12/14-16 20:45 아디나 아파트먼트 호텔 비엔나 벨베데레</name><description>U1 슈테판플라츠 → 중앙역(하우프트반호프) 후 도보, 또는 택시</description><Point><coordinates>16.379,48.183,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>12/15 쇤브룬 궁전 · 카페 자허 (시트)</name><Style id="r1215"><LineStyle><color>ffcd5f3a</color><width>4</width></LineStyle></Style>
-<Placemark><name>12/15 동선</name><styleUrl>#r1215</styleUrl><LineString><coordinates>16.379,48.183,0 16.3122,48.1849,0 16.3127,48.1857,0 16.3089,48.1781,0 16.3428,48.196,0 16.3634,48.1987,0 16.3667,48.2061,0 16.3699,48.2039,0 16.394,48.2073,0 16.38086,48.19667,0 16.379,48.183,0</coordinates></LineString></Placemark>
+<Folder><name>12/15 쇤브룬 궁전 · 판도르프 아웃렛 (카페 자허)</name><Style id="r1215"><LineStyle><color>ffcd5f3a</color><width>4</width></LineStyle></Style>
+<Placemark><name>12/15 동선</name><styleUrl>#r1215</styleUrl><LineString><coordinates>16.379,48.183,0 16.3122,48.1849,0 16.3127,48.1857,0 16.3089,48.1781,0 16.3428,48.196,0 16.8706,47.9714,0 16.379,48.183,0</coordinates></LineString></Placemark>
 <Placemark><name>12/15-1 08:15 아디나 아파트먼트 호텔 비엔나 벨베데레</name><description>출발 · 지하철로 쇤브룬역 약 30분 + 역에서 궁전 입구 도보 약 10분 (9:00 시간 지정 투어)</description><Point><coordinates>16.379,48.183,0</coordinates></Point></Placemark>
 <Placemark><name>12/15-2 09:00 쇤브룬 궁전</name><description>그랜드 투어 (시간 지정 티켓 예매)</description><Point><coordinates>16.3122,48.1849,0</coordinates></Point></Placemark>
 <Placemark><name>12/15-3 10:30 쇤브룬 크리스마스 마켓</name><description>궁전 앞 크리스마스 마켓 (시트)</description><Point><coordinates>16.3127,48.1857,0</coordinates></Point></Placemark>
 <Placemark><name>12/15-4 11:00 글로리에테</name><description>정원 언덕 오르기 · 카페에서 커피와 전망</description><Point><coordinates>16.3089,48.1781,0</coordinates></Point></Placemark>
-<Placemark><name>12/15-5 12:30 프라이라움 (곰인형 크리스마스 포토스팟)</name><description>곰인형 크리스마스 포토스팟 (지하철 U4→U6 베스트반호프역, 도보 5분)</description><Point><coordinates>16.3428,48.196,0</coordinates></Point></Placemark>
-<Placemark><name>12/15-6 13:15 나슈마르크트</name><description>마리아힐퍼 거리 따라 걷거나 U3로 이동 · 시장 노점에서 늦은 점심 · 대안 (근처): 네니 암 나슈마르크트 · 우마르 피시 · 카페 드레슐러</description><Point><coordinates>16.3634,48.1987,0</coordinates></Point></Placemark>
-<Placemark><name>12/15-7 14:30 오스트리아 국립도서관 대회당</name><description>국립도서관 대회당 (화요일 개관)</description><Point><coordinates>16.3667,48.2061,0</coordinates></Point></Placemark>
-<Placemark><name>12/15-8 15:45 카페 자허</name><description>원조 자허토르테 (시트) · 온라인 예약 불가(12/4 확인) → 예약 없이 줄서기, 오후라 30~40분 예상 · 줄 길면 케른트너 거리 자허 매장에서 포장 또는 뒤편 카페 모차르트</description><Point><coordinates>16.3699,48.2039,0</coordinates></Point></Placemark>
-<Placemark><name>12/15-9 17:15 훈데르트바서 하우스</name><description>트램으로 이동 · 알록달록 외관</description><Point><coordinates>16.394,48.2073,0</coordinates></Point></Placemark>
-<Placemark><name>12/15-10 19:00 잘름 브로이</name><description>저녁 · 하우스 맥주 + 립 (예약 추천) · 훈데르트바서 하우스에서 약 1.5km, 트램 또는 도보 25분</description><Point><coordinates>16.38086,48.19667,0</coordinates></Point></Placemark>
-<Placemark><name>12/15-11 21:00 아디나 아파트먼트 호텔 비엔나 벨베데레</name><description>잘름 브로이에서 트램 또는 도보 약 25분 (구글 지도 대중교통 확인), 늦으면 택시</description><Point><coordinates>16.379,48.183,0</coordinates></Point></Placemark>
+<Placemark><name>12/15-5 12:30 프라이라움 (곰인형 크리스마스 포토스팟)</name><description>곰인형 크리스마스 포토스팟 12:30~12:50 (지하철 U4→U6 베스트반호프역, 도보 5분)</description><Point><coordinates>16.3428,48.196,0</coordinates></Point></Placemark>
+<Placemark><name>12/15-6 14:10 판도르프 디자이너 아웃렛</name><description>폐장(21:00)까지 쇼핑 · 12:50 베스트반호프에서 18번 트램으로 중앙역(약 15분) → 13:20쯤 기차로 파른도르프 오르트역(약 35분) → B10 버스나 택시 5~10분 · 16:30쯤 아웃렛 안 카페 자허에서 자허토르테 (카페 마감이 20~21시라 늦지 않게) · 점심·저녁은 아웃렛 안에서 · 자허 매장에서 토르테 포장도 가능</description><Point><coordinates>16.8706,47.9714,0</coordinates></Point></Placemark>
+<Placemark><name>12/15-7 21:45 아디나 아파트먼트 호텔 비엔나 벨베데레</name><description>폐장 후 우버·택시로 숙소 약 40분 (짐 많을 때 편함), 또는 버스·택시로 파른도르프 오르트역 → 기차로 중앙역(약 35분, 늦은 시간 배차 확인) → 숙소 도보 5분</description><Point><coordinates>16.379,48.183,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/16 빈 → 부다페스트</name><Style id="r1216"><LineStyle><color>ff96877c</color><width>4</width></LineStyle></Style>
 <Placemark><name>12/16 동선</name><styleUrl>#r1216</styleUrl><LineString><coordinates>16.379,48.183,0 16.3762,48.1851,0</coordinates></LineString></Placemark>
