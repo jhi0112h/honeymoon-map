@@ -379,6 +379,24 @@
 "tip": "젬퍼오퍼 뷰 창가석. 케이크·커피 휴식"
 },
 {
+"k": "dd-camondas",
+"n": "카몬다스 초콜릿 가게",
+"en": "CAMONDAS Schokoladen-Kontor an der Frauenkirche",
+"c": "cafe",
+"a": "노이마르크트",
+"lat": 51.0517,
+"lng": 13.7427,
+"t": "12/11 15:05 초코 아이스크림 · 프라우엔 교회 바로 옆",
+"tip": "An der Frauenkirche 20. 초콜릿 전문점 · 초코 아이스크림·핫초코·초콜릿 선물 · 영업 대체로 10시~21시 (출처마다 달라 확인)",
+"links": [
+{
+"t": "구글 지도",
+"u": "https://maps.app.goo.gl/WstRMRoGeYXDLzkP8"
+}
+],
+"w": "Camondas Dresden"
+},
+{
 "k": "dd-kreutzkamm",
 "n": "크로이츠캄",
 "en": "Kreutzkamm Dresden",
