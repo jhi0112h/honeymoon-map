@@ -317,6 +317,25 @@
 ]
 },
 {
+"k": "dd-kinhdo",
+"n": "낀도 (베트남 음식)",
+"en": "Kinh Do",
+"c": "food",
+"m": "점심",
+"a": "알트슈타트",
+"lat": 51.0494,
+"lng": 13.7401,
+"t": "12/11 점심 · 알트마르크트 바로 옆 베트남 식당",
+"tip": "Weiße Gasse 4. 쌀국수·분짜 등 베트남 요리, 점심 메뉴 있음 · 후기 평 좋음 · 영업시간은 가기 전 확인",
+"links": [
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=Kinh+Do+Wei%C3%9Fe+Gasse+4+Dresden"
+}
+],
+"w": "Kinh Do Dresden"
+},
+{
 "k": "dd-sophien",
 "n": "조피엔켈러",
 "en": "Sophienkeller Dresden",
