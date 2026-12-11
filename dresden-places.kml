@@ -119,6 +119,10 @@ https://www.google.com/maps/search/?api=1&amp;query=Pfunds%20Molkerei%20Dresden<
 츠빙거 옆 · 극장 광장 뷰
 팁: 젬퍼오퍼 뷰 창가석. 케이크·커피 휴식
 https://www.google.com/maps/search/?api=1&amp;query=Alte%20Meister%20Cafe%20Restaurant%20Dresden%20Dresden</description><styleUrl>#cafe</styleUrl><Point><coordinates>13.7343,51.0538,0</coordinates></Point></Placemark>
+<Placemark><name>카몬다스 초콜릿 가게</name><description>CAMONDAS Schokoladen-Kontor an der Frauenkirche · 노이마르크트
+12/11 15:05 초코 아이스크림 · 프라우엔 교회 바로 옆
+팁: An der Frauenkirche 20. 초콜릿 전문점 · 초코 아이스크림·핫초코·초콜릿 선물 · 영업 대체로 10시~21시 (출처마다 달라 확인)
+https://www.google.com/maps/search/?api=1&amp;query=CAMONDAS%20Schokoladen-Kontor%20an%20der%20Frauenkirche%20Dresden</description><styleUrl>#cafe</styleUrl><Point><coordinates>13.7427,51.0517,0</coordinates></Point></Placemark>
 <Placemark><name>크로이츠캄</name><description>Kreutzkamm Dresden · 알트슈타트
 1825년 창업 · 바움쿠헨과 드레스덴 슈톨렌
 팁: 슈톨렌 선물용 구입 추천(포장 튼튼, 상온 보관 OK). 아이어셰케(드레스덴 치즈케이크)도
@@ -143,23 +147,24 @@ https://www.google.com/maps/search/?api=1&amp;query=Bruehl%27s%20Terrace%20Dresd
 https://www.google.com/maps/search/?api=1&amp;query=Koenigsufer%20Dresden%20Dresden</description><styleUrl>#night</styleUrl><Point><coordinates>13.7445,51.0568,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/11 드레스덴 당일치기 · 슈트리첼마르크트</name><Style id="r1211"><LineStyle><color>ff2f45b8</color><width>4</width></LineStyle></Style>
-<Placemark><name>12/11 동선</name><styleUrl>#r1211</styleUrl><LineString><coordinates>13.7318,51.04,0 13.7365,51.045,0 13.7412,51.049,0 13.7389,51.0497,0 13.7416,51.0519,0 13.7423,51.0514,0 13.7395,51.053,0 13.7435,51.0532,0 13.74,51.0553,0 13.7445,51.0568,0 13.736,51.0535,0 13.7351,51.0543,0 13.7337,51.053,0 13.739,51.0527,0 13.7376,51.0495,0 13.7389,51.0497,0 13.7318,51.04,0</coordinates></LineString></Placemark>
+<Placemark><name>12/11 동선</name><styleUrl>#r1211</styleUrl><LineString><coordinates>13.7318,51.04,0 13.7365,51.045,0 13.7412,51.049,0 13.7389,51.0497,0 13.7416,51.0519,0 13.7427,51.0517,0 13.7423,51.0514,0 13.7395,51.053,0 13.7435,51.0532,0 13.74,51.0553,0 13.7445,51.0568,0 13.736,51.0535,0 13.7351,51.0543,0 13.7337,51.053,0 13.739,51.0527,0 13.7376,51.0495,0 13.7389,51.0497,0 13.7318,51.04,0</coordinates></LineString></Placemark>
 <Placemark><name>12/11-1 12:55 드레스덴 중앙역</name><description>플릭스버스 도착 (10:45 프라하 출발) · 바이리셰 거리 정류장 5~7번</description><Point><coordinates>13.7318,51.04,0</coordinates></Point></Placemark>
 <Placemark><name>12/11-2 13:00 프라거 슈트라세</name><description>보행자 거리 따라 구시가로 10분</description><Point><coordinates>13.7365,51.045,0</coordinates></Point></Placemark>
 <Placemark><name>12/11-3 13:15 겐제디프</name><description>점심 · 작센 전통 요리 · 예약 못 함 → 예약 없이 (금요일 점심은 저녁보다 한산) · 줄 길면 대안 (근처): 드레스덴 1900 · 쿠처셴케 · 안나 임 슐로스</description><Point><coordinates>13.7412,51.049,0</coordinates></Point></Placemark>
 <Placemark><name>12/11-4 14:15 슈트리첼마르크트</name><description>낮의 슈트리첼마르크트 한 바퀴, 머그컵·피라미드 구경</description><Point><coordinates>13.7389,51.0497,0</coordinates></Point></Placemark>
 <Placemark><name>12/11-5 14:45 프라우엔 교회 (성모 교회)</name><description>프라우엔 교회 내부 (무료)</description><Point><coordinates>13.7416,51.0519,0</coordinates></Point></Placemark>
-<Placemark><name>12/11-6 15:05 노이마르크트 어드벤트 마켓</name><description>교회 배경 마켓 사진</description><Point><coordinates>13.7423,51.0514,0</coordinates></Point></Placemark>
-<Placemark><name>12/11-7 15:20 군주의 행렬 (푸르스텐추크)</name><description>군주의 행렬 벽화</description><Point><coordinates>13.7395,51.053,0</coordinates></Point></Placemark>
-<Placemark><name>12/11-8 15:35 브륄의 테라스</name><description>일몰 15:55 · 유럽의 발코니</description><Point><coordinates>13.7435,51.0532,0</coordinates></Point></Placemark>
-<Placemark><name>12/11-9 16:10 아우구스투스 다리</name><description>다리 건너며 구시가 실루엣</description><Point><coordinates>13.74,51.0553,0</coordinates></Point></Placemark>
-<Placemark><name>12/11-10 16:25 쾨니히스우퍼 (카날레토 뷰)</name><description>조명 켜진 스카이라인 야경 (엽서 뷰)</description><Point><coordinates>13.7445,51.0568,0</coordinates></Point></Placemark>
-<Placemark><name>12/11-11 16:50 드레스덴 대성당 (호프키르헤)</name><description>다시 건너와 대성당</description><Point><coordinates>13.736,51.0535,0</coordinates></Point></Placemark>
-<Placemark><name>12/11-12 17:00 젬퍼 오페라하우스</name><description>조명 켜진 오페라하우스</description><Point><coordinates>13.7351,51.0543,0</coordinates></Point></Placemark>
-<Placemark><name>12/11-13 17:10 츠빙거 궁전</name><description>츠빙거 안뜰·회랑 야경</description><Point><coordinates>13.7337,51.053,0</coordinates></Point></Placemark>
-<Placemark><name>12/11-14 17:40 슈탈호프 중세 마켓</name><description>횃불 켜진 중세 마켓</description><Point><coordinates>13.739,51.0527,0</coordinates></Point></Placemark>
-<Placemark><name>12/11-15 18:15 크로이츠캄</name><description>슈톨렌 선물 구입 + 커피</description><Point><coordinates>13.7376,51.0495,0</coordinates></Point></Placemark>
-<Placemark><name>12/11-16 18:35 슈트리첼마르크트</name><description>저녁은 마켓 먹거리로 · 글뤼바인 한 잔</description><Point><coordinates>13.7389,51.0497,0</coordinates></Point></Placemark>
-<Placemark><name>12/11-17 19:25 드레스덴 중앙역</name><description>19:50 프라하행 플릭스버스 (좌석 1C·1D) · 국제선은 바이리셰 거리 정류장 1~2번 · 15분 전 도착 · 21:40 프라하 플로렌츠 도착</description><Point><coordinates>13.7318,51.04,0</coordinates></Point></Placemark>
+<Placemark><name>12/11-6 15:05 카몬다스 초콜릿 가게</name><description>초코 아이스크림 · 프라우엔 교회 바로 옆 초콜릿 가게</description><Point><coordinates>13.7427,51.0517,0</coordinates></Point></Placemark>
+<Placemark><name>12/11-7 15:20 노이마르크트 어드벤트 마켓</name><description>교회 배경 마켓 사진</description><Point><coordinates>13.7423,51.0514,0</coordinates></Point></Placemark>
+<Placemark><name>12/11-8 15:35 군주의 행렬 (푸르스텐추크)</name><description>군주의 행렬 벽화</description><Point><coordinates>13.7395,51.053,0</coordinates></Point></Placemark>
+<Placemark><name>12/11-9 15:45 브륄의 테라스</name><description>일몰 15:55 · 유럽의 발코니</description><Point><coordinates>13.7435,51.0532,0</coordinates></Point></Placemark>
+<Placemark><name>12/11-10 16:10 아우구스투스 다리</name><description>다리 건너며 구시가 실루엣</description><Point><coordinates>13.74,51.0553,0</coordinates></Point></Placemark>
+<Placemark><name>12/11-11 16:25 쾨니히스우퍼 (카날레토 뷰)</name><description>조명 켜진 스카이라인 야경 (엽서 뷰)</description><Point><coordinates>13.7445,51.0568,0</coordinates></Point></Placemark>
+<Placemark><name>12/11-12 16:50 드레스덴 대성당 (호프키르헤)</name><description>다시 건너와 대성당</description><Point><coordinates>13.736,51.0535,0</coordinates></Point></Placemark>
+<Placemark><name>12/11-13 17:00 젬퍼 오페라하우스</name><description>조명 켜진 오페라하우스</description><Point><coordinates>13.7351,51.0543,0</coordinates></Point></Placemark>
+<Placemark><name>12/11-14 17:10 츠빙거 궁전</name><description>츠빙거 안뜰·회랑 야경</description><Point><coordinates>13.7337,51.053,0</coordinates></Point></Placemark>
+<Placemark><name>12/11-15 17:40 슈탈호프 중세 마켓</name><description>횃불 켜진 중세 마켓</description><Point><coordinates>13.739,51.0527,0</coordinates></Point></Placemark>
+<Placemark><name>12/11-16 18:15 크로이츠캄</name><description>슈톨렌 선물 구입 + 커피</description><Point><coordinates>13.7376,51.0495,0</coordinates></Point></Placemark>
+<Placemark><name>12/11-17 18:35 슈트리첼마르크트</name><description>저녁은 마켓 먹거리로 · 글뤼바인 한 잔</description><Point><coordinates>13.7389,51.0497,0</coordinates></Point></Placemark>
+<Placemark><name>12/11-18 19:25 드레스덴 중앙역</name><description>19:50 프라하행 플릭스버스 (좌석 1C·1D) · 국제선은 바이리셰 거리 정류장 1~2번 · 15분 전 도착 · 21:40 프라하 플로렌츠 도착</description><Point><coordinates>13.7318,51.04,0</coordinates></Point></Placemark>
 </Folder>
 </Document></kml>
