@@ -21,7 +21,7 @@ t=t.replace('<title>프라하·드레스덴 허니문 지도</title>','<title>�
 t=re.sub(r'<svg id="map"[^>]*></svg>','<div id="gmap"></div>',t)
 t=re.sub(r'<div class="legend">.*?</div>','',t,flags=re.S)
 t=t.replace('<button id="zin" aria-label="확대">+</button>\n      <button id="zout" aria-label="축소">−</button>\n','')
-t=t.replace('<button id="zall" class="wide" aria-label="전체 보기">전체</button>','<button id="zall" class="wide" aria-label="전체 보기">전체</button>\n      <button id="walkBtn" class="wide" aria-pressed="false" aria-label="실제 도보 경로">도보<br>경로</button>')
+t=t.replace('<button id="zall" class="wide" aria-label="전체 보기">전체</button>','<button id="zall" class="wide" aria-label="전체 보기">전체</button>\n      <button id="walkBtn" class="wide" aria-pressed="false" aria-label="실제 도보 경로">도보<br>경로</button>\n      <button id="myLocBtn" class="wide" aria-pressed="false" aria-label="내 위치">내<br>위치</button>')
 t=t.replace('<div class="card" id="card" hidden></div>','''<div class="card" id="card" hidden></div>
     <div class="notice" id="notice" hidden></div>
     <div class="setup" id="setup" hidden>
