@@ -152,6 +152,27 @@ window.showTransit=function(a,b,d,time,box,btn){
     tCache[key]=html; show(html);
   }).catch(()=>{ show(`대중교통 경로를 찾지 못했어요. 택시·우버나 구글 지도 앱 길찾기를 이용하세요.`); });
 };
+// my location (GPS)
+let myMarker=null, myCircle=null, myWatch=null, myFirst=true;
+function myLocToggle(){
+  const b=document.getElementById('myLocBtn');
+  if(!navigator.geolocation){alert('이 브라우저는 위치 기능을 지원하지 않아요.');return;}
+  if(myWatch!==null && myMarker){ gmap.panTo(myMarker.getPosition()); if(gmap.getZoom()<16) gmap.setZoom(16); return; }
+  b.setAttribute('aria-pressed','true'); myFirst=true;
+  myWatch=navigator.geolocation.watchPosition(pos=>{
+    if(!ready) return;
+    const ll={lat:pos.coords.latitude,lng:pos.coords.longitude};
+    if(!myMarker){
+      myCircle=new google.maps.Circle({map:gmap,center:ll,radius:pos.coords.accuracy,strokeColor:'#1a73e8',strokeOpacity:.3,strokeWeight:1,fillColor:'#1a73e8',fillOpacity:.12,clickable:false});
+      myMarker=new google.maps.Marker({map:gmap,position:ll,title:'내 위치',zIndex:9999,icon:{path:google.maps.SymbolPath.CIRCLE,scale:8,fillColor:'#1a73e8',fillOpacity:1,strokeColor:'#fff',strokeWeight:3}});
+    } else { myMarker.setPosition(ll); myCircle.setCenter(ll); myCircle.setRadius(pos.coords.accuracy); }
+    if(myFirst){ myFirst=false; gmap.panTo(ll); if(gmap.getZoom()<16) gmap.setZoom(16); }
+  },err=>{
+    b.setAttribute('aria-pressed','false'); if(myWatch!==null) navigator.geolocation.clearWatch(myWatch); myWatch=null;
+    alert(err.code===1?'위치 권한이 꺼져 있어요. 브라우저/휴대폰 설정에서 이 사이트의 위치 접근을 허용해 주세요.':'현재 위치를 찾지 못했어요. 잠시 후 다시 눌러 주세요.');
+  },{enableHighAccuracy:true,maximumAge:5000,timeout:20000});
+}
+document.addEventListener('click',e=>{ if(e.target.closest&&e.target.closest('#myLocBtn')) myLocToggle(); });
 
 // links & card
 // 장소별 메모 (이 기기 저장 + 공유 연결 시 DB 동기화)
