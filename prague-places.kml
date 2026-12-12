@@ -499,29 +499,27 @@ https://www.google.com/maps/search/?api=1&amp;query=Planetum%20Prague%20Planetar
 <Placemark><name>12/11-5 22:45 마에스트로 바이 아드레즈</name><description></description><Point><coordinates>14.4314,50.0821,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/12 프라하 성 · 말라스트라나 · 레스토랑 디너</name><Style id="r1212"><LineStyle><color>ffcd5f3a</color><width>4</width></LineStyle></Style>
-<Placemark><name>12/12 동선</name><styleUrl>#r1212</styleUrl><LineString><coordinates>14.4314,50.0821,0 14.3916,50.089,0 14.3893,50.0863,0 14.3985,50.0896,0 14.4005,50.0903,0 14.4005,50.0903,0 14.3996,50.0909,0 14.4037,50.092,0 14.402,50.0907,0 14.4062,50.0918,0 14.4108,50.0905,0 14.4033,50.0878,0 14.4113,50.0879,0 14.4072,50.0806,0 14.4067,50.0862,0 14.4086,50.085,0 14.4141,50.0755,0 14.4136,50.0811,0 14.415,50.0866,0 14.4114,50.0865,0 14.4147,50.0846,0 14.4314,50.0821,0</coordinates></LineString></Placemark>
-<Placemark><name>12/12-1 09:00 마에스트로 바이 아드레즈</name><description>출발 · 트램 22번 (I. P. Pavlova) → 포호르젤레츠(Pohořelec) 하차, 갈아타기 없이 약 25~30분 · 언덕 위 정류장이라 오르막 없음</description><Point><coordinates>14.4314,50.0821,0</coordinates></Point></Placemark>
-<Placemark><name>12/12-2 09:35 로레타</name><description>포호르젤레츠 정류장에서 도보 약 5분 · 10시 정각 종 연주</description><Point><coordinates>14.3916,50.089,0</coordinates></Point></Placemark>
-<Placemark><name>12/12-3 10:10 스트라호프 수도원 도서관</name><description>도서관 30분 (로레타에서 도보 5분)</description><Point><coordinates>14.3893,50.0863,0</coordinates></Point></Placemark>
-<Placemark><name>12/12-4 10:45 스타벅스 프라하 성</name><description>간식 · 커피+빵, 테라스 시내 전망</description><Point><coordinates>14.3985,50.0896,0</coordinates></Point></Placemark>
-<Placemark><name>12/12-5 11:05 프라하 성</name><description>입장(보안검색) → 구왕궁 → 성 이르지 바실리카 (주요 코스 통합권)</description><Point><coordinates>14.4005,50.0903,0</coordinates></Point></Placemark>
-<Placemark><name>12/12-6 11:40 프라하 성</name><description>제1광장 자리 잡기 → 12:00 메인 근위병 교대식</description><Point><coordinates>14.4005,50.0903,0</coordinates></Point></Placemark>
-<Placemark><name>12/12-7 12:20 성 비투스 대성당</name><description>햇빛 드는 12:30~13:30에 스테인드글라스 (무하 창·장미창·최후의 심판 창)</description><Point><coordinates>14.3996,50.0909,0</coordinates></Point></Placemark>
-<Placemark><name>12/12-8 13:10 황금소로</name><description>황금소로 22번지</description><Point><coordinates>14.4037,50.092,0</coordinates></Point></Placemark>
-<Placemark><name>12/12-9 13:35 프라하 성 크리스마스 마켓</name><description>성 이르지 광장 크리스마스 마켓</description><Point><coordinates>14.402,50.0907,0</coordinates></Point></Placemark>
-<Placemark><name>12/12-10 13:50 옛 성 계단 전망</name><description>옛 성 계단 파노라마 → 하산</description><Point><coordinates>14.4062,50.0918,0</coordinates></Point></Placemark>
-<Placemark><name>12/12-11 14:05 쿤스트할레 프라하 카페</name><description>점심 겸 카페 (시트 추천) · 대안 (근처): 로칼 우 빌레 쿠젤키 · 말로스트란스카 베세다 · 우 흐로하</description><Point><coordinates>14.4108,50.0905,0</coordinates></Point></Placemark>
-<Placemark><name>12/12-12 14:55 성 니콜라스 성당</name><description>말라스트라나 광장 · 성 니콜라스 (쿤스트할레에서 도보 약 10분)</description><Point><coordinates>14.4033,50.0878,0</coordinates></Point></Placemark>
-<Placemark><name>12/12-13 15:15 치헬나 강변 (헤르게토바 치헬나)</name><description>강변에서 카를교 옆모습 · 카프카 박물관 마당 · 15:30쯤 사보이로 (도보 약 14분)</description><Point><coordinates>14.4113,50.0879,0</coordinates></Point></Placemark>
-<Placemark><name>12/12-14 15:45 카페 사보이</name><description>디저트 타임 · 사과 슈트루델+커피 (주말이라 예약 추천)</description><Point><coordinates>14.4072,50.0806,0</coordinates></Point></Placemark>
-<Placemark><name>12/12-15 16:35 존 레논 벽</name><description>사보이에서 도보 약 10분 · 존 레논 벽</description><Point><coordinates>14.4067,50.0862,0</coordinates></Point></Placemark>
-<Placemark><name>12/12-16 16:45 캄파 크리스마스 마켓</name><description>캄파 크리스마스 마켓 · 체르토프카 물레방아 (해 진 뒤 조명 켜진 시간)</description><Point><coordinates>14.4086,50.085,0</coordinates></Point></Placemark>
-<Placemark><name>12/12-17 17:25 댄싱 하우스</name><description>캄파에서 도보 약 18분 · 조명 켜진 외관 · 시간 되면 꼭대기 글래스 바</description><Point><coordinates>14.4141,50.0755,0</coordinates></Point></Placemark>
-<Placemark><name>12/12-18 18:10 국립극장</name><description>강변 산책 · 국립극장, 레기 다리에서 프라하 성 야경 · 강변 따라 코토크루도까지 도보 약 13분</description><Point><coordinates>14.4136,50.0811,0</coordinates></Point></Placemark>
-<Placemark><name>12/12-19 18:45 코토크루도</name><description>저녁 (18:45 예약 완료) · 포시즌스 호텔 강변 이탈리안 코토크루도 (창가석·허니문 메모)</description><Point><coordinates>14.415,50.0866,0</coordinates></Point></Placemark>
-<Placemark><name>12/12-20 20:35 카를교</name><description>디너 후 카를교 야경 산책 (식당에서 도보 약 3분)</description><Point><coordinates>14.4114,50.0865,0</coordinates></Point></Placemark>
-<Placemark><name>12/12-21 21:05 헤밍웨이 바</name><description>2차 칵테일 (카를교에서 도보 약 6분)</description><Point><coordinates>14.4147,50.0846,0</coordinates></Point></Placemark>
-<Placemark><name>12/12-22 22:00 마에스트로 바이 아드레즈</name><description></description><Point><coordinates>14.4314,50.0821,0</coordinates></Point></Placemark>
+<Placemark><name>12/12 동선</name><styleUrl>#r1212</styleUrl><LineString><coordinates>14.4314,50.0821,0 14.3893,50.0863,0 14.3916,50.089,0 14.3985,50.0896,0 14.4005,50.0903,0 14.3996,50.0909,0 14.4037,50.092,0 14.402,50.0907,0 14.4062,50.0918,0 14.4033,50.0878,0 14.4072,50.0806,0 14.4086,50.085,0 14.4067,50.0862,0 14.4113,50.0879,0 14.4141,50.0755,0 14.4136,50.0811,0 14.415,50.0866,0 14.4114,50.0865,0 14.4147,50.0846,0 14.4314,50.0821,0</coordinates></LineString></Placemark>
+<Placemark><name>12/12-1 11:00 마에스트로 바이 아드레즈</name><description>출발 · 트램 22번 (I. P. Pavlova) → 포호르젤레츠(Pohořelec) 하차, 갈아타기 없이 약 25~30분</description><Point><coordinates>14.4314,50.0821,0</coordinates></Point></Placemark>
+<Placemark><name>12/12-2 11:35 스트라호프 수도원 도서관</name><description>도서관 먼저 (12~13시 점심 휴관이라 12시 전에) · 25분</description><Point><coordinates>14.3893,50.0863,0</coordinates></Point></Placemark>
+<Placemark><name>12/12-3 12:05 로레타</name><description>외관만 보고 성 쪽으로 (도보 5분, 종 연주는 매시 정각)</description><Point><coordinates>14.3916,50.089,0</coordinates></Point></Placemark>
+<Placemark><name>12/12-4 12:15 스타벅스 프라하 성</name><description>성 입구 테라스 전망 사진만</description><Point><coordinates>14.3985,50.0896,0</coordinates></Point></Placemark>
+<Placemark><name>12/12-5 12:25 프라하 성</name><description>입장(보안검색) → 구왕궁 → 성 이르지 바실리카 (통합권) · 13:00 정문 근위병 교대(소규모) 지나가며 보기 · 내부는 16시 마감</description><Point><coordinates>14.4005,50.0903,0</coordinates></Point></Placemark>
+<Placemark><name>12/12-6 13:05 성 비투스 대성당</name><description>스테인드글라스 (무하 창·장미창·최후의 심판 창) · 햇빛 드는 시간</description><Point><coordinates>14.3996,50.0909,0</coordinates></Point></Placemark>
+<Placemark><name>12/12-7 13:55 황금소로</name><description>황금소로 22번지</description><Point><coordinates>14.4037,50.092,0</coordinates></Point></Placemark>
+<Placemark><name>12/12-8 14:20 프라하 성 크리스마스 마켓</name><description>성 이르지 광장 크리스마스 마켓</description><Point><coordinates>14.402,50.0907,0</coordinates></Point></Placemark>
+<Placemark><name>12/12-9 14:35 옛 성 계단 전망</name><description>옛 성 계단 파노라마 → 하산</description><Point><coordinates>14.4062,50.0918,0</coordinates></Point></Placemark>
+<Placemark><name>12/12-10 14:55 성 니콜라스 성당</name><description>말라스트라나 광장 · 성 니콜라스 (지나가는 길)</description><Point><coordinates>14.4033,50.0878,0</coordinates></Point></Placemark>
+<Placemark><name>12/12-11 15:15 카페 사보이</name><description>늦은 점심 겸 디저트 · 브런치 메뉴 + 사과 슈트루델 (토요일이라 예약 추천) · 대안: 쿤스트할레 카페</description><Point><coordinates>14.4072,50.0806,0</coordinates></Point></Placemark>
+<Placemark><name>12/12-12 16:20 캄파 크리스마스 마켓</name><description>사보이에서 도보 약 10분 · 캄파 크리스마스 마켓 · 체르토프카 물레방아 (해 진 뒤 조명)</description><Point><coordinates>14.4086,50.085,0</coordinates></Point></Placemark>
+<Placemark><name>12/12-13 16:55 존 레논 벽</name><description>존 레논 벽 (캄파 바로 옆)</description><Point><coordinates>14.4067,50.0862,0</coordinates></Point></Placemark>
+<Placemark><name>12/12-14 17:05 치헬나 강변 (헤르게토바 치헬나)</name><description>강변에서 조명 켜진 카를교 옆모습 · 카프카 박물관 마당</description><Point><coordinates>14.4113,50.0879,0</coordinates></Point></Placemark>
+<Placemark><name>12/12-15 17:35 댄싱 하우스</name><description>조명 켜진 외관 · 시간 되면 꼭대기 글래스 바 (도보 약 25분, 빠듯하면 생략)</description><Point><coordinates>14.4141,50.0755,0</coordinates></Point></Placemark>
+<Placemark><name>12/12-16 18:15 국립극장</name><description>국립극장 · 레기 다리에서 프라하 성 야경 · 강변 따라 코토크루도까지 도보 약 13분</description><Point><coordinates>14.4136,50.0811,0</coordinates></Point></Placemark>
+<Placemark><name>12/12-17 18:45 코토크루도</name><description>저녁 (18:45 예약 완료) · 포시즌스 호텔 강변 이탈리안 코토크루도 (창가석·허니문 메모)</description><Point><coordinates>14.415,50.0866,0</coordinates></Point></Placemark>
+<Placemark><name>12/12-18 20:35 카를교</name><description>디너 후 카를교 야경 산책 (식당에서 도보 약 3분)</description><Point><coordinates>14.4114,50.0865,0</coordinates></Point></Placemark>
+<Placemark><name>12/12-19 21:05 헤밍웨이 바</name><description>2차 칵테일 (카를교에서 도보 약 6분)</description><Point><coordinates>14.4147,50.0846,0</coordinates></Point></Placemark>
+<Placemark><name>12/12-20 22:00 마에스트로 바이 아드레즈</name><description></description><Point><coordinates>14.4314,50.0821,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/13 IF 카페 · 리에그로비 사디 · 무하 박물관 → 빈</name><Style id="r1213"><LineStyle><color>ff7a9a2f</color><width>4</width></LineStyle></Style>
 <Placemark><name>12/13 동선</name><styleUrl>#r1213</styleUrl><LineString><coordinates>14.4314,50.0821,0 14.4356,50.0896,0 14.443,50.079,0 14.4252,50.0848,0 14.4272,50.0815,0 14.4314,50.0821,0 14.4353,50.0831,0</coordinates></LineString></Placemark>
