@@ -460,10 +460,16 @@
 "a": "구시가 (호프부르크)",
 "lat": 48.2104,
 "lng": 16.3655,
-"t": "아치형 천장의 전통 카페",
-"tip": "입장 대기 줄 있음. 아침 일찍이 한산",
+"t": "아치형 천장의 전통 카페 · 12/16 08:00 아침",
+"tip": "Herrengasse 14 (U3 헤렌가세역 바로 앞). 입장 대기 줄 있음. 아침 개점 직후가 한산 · 영업시간은 가기 전 확인",
 "w": "Café Central",
-"img": "img/v-central.jpg"
+"img": "img/v-central.jpg",
+"links": [
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+Central+Herrengasse+14+Wien"
+}
+]
 },
 {
 "k": "v-landtmann",
