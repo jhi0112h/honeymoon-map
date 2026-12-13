@@ -96,7 +96,7 @@ https://www.google.com/maps/search/?api=1&amp;query=Hundertwasserhaus%20Vienna</
 팁: 알베르티나 테라스에서 바로 옆. 여름엔 동상 앞 높은음자리표 꽃밭이 유명하지만 겨울엔 동상만
 https://www.google.com/maps/search/?api=1&amp;query=Mozart%20Monument%20Burggarten%20Vienna</description><styleUrl>#sight</styleUrl><Point><coordinates>16.3662,48.2047,0</coordinates></Point></Placemark>
 <Placemark><name>성 페터 성당</name><description>Peterskirche Vienna · 구시가 (슈테판플라츠)
-그라벤 옆 화려한 바로크 돔 천장
+그라벤 옆 바로크 돔 천장 · 매일 15시 무료 오르간 연주 (릴스)
 팁: 입장 무료. 돔 천장 프레스코가 참고 릴스 첫 장면. 무료 오르간 연주가 열리는 날도 있음
 https://www.google.com/maps/search/?api=1&amp;query=Peterskirche%20Vienna%20Vienna</description><styleUrl>#sight</styleUrl><Point><coordinates>16.37,48.2093,0</coordinates></Point></Placemark>
 <Placemark><name>판도르프 디자이너 아웃렛</name><description>Designer Outlet Parndorf · 근교 (부르겐란트)
@@ -125,8 +125,12 @@ https://www.google.com/maps/search/?api=1&amp;query=Figlmuller%20Wollzeile%20Vie
 12/13 저녁 · 베트남 쌀국수·분짜 · 일요일 영업
 팁: 노이바우가세. 일요일 13~22시 (Falter 기준, 가기 전 확인) · 마리아 테레지엔 광장 마켓에서 도보 약 10분
 https://www.google.com/maps/search/?api=1&amp;query=Pho%2084%20Neubaugasse%20Vienna</description><styleUrl>#food</styleUrl><Point><coordinates>16.3497,48.2003,0</coordinates></Point></Placemark>
+<Placemark><name>요리 (한식)</name><description>Yori Korean Restaurant Wien · 구시가 (슈투벤토어) · 점심
+12/14 점심 · 비빔밥 등 한식 · 슈테판 대성당에서 도보 약 10분
+팁: Wiesingerstraße 8. 점심 약 11:00~15:30 (월~토, 출처마다 달라 가기 전 확인) · 비빔밥 평 좋음
+https://www.google.com/maps/search/?api=1&amp;query=Yori%20Korean%20Restaurant%20Wien%20Vienna</description><styleUrl>#food</styleUrl><Point><coordinates>16.3802,48.2093,0</coordinates></Point></Placemark>
 <Placemark><name>마이슬 운트 샤든</name><description>Meissl &amp; Schadn · 링 도로 · 점심
-슈니첼 전문 · 12/14 점심 14:30 (예약 완료) · 슈베르트링 10-12
+슈니첼 전문 · 슈베르트링 10-12 (12/14 점심 예약은 취소)
 팁: 오픈 키친이라 고기를 두드리고 튀기는 과정을 볼 수 있어요. 송아지(Kalb) 슈니첼이 정통 빈식. 튀김 기름을 버터·돼지기름 등에서 고를 수 있다고 알려짐. 매일 12:00~23:30 (OpenStreetMap·빈 관광청 기준)
 https://www.google.com/maps/search/?api=1&amp;query=Meissl%20%26%20Schadn%20Vienna</description><styleUrl>#food</styleUrl><Point><coordinates>16.3749,48.2023,0</coordinates></Point></Placemark>
 <Placemark><name>플라후타 볼차일레</name><description>Plachutta Wollzeile · 구시가 (슈테판플라츠) · 저녁
@@ -217,18 +221,18 @@ https://www.google.com/maps/search/?api=1&amp;query=Krampuslauf%20Baden%20bei%20
 <Placemark><name>12/13-11 21:30 아디나 아파트먼트 호텔 비엔나 벨베데레</name><description>트램 D로 숙소 복귀</description><Point><coordinates>16.379,48.183,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/14 벨베데레 · 구시가 · 알베르티나</name><Style id="r1214"><LineStyle><color>ff7a3dc4</color><width>4</width></LineStyle></Style>
-<Placemark><name>12/14 동선</name><styleUrl>#r1214</styleUrl><LineString><coordinates>16.379,48.183,0 16.3809,48.1915,0 16.3718,48.1983,0 16.3681,48.2048,0 16.3667,48.2079,0 16.3696,48.2087,0 16.37,48.2093,0 16.3731,48.2085,0 16.3732,48.2077,0 16.3749,48.2023,0 16.3672,48.2086,0 16.3677,48.2108,0 16.3696,48.2087,0 16.3722,48.2083,0 16.3748,48.2092,0 16.3807,48.2085,0 16.3808,48.1922,0 16.379,48.183,0</coordinates></LineString></Placemark>
+<Placemark><name>12/14 동선</name><styleUrl>#r1214</styleUrl><LineString><coordinates>16.379,48.183,0 16.3809,48.1915,0 16.3718,48.1983,0 16.3681,48.2048,0 16.3802,48.2093,0 16.3731,48.2085,0 16.3732,48.2077,0 16.3696,48.2087,0 16.37,48.2093,0 16.3667,48.2079,0 16.3672,48.2086,0 16.3677,48.2108,0 16.3696,48.2087,0 16.3722,48.2083,0 16.3748,48.2092,0 16.3807,48.2085,0 16.3808,48.1922,0 16.379,48.183,0</coordinates></LineString></Placemark>
 <Placemark><name>12/14-1 08:40 아디나 아파트먼트 호텔 비엔나 벨베데레</name><description>출발 · 벨베데레 상궁까지 도보 약 15분 (9시 오픈)</description><Point><coordinates>16.379,48.183,0</coordinates></Point></Placemark>
 <Placemark><name>12/14-2 09:00 벨베데레 궁전 (상궁)</name><description>오픈 입장 · 클림트 '키스' (숙소에서 도보 약 15분 또는 트램)</description><Point><coordinates>16.3809,48.1915,0</coordinates></Point></Placemark>
 <Placemark><name>12/14-3 10:45 카를 성당 · 아트 어드벤트 마켓</name><description>카를 성당 + 아트 어드벤트 마켓 (도보 15분)</description><Point><coordinates>16.3718,48.1983,0</coordinates></Point></Placemark>
-<Placemark><name>12/14-4 11:30 알베르티나 미술관</name><description>미술관 내부 관람 (모네~피카소) · 카를 성당에서 도보 약 13분 · 테라스는 12/13 밤에 다녀옴</description><Point><coordinates>16.3681,48.2048,0</coordinates></Point></Placemark>
-<Placemark><name>12/14-5 12:50 호프부르크 왕궁 · 미하엘 광장</name><description>알베르티나에서 도보 6분 · 미하엘 문·왕궁 안뜰 산책</description><Point><coordinates>16.3667,48.2079,0</coordinates></Point></Placemark>
-<Placemark><name>12/14-6 13:15 그라벤 거리 · 페스트 기념탑</name><description>콜마르크트 지나 그라벤 거리·페스트 기념탑</description><Point><coordinates>16.3696,48.2087,0</coordinates></Point></Placemark>
-<Placemark><name>12/14-7 13:25 성 페터 성당</name><description>그라벤 옆 바로크 돔 천장 (무료)</description><Point><coordinates>16.37,48.2093,0</coordinates></Point></Placemark>
-<Placemark><name>12/14-8 13:40 슈테판 대성당</name><description>대성당 내부 (30분) · 남탑 전망은 시간 되면</description><Point><coordinates>16.3731,48.2085,0</coordinates></Point></Placemark>
-<Placemark><name>12/14-9 14:10 레포렐로 서점 (1유로 엽서 자판기)</name><description>1유로 랜덤 엽서 자판기 (대성당에서 도보 1분, 동전 준비)</description><Point><coordinates>16.3732,48.2077,0</coordinates></Point></Placemark>
-<Placemark><name>12/14-10 14:30 마이슬 운트 샤든</name><description>점심 · 슈니첼 (14:30 예약 완료) · 레포렐로에서 도보 약 9분</description><Point><coordinates>16.3749,48.2023,0</coordinates></Point></Placemark>
-<Placemark><name>12/14-11 15:50 데멜</name><description>케이크 디저트 · 제과 공방 구경 (도보 약 15분)</description><Point><coordinates>16.3672,48.2086,0</coordinates></Point></Placemark>
+<Placemark><name>12/14-4 11:30 알베르티나 미술관</name><description>미술관 내부 관람 (모네~피카소) 11:30~12:30 · 카를 성당에서 도보 약 13분 · 테라스는 12/13 밤에 다녀옴</description><Point><coordinates>16.3681,48.2048,0</coordinates></Point></Placemark>
+<Placemark><name>12/14-5 12:50 요리 (한식)</name><description>점심 · 한식 (비빔밥 등) · 알베르티나에서 케른트너 거리 따라 도보 약 15분 · 점심 영업 15:30까지</description><Point><coordinates>16.3802,48.2093,0</coordinates></Point></Placemark>
+<Placemark><name>12/14-6 13:50 슈테판 대성당</name><description>대성당 내부 (30분) · 남탑 전망은 시간 되면</description><Point><coordinates>16.3731,48.2085,0</coordinates></Point></Placemark>
+<Placemark><name>12/14-7 14:25 레포렐로 서점 (1유로 엽서 자판기)</name><description>1유로 랜덤 엽서 자판기 (대성당에서 도보 1분, 동전 준비)</description><Point><coordinates>16.3732,48.2077,0</coordinates></Point></Placemark>
+<Placemark><name>12/14-8 14:35 그라벤 거리 · 페스트 기념탑</name><description>그라벤 거리·페스트 기념탑</description><Point><coordinates>16.3696,48.2087,0</coordinates></Point></Placemark>
+<Placemark><name>12/14-9 14:45 성 페터 성당</name><description>15:00 무료 오르간 연주 · 10~15분 일찍 가서 자리 잡기 · 바로크 돔 천장</description><Point><coordinates>16.37,48.2093,0</coordinates></Point></Placemark>
+<Placemark><name>12/14-10 15:35 호프부르크 왕궁 · 미하엘 광장</name><description>콜마르크트 지나 미하엘 광장·왕궁 안뜰 산책 (도보 5분)</description><Point><coordinates>16.3667,48.2079,0</coordinates></Point></Placemark>
+<Placemark><name>12/14-11 15:50 데멜</name><description>케이크 디저트 · 제과 공방 구경 (미하엘 광장 바로 옆 콜마르크트)</description><Point><coordinates>16.3672,48.2086,0</coordinates></Point></Placemark>
 <Placemark><name>12/14-12 16:45 암 호프 크리스마스 마켓</name><description>해 진 뒤 아늑한 크리스마스 마켓 (데멜에서 도보 4분)</description><Point><coordinates>16.3677,48.2108,0</coordinates></Point></Placemark>
 <Placemark><name>12/14-13 17:30 그라벤 거리 · 페스트 기념탑</name><description>해 진 뒤 샹들리에 조명 켜진 그라벤·콜마르크트 야경 (암 호프에서 도보 4분)</description><Point><coordinates>16.3696,48.2087,0</coordinates></Point></Placemark>
 <Placemark><name>12/14-14 17:50 마너 매장</name><description>슈테판 광장 마너 매장 기념품 (분홍 웨하스) + 대성당 앞 크리스마스 마켓 구경</description><Point><coordinates>16.3722,48.2083,0</coordinates></Point></Placemark>
