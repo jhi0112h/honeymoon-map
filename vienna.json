@@ -197,6 +197,28 @@
 "img": "img/v-prunksaal.jpg"
 },
 {
+"k": "v-khm",
+"n": "미술사 박물관 (돔 카페)",
+"en": "Kunsthistorisches Museum Wien",
+"c": "sight",
+"a": "마리아 테레지엔 광장",
+"lat": 48.2037,
+"lng": 16.3617,
+"t": "12/14 11:30 시간 지정 티켓 (예약 완료) · 브뤼헐·페르메이르 · 돔 아래 카페",
+"tip": "매일 10~18시 (목 21시) · 2026.9부터 시간 지정 티켓만 입장 · 성인 온라인 €22 · 2층 브뤼헐 방(바벨탑·눈 속의 사냥꾼), 페르메이르 '회화의 기술' · 쿠펠할레 카페 10:00~17:30 (주방 16:30까지), 입장권 필요",
+"links": [
+{
+"t": "공식 사이트",
+"u": "https://khm.at/en/visit"
+},
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=Kunsthistorisches+Museum+Wien"
+}
+],
+"w": "Kunsthistorisches Museum"
+},
+{
 "k": "v-albertina",
 "n": "알베르티나 미술관",
 "en": "Albertina Vienna",
@@ -204,7 +226,7 @@
 "a": "구시가 (호프부르크)",
 "lat": 48.2048,
 "lng": 16.3681,
-"t": "모네~피카소 상설전",
+"t": "모네~피카소 상설전 (12/14 내부 관람은 미술사 박물관으로 변경, 테라스만 12/13 밤)",
 "tip": "매일 10~18시(수·금 21시까지). 테라스에서 오페라극장 뷰",
 "w": "Albertina",
 "img": "img/v-albertina.jpg"
