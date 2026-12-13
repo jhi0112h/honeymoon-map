@@ -435,6 +435,24 @@
 "img": "img/v-demel.jpg"
 },
 {
+"k": "v-zanoni",
+"n": "차노니 운트 차노니 (루게크 본점)",
+"en": "Zanoni & Zanoni Lugeck",
+"c": "cafe",
+"a": "구시가 (슈테판플라츠)",
+"lat": 48.2092,
+"lng": 16.3748,
+"t": "빈 대표 젤라또 · 12/14 18:00 저녁 전 한 스쿱",
+"tip": "Lugeck 7. 젤라또 + 케이크·커피 카페 · 영업 약 10:30~21:30 (겨울 영업 확인) · 부르크링점(Burgring 3)도 있음 · 페라리 젤라또(Annagasse 3) 대안",
+"links": [
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=Zanoni+%26+Zanoni+Lugeck+7+Wien"
+}
+],
+"w": "Zanoni & Zanoni"
+},
+{
 "k": "v-central",
 "n": "카페 첸트랄",
 "en": "Cafe Central Vienna",
