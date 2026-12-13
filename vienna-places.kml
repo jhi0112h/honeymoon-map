@@ -126,7 +126,7 @@ https://www.google.com/maps/search/?api=1&amp;query=Umar%20Fisch%20Vienna</descr
 팁: 예약 필수(온라인). 1인 1슈니첼 대신 2인 1개+샐러드도 충분
 https://www.google.com/maps/search/?api=1&amp;query=Figlmuller%20Wollzeile%20Vienna</description><styleUrl>#food</styleUrl><Point><coordinates>16.3746,48.209,0</coordinates></Point></Placemark>
 <Placemark><name>안스 키친 카를스플라츠 (베트남)</name><description>An's Kitchen Karlsplatz · 비덴 (카를스플라츠) · 저녁
-12/13 저녁 17:30 · 베트남 음식 · 카를 성당 바로 옆
+12/13 저녁 · 베트남 음식 · 카를 성당 바로 옆
 팁: Paniglgasse 22. 일요일 12:30~21:00, 토요일 휴무 (Falter·Quandoo 기준, 가기 전 확인) · Quandoo 예약 가능 · 카를스플라츠역 U1로 중앙역 2정거장
 https://www.google.com/maps/search/?api=1&amp;query=An%27s%20Kitchen%20Karlsplatz%20Vienna</description><styleUrl>#food</styleUrl><Point><coordinates>16.3683,48.1993,0</coordinates></Point></Placemark>
 <Placemark><name>포 84 (베트남 쌀국수)</name><description>Pho 84 Neubaugasse · 노이바우 (7구) · 저녁
@@ -215,18 +215,18 @@ https://www.google.com/maps/search/?api=1&amp;query=Heldenplatz%20Neue%20Burg%20
 https://www.google.com/maps/search/?api=1&amp;query=Krampuslauf%20Baden%20bei%20Wien%20Vienna</description><styleUrl>#night</styleUrl><Point><coordinates>16.2344,48.0073,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/13 빈 도착 · 카를 성당 · 릴스 야경 코스 · 시청 광장 마켓</name><Style id="r1213"><LineStyle><color>ff2f91e0</color><width>4</width></LineStyle></Style>
-<Placemark><name>12/13 동선</name><styleUrl>#r1213</styleUrl><LineString><coordinates>16.3762,48.1851,0 16.379,48.183,0 16.3683,48.1993,0 16.3718,48.1983,0 16.3691,48.2031,0 16.3685,48.2045,0 16.3662,48.2047,0 16.3632,48.2063,0 16.361,48.2045,0 16.357,48.2108,0 16.379,48.183,0</coordinates></LineString></Placemark>
+<Placemark><name>12/13 동선</name><styleUrl>#r1213</styleUrl><LineString><coordinates>16.3762,48.1851,0 16.379,48.183,0 16.3683,48.1993,0 16.3718,48.1983,0 16.3691,48.2031,0 16.3685,48.2045,0 16.357,48.2108,0 16.3632,48.2063,0 16.3662,48.2047,0 16.361,48.2045,0 16.379,48.183,0</coordinates></LineString></Placemark>
 <Placemark><name>12/13-1 16:19 빈 중앙역</name><description>프라하발 기차 도착 (12:36 출발) · 점심은 기차 안에서 간단히 먹고 옴</description><Point><coordinates>16.3762,48.1851,0</coordinates></Point></Placemark>
 <Placemark><name>12/13-2 16:40 아디나 아파트먼트 호텔 비엔나 벨베데레</name><description>체크인 (중앙역에서 도보 5분)</description><Point><coordinates>16.379,48.183,0</coordinates></Point></Placemark>
-<Placemark><name>12/13-3 17:30 안스 키친 카를스플라츠 (베트남)</name><description>저녁 먼저 · 베트남 음식 (숙소에서 U1 카를스플라츠 2정거장) · 일요일 21시 마감</description><Point><coordinates>16.3683,48.1993,0</coordinates></Point></Placemark>
-<Placemark><name>12/13-4 18:30 카를 성당 · 아트 어드벤트 마켓</name><description>식당 바로 옆 · 조명 켜진 카를 성당 + 성당 앞 아트 어드벤트 마켓</description><Point><coordinates>16.3718,48.1983,0</coordinates></Point></Placemark>
-<Placemark><name>12/13-5 19:05 빈 국립 오페라극장</name><description>카를 성당에서 도보 약 7분 · 조명 켜진 오페라극장 (릴스 코스 시작)</description><Point><coordinates>16.3691,48.2031,0</coordinates></Point></Placemark>
-<Placemark><name>12/13-6 19:15 알베르티나 테라스</name><description>오페라극장 바로 뒤 · 에스컬레이터로 올라가 오페라극장 전경</description><Point><coordinates>16.3685,48.2045,0</coordinates></Point></Placemark>
-<Placemark><name>12/13-7 19:30 부르크가르텐 · 모차르트 동상</name><description>모차르트 동상</description><Point><coordinates>16.3662,48.2047,0</coordinates></Point></Placemark>
-<Placemark><name>12/13-8 19:45 영웅 광장 · 신왕궁 야경</name><description>신왕궁 야경</description><Point><coordinates>16.3632,48.2063,0</coordinates></Point></Placemark>
-<Placemark><name>12/13-9 20:00 마리아 테레지엔 광장 마켓</name><description>링 도로 건너 박물관 사이 마켓</description><Point><coordinates>16.361,48.2045,0</coordinates></Point></Placemark>
-<Placemark><name>12/13-10 20:30 시청 광장 크리스마스 마켓</name><description>시청 광장 크리스마스 마켓 · 하트 나무 포토존</description><Point><coordinates>16.357,48.2108,0</coordinates></Point></Placemark>
-<Placemark><name>12/13-11 21:30 아디나 아파트먼트 호텔 비엔나 벨베데레</name><description>트램 D로 숙소 복귀</description><Point><coordinates>16.379,48.183,0</coordinates></Point></Placemark>
+<Placemark><name>12/13-3 18:45 안스 키친 카를스플라츠 (베트남)</name><description>저녁 (19:30~20:00 식사 끝)</description><Point><coordinates>16.3683,48.1993,0</coordinates></Point></Placemark>
+<Placemark><name>12/13-4 20:00 카를 성당 · 아트 어드벤트 마켓</name><description>식당 바로 옆 · 조명 켜진 카를 성당·연못 반영 + 아트 어드벤트 마켓 (마켓은 닫는 중일 수 있음)</description><Point><coordinates>16.3718,48.1983,0</coordinates></Point></Placemark>
+<Placemark><name>12/13-5 20:25 빈 국립 오페라극장</name><description>카를 성당에서 도보 약 7분 · 조명 켜진 오페라극장</description><Point><coordinates>16.3691,48.2031,0</coordinates></Point></Placemark>
+<Placemark><name>12/13-6 20:35 알베르티나 테라스</name><description>오페라극장 바로 뒤 · 에스컬레이터로 올라가 오페라극장 전경</description><Point><coordinates>16.3685,48.2045,0</coordinates></Point></Placemark>
+<Placemark><name>12/13-7 20:55 시청 광장 크리스마스 마켓</name><description>마켓 닫기 전에 먼저 · 오페라 정류장에서 트램 D·1·71로 라트하우스플라츠/부르크테아터 약 5분 (도보 15분) · 하트 나무 포토존</description><Point><coordinates>16.357,48.2108,0</coordinates></Point></Placemark>
+<Placemark><name>12/13-8 21:45 영웅 광장 · 신왕궁 야경</name><description>시청에서 폴크스가르텐 지나 도보 약 10분 · 신왕궁 야경</description><Point><coordinates>16.3632,48.2063,0</coordinates></Point></Placemark>
+<Placemark><name>12/13-9 21:55 부르크가르텐 · 모차르트 동상</name><description>모차르트 동상 (공원 문 닫혔으면 링 도로에서 외관만)</description><Point><coordinates>16.3662,48.2047,0</coordinates></Point></Placemark>
+<Placemark><name>12/13-10 22:05 마리아 테레지엔 광장 마켓</name><description>박물관 사이 광장 조명 (마켓은 닫혔을 수 있음)</description><Point><coordinates>16.361,48.2045,0</coordinates></Point></Placemark>
+<Placemark><name>12/13-11 22:15 아디나 아파트먼트 호텔 비엔나 벨베데레</name><description>부르크링 정류장에서 트램 D로 중앙역 방향 약 20분 → 22:40쯤 숙소</description><Point><coordinates>16.379,48.183,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/14 벨베데레 · 구시가 · 알베르티나</name><Style id="r1214"><LineStyle><color>ff7a3dc4</color><width>4</width></LineStyle></Style>
 <Placemark><name>12/14 동선</name><styleUrl>#r1214</styleUrl><LineString><coordinates>16.379,48.183,0 16.3809,48.1915,0 16.3617,48.2037,0 16.3802,48.2093,0 16.3731,48.2085,0 16.3732,48.2077,0 16.3696,48.2087,0 16.37,48.2093,0 16.3667,48.2079,0 16.3672,48.2086,0 16.3677,48.2108,0 16.3696,48.2087,0 16.3722,48.2083,0 16.3748,48.2092,0 16.3808,48.1922,0 16.3762,48.1851,0 16.379,48.183,0</coordinates></LineString></Placemark>
