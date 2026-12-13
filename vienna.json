@@ -310,6 +310,29 @@
 "w": "Figlmüller"
 },
 {
+"k": "v-ans",
+"n": "안스 키친 카를스플라츠 (베트남)",
+"en": "An's Kitchen Karlsplatz",
+"c": "food",
+"m": "저녁",
+"a": "비덴 (카를스플라츠)",
+"lat": 48.1993,
+"lng": 16.3683,
+"t": "12/13 저녁 18:05 · 베트남 음식 · 오페라극장에서 도보 약 8분",
+"tip": "Paniglgasse 22. 일요일 12:30~21:00, 토요일 휴무 (Falter·Quandoo 기준, 가기 전 확인) · Quandoo 예약 가능 · 카를스플라츠역 U1로 중앙역 2정거장",
+"links": [
+{
+"t": "구글 지도",
+"u": "https://maps.app.goo.gl/fDiBstCL6KCNp7L28"
+},
+{
+"t": "Quandoo 예약",
+"u": "https://www.quandoo.at/en/place/ans-kitchen-karlsplatz-94078"
+}
+],
+"w": "An's Kitchen Karlsplatz"
+},
+{
 "k": "v-pho84",
 "n": "포 84 (베트남 쌀국수)",
 "en": "Pho 84 Neubaugasse",
@@ -318,7 +341,7 @@
 "a": "노이바우 (7구)",
 "lat": 48.2003,
 "lng": 16.3497,
-"t": "12/13 저녁 · 베트남 쌀국수·분짜 · 일요일 영업",
+"t": "베트남 쌀국수·분짜 · 일요일 영업 (12/13 저녁은 안스 키친으로 변경)",
 "tip": "노이바우가세. 일요일 13~22시 (Falter 기준, 가기 전 확인) · 마리아 테레지엔 광장 마켓에서 도보 약 10분",
 "links": [
 {
