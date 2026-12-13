@@ -310,6 +310,29 @@
 "w": "Figlmüller"
 },
 {
+"k": "v-pho84",
+"n": "포 84 (베트남 쌀국수)",
+"en": "Pho 84 Neubaugasse",
+"c": "food",
+"m": "저녁",
+"a": "노이바우 (7구)",
+"lat": 48.2003,
+"lng": 16.3497,
+"t": "12/13 저녁 · 베트남 쌀국수·분짜 · 일요일 영업",
+"tip": "노이바우가세. 일요일 13~22시 (Falter 기준, 가기 전 확인) · 마리아 테레지엔 광장 마켓에서 도보 약 10분",
+"links": [
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=Pho+84+Neubaugasse+Wien"
+},
+{
+"t": "Falter",
+"u": "https://www.falter.at/lokal/7655/pho-84"
+}
+],
+"w": "Pho 84 Wien"
+},
+{
 "k": "v-meissl",
 "n": "마이슬 운트 샤든",
 "en": "Meissl & Schadn",
