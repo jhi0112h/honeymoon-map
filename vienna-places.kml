@@ -159,6 +159,10 @@ https://www.google.com/maps/search/?api=1&amp;query=Cafe%20Sacher%20Wien%20Vienn
 왕실 납품 제과점
 팁: 케이크 진열장 보고 고르기. 안쪽 유리창으로 제과 공방 구경
 https://www.google.com/maps/search/?api=1&amp;query=Demel%20Vienna%20Vienna</description><styleUrl>#cafe</styleUrl><Point><coordinates>16.3672,48.2086,0</coordinates></Point></Placemark>
+<Placemark><name>차노니 운트 차노니 (루게크 본점)</name><description>Zanoni &amp; Zanoni Lugeck · 구시가 (슈테판플라츠)
+빈 대표 젤라또 · 12/14 18:00 저녁 전 한 스쿱
+팁: Lugeck 7. 젤라또 + 케이크·커피 카페 · 영업 약 10:30~21:30 (겨울 영업 확인) · 부르크링점(Burgring 3)도 있음 · 페라리 젤라또(Annagasse 3) 대안
+https://www.google.com/maps/search/?api=1&amp;query=Zanoni%20%26%20Zanoni%20Lugeck%20Vienna</description><styleUrl>#cafe</styleUrl><Point><coordinates>16.3748,48.2092,0</coordinates></Point></Placemark>
 <Placemark><name>카페 첸트랄</name><description>Cafe Central Vienna · 구시가 (호프부르크)
 아치형 천장의 전통 카페
 팁: 입장 대기 줄 있음. 아침 일찍이 한산
@@ -208,7 +212,7 @@ https://www.google.com/maps/search/?api=1&amp;query=Krampuslauf%20Baden%20bei%20
 <Placemark><name>12/13-10 20:45 아디나 아파트먼트 호텔 비엔나 벨베데레</name><description>트램 D로 숙소 복귀</description><Point><coordinates>16.379,48.183,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/14 벨베데레 · 구시가 · 알베르티나</name><Style id="r1214"><LineStyle><color>ff7a3dc4</color><width>4</width></LineStyle></Style>
-<Placemark><name>12/14 동선</name><styleUrl>#r1214</styleUrl><LineString><coordinates>16.379,48.183,0 16.3809,48.1915,0 16.3718,48.1983,0 16.3681,48.2048,0 16.3667,48.2079,0 16.3696,48.2087,0 16.37,48.2093,0 16.3731,48.2085,0 16.3732,48.2077,0 16.3749,48.2023,0 16.3672,48.2086,0 16.3677,48.2108,0 16.3696,48.2087,0 16.3722,48.2083,0 16.3807,48.2085,0 16.3808,48.1922,0 16.379,48.183,0</coordinates></LineString></Placemark>
+<Placemark><name>12/14 동선</name><styleUrl>#r1214</styleUrl><LineString><coordinates>16.379,48.183,0 16.3809,48.1915,0 16.3718,48.1983,0 16.3681,48.2048,0 16.3667,48.2079,0 16.3696,48.2087,0 16.37,48.2093,0 16.3731,48.2085,0 16.3732,48.2077,0 16.3749,48.2023,0 16.3672,48.2086,0 16.3677,48.2108,0 16.3696,48.2087,0 16.3722,48.2083,0 16.3748,48.2092,0 16.3807,48.2085,0 16.3808,48.1922,0 16.379,48.183,0</coordinates></LineString></Placemark>
 <Placemark><name>12/14-1 08:40 아디나 아파트먼트 호텔 비엔나 벨베데레</name><description>출발 · 벨베데레 상궁까지 도보 약 15분 (9시 오픈)</description><Point><coordinates>16.379,48.183,0</coordinates></Point></Placemark>
 <Placemark><name>12/14-2 09:00 벨베데레 궁전 (상궁)</name><description>오픈 입장 · 클림트 '키스' (숙소에서 도보 약 15분 또는 트램)</description><Point><coordinates>16.3809,48.1915,0</coordinates></Point></Placemark>
 <Placemark><name>12/14-3 10:45 카를 성당 · 아트 어드벤트 마켓</name><description>카를 성당 + 아트 어드벤트 마켓 (도보 15분)</description><Point><coordinates>16.3718,48.1983,0</coordinates></Point></Placemark>
@@ -223,9 +227,10 @@ https://www.google.com/maps/search/?api=1&amp;query=Krampuslauf%20Baden%20bei%20
 <Placemark><name>12/14-12 16:45 암 호프 크리스마스 마켓</name><description>해 진 뒤 아늑한 크리스마스 마켓 (데멜에서 도보 4분)</description><Point><coordinates>16.3677,48.2108,0</coordinates></Point></Placemark>
 <Placemark><name>12/14-13 17:30 그라벤 거리 · 페스트 기념탑</name><description>해 진 뒤 샹들리에 조명 켜진 그라벤·콜마르크트 야경 (암 호프에서 도보 4분)</description><Point><coordinates>16.3696,48.2087,0</coordinates></Point></Placemark>
 <Placemark><name>12/14-14 17:50 마너 매장</name><description>슈테판 광장 마너 매장 기념품 (분홍 웨하스) + 대성당 앞 크리스마스 마켓 구경</description><Point><coordinates>16.3722,48.2083,0</coordinates></Point></Placemark>
-<Placemark><name>12/14-15 18:15 플라후타 볼차일레</name><description>저녁 · 타펠슈피츠 18:15~19:45 (예약할 때 18:15로, 늦은 점심이라 가볍게) · 마너에서 도보 약 10분</description><Point><coordinates>16.3807,48.2085,0</coordinates></Point></Placemark>
-<Placemark><name>12/14-16 20:05 벨베데레 크리스마스 마켓</name><description>벨베데레 마켓 야경 20:05~21:00 · 플라후타에서 링 도로(슈베르트링) 정류장까지 도보 약 7분 → 트램 D로 슐로스 벨베데레 정류장 · 조명 켜진 상궁과 연못</description><Point><coordinates>16.3808,48.1922,0</coordinates></Point></Placemark>
-<Placemark><name>12/14-17 21:10 아디나 아파트먼트 호텔 비엔나 벨베데레</name><description>마켓에서 숙소까지 도보 약 10분 (또는 트램 D 중앙역)</description><Point><coordinates>16.379,48.183,0</coordinates></Point></Placemark>
+<Placemark><name>12/14-15 18:00 차노니 운트 차노니 (루게크 본점)</name><description>젤라또 한 스쿱 (마너에서 도보 3분) · 플라후타 가는 볼차일레 길 입구라 동선 그대로</description><Point><coordinates>16.3748,48.2092,0</coordinates></Point></Placemark>
+<Placemark><name>12/14-16 18:15 플라후타 볼차일레</name><description>저녁 · 타펠슈피츠 18:15~19:45 (예약할 때 18:15로, 늦은 점심이라 가볍게) · 차노니에서 볼차일레 따라 도보 약 7분</description><Point><coordinates>16.3807,48.2085,0</coordinates></Point></Placemark>
+<Placemark><name>12/14-17 20:05 벨베데레 크리스마스 마켓</name><description>벨베데레 마켓 야경 20:05~21:00 · 플라후타에서 링 도로(슈베르트링) 정류장까지 도보 약 7분 → 트램 D로 슐로스 벨베데레 정류장 · 조명 켜진 상궁과 연못</description><Point><coordinates>16.3808,48.1922,0</coordinates></Point></Placemark>
+<Placemark><name>12/14-18 21:10 아디나 아파트먼트 호텔 비엔나 벨베데레</name><description>마켓에서 숙소까지 도보 약 10분 (또는 트램 D 중앙역)</description><Point><coordinates>16.379,48.183,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/15 쇤브룬 궁전 · 판도르프 아웃렛 (카페 자허)</name><Style id="r1215"><LineStyle><color>ffcd5f3a</color><width>4</width></LineStyle></Style>
 <Placemark><name>12/15 동선</name><styleUrl>#r1215</styleUrl><LineString><coordinates>16.379,48.183,0 16.3122,48.1849,0 16.3127,48.1857,0 16.3089,48.1781,0 16.3428,48.196,0 16.8706,47.9714,0 16.379,48.183,0</coordinates></LineString></Placemark>
