@@ -81,6 +81,10 @@ https://www.google.com/maps/search/?api=1&amp;query=Great%20Market%20Hall%20Buda
 https://www.google.com/maps/search/?api=1&amp;query=Liberty%20Bridge%20Budapest%20Budapest</description><styleUrl>#sight</styleUrl><Point><coordinates>19.0556,47.4859,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>식당</name>
+<Placemark><name>미스터 리 한인마트</name><description>Mr. Lee Korean Market · 페스트 (뉴가티역 근처)
+저녁거리 장보기 · 컵라면·김치·즉석밥·과자 등 → 숙소에서 저녁
+팁: Podmaniczky utca 51 (뉴가티역에서 도보 약 5분) · 숙소(버차니 광장)에서 트램 4·6번으로 머르기트 다리 건너 뉴가티역 약 15분 · 영업시간·김밥/도시락 등 즉석식품 여부는 확인 못 함 (구글 지도에서 확인) · 숙소 전자레인지·포트 여부 체크
+https://www.google.com/maps/search/?api=1&amp;query=Mr.%20Lee%20Korean%20Market%20Budapest</description><styleUrl>#food</styleUrl><Point><coordinates>19.06267,47.51147,0</coordinates></Point></Placemark>
 <Placemark><name>헝가리쿰 비스트로</name><description>Hungarikum Bisztro · 페스트 강변 · 저녁
 한국인 굴라시 맛집 · 국회의사당 근처 (12/16 예약 불가로 일정에서 제외)
 팁: 작은 가게라 예약 필수. 굴라시 수프, 치킨 파프리카시
@@ -174,54 +178,54 @@ https://www.google.com/maps/search/?api=1&amp;query=Danube%20night%20cruise%20Vi
 팁: 폐건물을 꾸민 바. 저녁에 맥주 한 잔 구경 삼아
 https://www.google.com/maps/search/?api=1&amp;query=Szimpla%20Kert%20Budapest</description><styleUrl>#night</styleUrl><Point><coordinates>19.0634,47.497,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>12/16 부다페스트 도착 · 부다 성 · 첫 야경</name><Style id="r1216"><LineStyle><color>ff2f91e0</color><width>4</width></LineStyle></Style>
-<Placemark><name>12/16 동선</name><styleUrl>#r1216</styleUrl><LineString><coordinates>19.0198,47.4644,0 19.0381,47.5091,0 19.03276,47.49774,0 19.0343,47.5017,0 19.0349,47.5022,0 19.0396,47.4962,0 19.0438,47.499,0 19.03164,47.49724,0 19.039,47.5065,0 19.0381,47.5091,0</coordinates></LineString></Placemark>
+<Folder><name>12/16 부다페스트 도착 · 부다 성 · 첫 야경 · 한인마트 저녁</name><Style id="r1216"><LineStyle><color>ff2f91e0</color><width>4</width></LineStyle></Style>
+<Placemark><name>12/16 동선</name><styleUrl>#r1216</styleUrl><LineString><coordinates>19.0198,47.4644,0 19.0381,47.5091,0 19.03276,47.49774,0 19.0343,47.5017,0 19.0349,47.5022,0 19.0396,47.4962,0 19.0438,47.499,0 19.06267,47.51147,0 19.039,47.5065,0 19.0381,47.5091,0</coordinates></LineString></Placemark>
 <Placemark><name>12/16-1 12:58 부다페스트 켈렌푈드역</name><description>빈발 기차 도착 (RJ 1031 · 4호차 3·4번, 10:27 출발) · 켈레티역 아님, 켈렌푈드역에서 내리기</description><Point><coordinates>19.0198,47.4644,0</coordinates></Point></Placemark>
 <Placemark><name>12/16-2 13:30 노보텔 부다페스트 다누베</name><description>켈렌푈드역에서 택시(볼트 앱) 약 15~20분 · 짐 맡기기 (체크인은 오후)</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
 <Placemark><name>12/16-3 14:00 스탠드25 비스트로</name><description>점심 (14:00 예약 완료) · 숙소에서 택시 약 7분 또는 도보 약 22분</description><Point><coordinates>19.03276,47.49774,0</coordinates></Point></Placemark>
 <Placemark><name>12/16-4 15:05 마차시 성당</name><description>마차시 성당 모자이크 지붕 · 스탠드25에서 오르막 도보 약 10분</description><Point><coordinates>19.0343,47.5017,0</coordinates></Point></Placemark>
 <Placemark><name>12/16-5 15:25 어부의 요새</name><description>일몰 15:55 · 국회의사당 뷰 (아래층 테라스 무료, 위층은 19시 이후 무료)</description><Point><coordinates>19.0349,47.5022,0</coordinates></Point></Placemark>
 <Placemark><name>12/16-6 16:30 부다 왕궁</name><description>조명 켜진 왕궁 테라스 · 다리와 페스트 야경</description><Point><coordinates>19.0396,47.4962,0</coordinates></Point></Placemark>
-<Placemark><name>12/16-7 17:15 세체니 다리</name><description>왕궁에서 내려와 세체니 다리 건너 페스트 쪽까지 산책 후 돌아오기 (약 40분)</description><Point><coordinates>19.0438,47.499,0</coordinates></Point></Placemark>
-<Placemark><name>12/16-8 18:30 데리네</name><description>저녁 (18:30 예약 완료) · 세체니 다리 부다 쪽 끝에서 도보 약 15분 또는 택시</description><Point><coordinates>19.03164,47.49724,0</coordinates></Point></Placemark>
-<Placemark><name>12/16-9 20:15 버차니 광장 (국회의사당 야경 뷰)</name><description>데리네에서 트램·택시 약 10분 또는 도보 약 20분 · 강 건너 국회의사당 야경</description><Point><coordinates>19.039,47.5065,0</coordinates></Point></Placemark>
-<Placemark><name>12/16-10 20:40 노보텔 부다페스트 다누베</name><description>체크인</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
+<Placemark><name>12/16-7 17:15 세체니 다리</name><description>왕궁에서 내려와 세체니 다리 건너 페스트 쪽으로 (약 30분)</description><Point><coordinates>19.0438,47.499,0</coordinates></Point></Placemark>
+<Placemark><name>12/16-8 18:00 미스터 리 한인마트</name><description>저녁거리 장보기 (약 30분) · 세체니 다리 페스트 쪽에서 트램 2번 → 유거이 마리 광장, 도보 약 10분 (또는 택시 약 10분)</description><Point><coordinates>19.06267,47.51147,0</coordinates></Point></Placemark>
+<Placemark><name>12/16-9 18:45 버차니 광장 (국회의사당 야경 뷰)</name><description>뉴가티역에서 트램 4·6번으로 머르기트 다리 건너 · 강 건너 국회의사당 야경</description><Point><coordinates>19.039,47.5065,0</coordinates></Point></Placemark>
+<Placemark><name>12/16-10 19:00 노보텔 부다페스트 다누베</name><description>체크인 · 한인마트에서 산 음식으로 저녁</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>12/17 국회의사당 · 대성당 · 온천 · 대성당 마켓</name><Style id="r1217"><LineStyle><color>ff7a3dc4</color><width>4</width></LineStyle></Style>
-<Placemark><name>12/17 동선</name><styleUrl>#r1217</styleUrl><LineString><coordinates>19.0381,47.5091,0 19.0457,47.5072,0 19.045,47.5045,0 19.0539,47.5009,0 19.0583,47.5025,0 19.0632,47.504,0 19.0778,47.515,0 19.0814,47.5186,0 19.0815,47.516,0 19.0633,47.4979,0 19.0634,47.497,0 19.0535,47.5005,0 19.0381,47.5091,0</coordinates></LineString></Placemark>
-<Placemark><name>12/17-1 09:30 노보텔 부다페스트 다누베</name><description>출발 · 버차니 광장역(도보 5분)에서 M2 한 정거장 코슈트 광장역, 또는 강변 따라 머르기트 다리 건너 도보 약 30분</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
-<Placemark><name>12/17-2 09:45 국회의사당</name><description>외관 사진 · 코슈트 광장에서 정면, 강변 쪽으로 돌아 도나우 강 쪽 파사드 (실내 투어는 매진으로 안 감)</description><Point><coordinates>19.0457,47.5072,0</coordinates></Point></Placemark>
-<Placemark><name>12/17-3 10:15 도나우 강변의 신발</name><description>도나우 강변의 신발</description><Point><coordinates>19.045,47.5045,0</coordinates></Point></Placemark>
-<Placemark><name>12/17-4 10:45 성 이슈트반 대성당</name><description>성당 + 돔 전망대</description><Point><coordinates>19.0539,47.5009,0</coordinates></Point></Placemark>
-<Placemark><name>12/17-5 11:45 헝가리 국립 오페라극장</name><description>언드라시 거리 · 오페라극장 외관 (점심 가는 길에 지나가며)</description><Point><coordinates>19.0583,47.5025,0</coordinates></Point></Placemark>
+<Folder><name>12/17 국회의사당 · 대성당 · 온천 · 대성당 마켓 (10시 시작)</name><Style id="r1217"><LineStyle><color>ff7a3dc4</color><width>4</width></LineStyle></Style>
+<Placemark><name>12/17 동선</name><styleUrl>#r1217</styleUrl><LineString><coordinates>19.0381,47.5091,0 19.0457,47.5072,0 19.045,47.5045,0 19.0539,47.5009,0 19.0583,47.5025,0 19.0632,47.504,0 19.0778,47.515,0 19.0814,47.5186,0 19.0815,47.516,0 19.06267,47.51147,0 19.0381,47.5091,0 19.0535,47.5005,0 19.0381,47.5091,0</coordinates></LineString></Placemark>
+<Placemark><name>12/17-1 10:00 노보텔 부다페스트 다누베</name><description>출발 · 버차니 광장역에서 M2 한 정거장 코슈트 광장역</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
+<Placemark><name>12/17-2 10:15 국회의사당</name><description>외관 사진 · 코슈트 광장에서 정면, 강변 쪽으로 돌아 도나우 강 쪽 파사드 (실내 투어는 매진으로 안 감)</description><Point><coordinates>19.0457,47.5072,0</coordinates></Point></Placemark>
+<Placemark><name>12/17-3 10:40 도나우 강변의 신발</name><description>도나우 강변의 신발</description><Point><coordinates>19.045,47.5045,0</coordinates></Point></Placemark>
+<Placemark><name>12/17-4 11:05 성 이슈트반 대성당</name><description>성당 + 돔 전망대 · 11:45엔 나서기</description><Point><coordinates>19.0539,47.5009,0</coordinates></Point></Placemark>
+<Placemark><name>12/17-5 11:50 헝가리 국립 오페라극장</name><description>언드라시 거리 · 오페라극장 외관 (점심 가는 길에 지나가며)</description><Point><coordinates>19.0583,47.5025,0</coordinates></Point></Placemark>
 <Placemark><name>12/17-6 12:00 멘자</name><description>점심 (12:00 예약 완료) · 레트로 헝가리 식당 · 13:00엔 나와서 옥토곤역으로 · 오페라에서 도보 약 8분</description><Point><coordinates>19.0632,47.504,0</coordinates></Point></Placemark>
 <Placemark><name>12/17-7 13:05 영웅 광장</name><description>옥토곤역에서 지하철 M1 약 5분 · 영웅 광장 사진 10분</description><Point><coordinates>19.0778,47.515,0</coordinates></Point></Placemark>
 <Placemark><name>12/17-8 13:20 세체니 온천</name><description>온천 약 3시간 20분 (입장·환복 → 야외탕·실내탕 → 샤워·환복 후 16:40쯤 퇴장) · 김 서린 겨울 야외탕 · 일몰(15:55쯤) 뒤 노란 건물 조명</description><Point><coordinates>19.0814,47.5186,0</coordinates></Point></Placemark>
-<Placemark><name>12/17-9 16:45 시민공원 아이스링크 · 버이더후녀드 성</name><description>온천 바로 옆 · 스케이트는 안 타고 구경만 (입장권 필요 없음) · 성으로 가는 다리 위에서 링크+조명 켜진 버이더후녀드 성 사진 · 17:00엔 택시 타고 출발</description><Point><coordinates>19.0815,47.516,0</coordinates></Point></Placemark>
-<Placemark><name>12/17-10 17:30 게토 굴라시</name><description>저녁 (17:30 예약 완료) · 굴라시·파프리카시 · 시민공원에서 택시 약 15분 (M1+도보는 약 25분)</description><Point><coordinates>19.0633,47.4979,0</coordinates></Point></Placemark>
-<Placemark><name>12/17-11 18:50 심플라 케르트</name><description>원조 루인 바 · 맥주 한 잔 구경 삼아 (게토 굴라시에서 도보 1~2분)</description><Point><coordinates>19.0634,47.497,0</coordinates></Point></Placemark>
-<Placemark><name>12/17-12 19:45 대성당 크리스마스 마켓</name><description>대성당 마켓 · 20:00 정시 외벽 프로젝션 쇼 (시트) · 유대인 지구에서 도보 약 15분</description><Point><coordinates>19.0535,47.5005,0</coordinates></Point></Placemark>
+<Placemark><name>12/17-9 16:45 시민공원 아이스링크 · 버이더후녀드 성</name><description>온천 바로 옆 · 스케이트는 안 타고 구경만 (입장권 필요 없음) · 성으로 가는 다리 위에서 링크+조명 켜진 버이더후녀드 성 사진 · 17:00엔 출발</description><Point><coordinates>19.0815,47.516,0</coordinates></Point></Placemark>
+<Placemark><name>12/17-10 17:30 미스터 리 한인마트</name><description>저녁거리 장보기 (약 30분) · 영웅 광장역 M1 → 옥토곤역, 트램 4·6번 → 뉴가티역 (약 20분, 또는 택시 약 15분)</description><Point><coordinates>19.06267,47.51147,0</coordinates></Point></Placemark>
+<Placemark><name>12/17-11 18:15 노보텔 부다페스트 다누베</name><description>트램 4·6번으로 숙소 · 짐 두고 한인마트 음식으로 저녁 · 19:30 출발</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
+<Placemark><name>12/17-12 19:45 대성당 크리스마스 마켓</name><description>대성당 마켓 · 20:00 정시 외벽 프로젝션 쇼 (시트) · 숙소에서 택시 약 10분</description><Point><coordinates>19.0535,47.5005,0</coordinates></Point></Placemark>
 <Placemark><name>12/17-13 21:00 노보텔 부다페스트 다누베</name><description></description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>12/18 중앙 시장 · 겔레르트 언덕 · 쇼핑 · 야경 크루즈</name><Style id="r1218"><LineStyle><color>ffcd5f3a</color><width>4</width></LineStyle></Style>
-<Placemark><name>12/18 동선</name><styleUrl>#r1218</styleUrl><LineString><coordinates>19.0381,47.5091,0 19.0705,47.4985,0 19.0606,47.4958,0 19.0583,47.487,0 19.059,47.4875,0 19.0556,47.4859,0 19.0473,47.4868,0 19.0505,47.4969,0 19.052,47.4998,0 19.0485,47.4955,0 19.0381,47.5091,0</coordinates></LineString></Placemark>
-<Placemark><name>12/18-1 08:10 노보텔 부다페스트 다누베</name><description>출발 · 뉴욕 카페까지 택시 약 15분, 또는 버차니 광장역에서 M2로 블라하 루저 광장역 (약 20분)</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
-<Placemark><name>12/18-2 08:30 뉴욕 카페</name><description>아침 (8:30~9:45) · 예약 없이 선착순, 7~9시가 대기 가장 짧음 · 음식은 비싸고 평범하다는 평이라 커피·디저트 위주로</description><Point><coordinates>19.0705,47.4985,0</coordinates></Point></Placemark>
-<Placemark><name>12/18-3 10:00 도하니 시나고그</name><description>10시 개장 · 금요일은 14시에 닫아서 오전에 · 뉴욕 카페에서 도보 약 12분</description><Point><coordinates>19.0606,47.4958,0</coordinates></Point></Placemark>
-<Placemark><name>12/18-4 11:15 중앙 시장</name><description>파프리카 기념품 · 2층 랑고시는 간식으로 맛만 · 도하니에서 도보 약 17분 또는 트램</description><Point><coordinates>19.0583,47.487,0</coordinates></Point></Placemark>
-<Placemark><name>12/18-5 12:45 포세일 펍</name><description>점심 · 중앙시장 바로 맞은편 · 양 많으니 2인 1~2메뉴 · 대안 (근처): 파카날 (중앙시장 2층) · 마켓 1897 · 첸트랄 카베하즈</description><Point><coordinates>19.059,47.4875,0</coordinates></Point></Placemark>
-<Placemark><name>12/18-6 14:15 자유의 다리</name><description>자유의 다리 건너기</description><Point><coordinates>19.0556,47.4859,0</coordinates></Point></Placemark>
-<Placemark><name>12/18-7 14:30 겔레르트 언덕 · 시타델라</name><description>시타델라에서 일몰 15:55 · 다리들 야경 (추우면 택시로 올라가기)</description><Point><coordinates>19.0473,47.4868,0</coordinates></Point></Placemark>
-<Placemark><name>12/18-8 16:45 뵈뢰슈머르티 광장 마켓</name><description>마지막 쇼핑 · 마켓과 바치 거리 (시트: 마지막 쇼핑)</description><Point><coordinates>19.0505,47.4969,0</coordinates></Point></Placemark>
-<Placemark><name>12/18-9 18:00 보르코냐</name><description>허니문 디너 · 미쉐린 와인 키친 (예약 완료) · 20:10쯤 나와 선착장까지 도보 약 12분</description><Point><coordinates>19.052,47.4998,0</coordinates></Point></Placemark>
-<Placemark><name>12/18-10 20:40 도나우 강 야경 크루즈</name><description>도나우 강 야경 크루즈 20:40 예약 완료 (마이리얼트립 · Legenda 고급, 음료 1잔) · 페스트 7번 선착장(인터컨티넨탈~메리어트 호텔 사이) · 20:25까지 도착 · 바우처는 마이리얼트립 채팅</description><Point><coordinates>19.0485,47.4955,0</coordinates></Point></Placemark>
+<Folder><name>12/18 도하니 · 중앙 시장 · 겔레르트 언덕 · 쇼핑 · 야경 크루즈 (10시 시작)</name><Style id="r1218"><LineStyle><color>ffcd5f3a</color><width>4</width></LineStyle></Style>
+<Placemark><name>12/18 동선</name><styleUrl>#r1218</styleUrl><LineString><coordinates>19.0381,47.5091,0 19.0606,47.4958,0 19.0583,47.487,0 19.059,47.4875,0 19.0556,47.4859,0 19.0473,47.4868,0 19.0505,47.4969,0 19.06267,47.51147,0 19.0381,47.5091,0 19.0485,47.4955,0 19.0381,47.5091,0</coordinates></LineString></Placemark>
+<Placemark><name>12/18-1 10:00 노보텔 부다페스트 다누베</name><description>출발 · 도하니 시나고그까지 택시 약 15분</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
+<Placemark><name>12/18-2 10:20 도하니 시나고그</name><description>10시 개장 · 금요일은 14시에 닫아서 오전에</description><Point><coordinates>19.0606,47.4958,0</coordinates></Point></Placemark>
+<Placemark><name>12/18-3 11:30 중앙 시장</name><description>파프리카 기념품 · 2층 랑고시는 간식으로 맛만 · 도하니에서 도보 약 17분 또는 트램</description><Point><coordinates>19.0583,47.487,0</coordinates></Point></Placemark>
+<Placemark><name>12/18-4 12:45 포세일 펍</name><description>점심 · 중앙시장 바로 맞은편 · 양 많으니 2인 1~2메뉴</description><Point><coordinates>19.059,47.4875,0</coordinates></Point></Placemark>
+<Placemark><name>12/18-5 14:15 자유의 다리</name><description>자유의 다리 건너기</description><Point><coordinates>19.0556,47.4859,0</coordinates></Point></Placemark>
+<Placemark><name>12/18-6 14:30 겔레르트 언덕 · 시타델라</name><description>시타델라에서 일몰 15:55 · 다리들 야경 (추우면 택시로 올라가기)</description><Point><coordinates>19.0473,47.4868,0</coordinates></Point></Placemark>
+<Placemark><name>12/18-7 16:45 뵈뢰슈머르티 광장 마켓</name><description>마지막 쇼핑 · 마켓과 바치 거리 · 17:40엔 출발</description><Point><coordinates>19.0505,47.4969,0</coordinates></Point></Placemark>
+<Placemark><name>12/18-8 18:00 미스터 리 한인마트</name><description>저녁거리 장보기 (약 30분) · 뵈뢰슈머르티 광장에서 택시 약 10분</description><Point><coordinates>19.06267,47.51147,0</coordinates></Point></Placemark>
+<Placemark><name>12/18-9 18:45 노보텔 부다페스트 다누베</name><description>트램 4·6번으로 숙소 · 한인마트 음식으로 저녁 · 20:05엔 출발</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
+<Placemark><name>12/18-10 20:40 도나우 강 야경 크루즈</name><description>도나우 강 야경 크루즈 20:40 예약 완료 (마이리얼트립 · Legenda 고급, 음료 1잔) · 페스트 7번 선착장(인터컨티넨탈~메리어트 호텔 사이) · 20:25까지 도착 · 바우처는 마이리얼트립 채팅 · 숙소에서 택시 약 10분</description><Point><coordinates>19.0485,47.4955,0</coordinates></Point></Placemark>
 <Placemark><name>12/18-11 21:50 노보텔 부다페스트 다누베</name><description>크루즈 21:40쯤 끝 · 택시 약 5분 또는 세체니 다리 건너 도보 약 25분</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/19 자유 시간 · 출국</name><Style id="r1219"><LineStyle><color>ff96877c</color><width>4</width></LineStyle></Style>
 <Placemark><name>12/19 동선</name><styleUrl>#r1219</styleUrl><LineString><coordinates>19.0381,47.5091,0 19.0498,47.4971,0 19.0535,47.5005,0 19.0476,47.4988,0 19.0381,47.5091,0 19.2556,47.4369,0</coordinates></LineString></Placemark>
-<Placemark><name>12/19-1 09:00 노보텔 부다페스트 다누베</name><description>체크아웃 후 짐 맡기기 (체크아웃 12:00)</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
-<Placemark><name>12/19-2 09:30 제르보</name><description>아침 · 케이크 (분위기 위주, 가격은 높은 편)</description><Point><coordinates>19.0498,47.4971,0</coordinates></Point></Placemark>
-<Placemark><name>12/19-3 10:30 대성당 크리스마스 마켓</name><description>낮의 대성당 마켓 · 마지막 기념품</description><Point><coordinates>19.0535,47.5005,0</coordinates></Point></Placemark>
+<Placemark><name>12/19-1 10:00 노보텔 부다페스트 다누베</name><description>체크아웃 후 짐 맡기기 (체크아웃 12:00) · 제르보까지 택시 약 10분</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
+<Placemark><name>12/19-2 10:20 제르보</name><description>아침 · 케이크 (분위기 위주, 가격은 높은 편)</description><Point><coordinates>19.0498,47.4971,0</coordinates></Point></Placemark>
+<Placemark><name>12/19-3 11:30 대성당 크리스마스 마켓</name><description>낮의 대성당 마켓 · 마지막 기념품</description><Point><coordinates>19.0535,47.5005,0</coordinates></Point></Placemark>
 <Placemark><name>12/19-4 12:30 콜라주 브라세리</name><description>점심 (12:30 예약 완료) · 포시즌스 그레샴 팰리스 브라세리 · 왕궁 뷰 · 대성당 마켓에서 도보 약 8분</description><Point><coordinates>19.0476,47.4988,0</coordinates></Point></Placemark>
 <Placemark><name>12/19-5 14:30 노보텔 부다페스트 다누베</name><description>맡긴 짐 찾기 · 세체니 다리 건너 도보 약 25분 또는 택시 약 10분</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
 <Placemark><name>12/19-6 16:00 부다페스트 공항</name><description>택시 약 40분 · 19:30 출발 → 12/20 14:10 인천</description><Point><coordinates>19.2556,47.4369,0</coordinates></Point></Placemark>
