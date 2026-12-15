@@ -23,6 +23,24 @@
 "tip": "강 건너 국회의사당이 정면으로 보이는 위치. 어부의 요새까지 오르막 도보 15분"
 },
 {
+"k": "b-kmart",
+"n": "미스터 리 한인마트",
+"en": "Mr. Lee Korean Market",
+"c": "food",
+"a": "페스트 (뉴가티역 근처)",
+"lat": 47.51147,
+"lng": 19.06267,
+"t": "저녁거리 장보기 · 컵라면·김치·즉석밥·과자 등 → 숙소에서 저녁",
+"tip": "Podmaniczky utca 51 (뉴가티역에서 도보 약 5분) · 숙소(버차니 광장)에서 트램 4·6번으로 머르기트 다리 건너 뉴가티역 약 15분 · 영업시간·김밥/도시락 등 즉석식품 여부는 확인 못 함 (구글 지도에서 확인) · 숙소 전자레인지·포트 여부 체크",
+"links": [
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=Mr.%20Lee%20Korean%20Market%20Podmaniczky%20utca%2051%20Budapest"
+}
+],
+"w": "Mr. Lee Korean Market"
+},
+{
 "k": "b-airport",
 "n": "부다페스트 공항",
 "en": "Budapest Ferenc Liszt International Airport",
