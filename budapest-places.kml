@@ -211,19 +211,18 @@ https://www.google.com/maps/search/?api=1&amp;query=Szimpla%20Kert%20Budapest</d
 <Placemark><name>12/17-12 19:45 대성당 크리스마스 마켓</name><description>대성당 마켓 · 20:00 정시 외벽 프로젝션 쇼 (시트) · 숙소에서 택시 약 10분</description><Point><coordinates>19.0535,47.5005,0</coordinates></Point></Placemark>
 <Placemark><name>12/17-13 21:00 노보텔 부다페스트 다누베</name><description></description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>12/18 도하니 · 중앙 시장 · 겔레르트 언덕 · 쇼핑 · 야경 크루즈 (10시 시작)</name><Style id="r1218"><LineStyle><color>ffcd5f3a</color><width>4</width></LineStyle></Style>
-<Placemark><name>12/18 동선</name><styleUrl>#r1218</styleUrl><LineString><coordinates>19.0381,47.5091,0 19.0606,47.4958,0 19.0583,47.487,0 19.059,47.4875,0 19.0556,47.4859,0 19.0473,47.4868,0 19.0505,47.4969,0 19.06267,47.51147,0 19.0381,47.5091,0 19.0485,47.4955,0 19.0381,47.5091,0</coordinates></LineString></Placemark>
+<Folder><name>12/18 도하니 · 중앙 시장 · 겔레르트 언덕 · 쇼핑 · 저녁 외식 · 야경 크루즈 (10시 시작)</name><Style id="r1218"><LineStyle><color>ffcd5f3a</color><width>4</width></LineStyle></Style>
+<Placemark><name>12/18 동선</name><styleUrl>#r1218</styleUrl><LineString><coordinates>19.0381,47.5091,0 19.0606,47.4958,0 19.0583,47.487,0 19.059,47.4875,0 19.0556,47.4859,0 19.0473,47.4868,0 19.0505,47.4969,0 19.052,47.4998,0 19.0485,47.4955,0 19.0381,47.5091,0</coordinates></LineString></Placemark>
 <Placemark><name>12/18-1 10:00 노보텔 부다페스트 다누베</name><description>출발 · 도하니 시나고그까지 택시 약 15분</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
 <Placemark><name>12/18-2 10:20 도하니 시나고그</name><description>10시 개장 · 금요일은 14시에 닫아서 오전에</description><Point><coordinates>19.0606,47.4958,0</coordinates></Point></Placemark>
 <Placemark><name>12/18-3 11:30 중앙 시장</name><description>파프리카 기념품 · 2층 랑고시는 간식으로 맛만 · 도하니에서 도보 약 17분 또는 트램</description><Point><coordinates>19.0583,47.487,0</coordinates></Point></Placemark>
 <Placemark><name>12/18-4 12:45 포세일 펍</name><description>점심 · 중앙시장 바로 맞은편 · 양 많으니 2인 1~2메뉴</description><Point><coordinates>19.059,47.4875,0</coordinates></Point></Placemark>
 <Placemark><name>12/18-5 14:15 자유의 다리</name><description>자유의 다리 건너기</description><Point><coordinates>19.0556,47.4859,0</coordinates></Point></Placemark>
 <Placemark><name>12/18-6 14:30 겔레르트 언덕 · 시타델라</name><description>시타델라에서 일몰 15:55 · 다리들 야경 (추우면 택시로 올라가기)</description><Point><coordinates>19.0473,47.4868,0</coordinates></Point></Placemark>
-<Placemark><name>12/18-7 16:45 뵈뢰슈머르티 광장 마켓</name><description>마지막 쇼핑 · 마켓과 바치 거리 · 17:40엔 출발</description><Point><coordinates>19.0505,47.4969,0</coordinates></Point></Placemark>
-<Placemark><name>12/18-8 18:00 미스터 리 한인마트</name><description>저녁거리 장보기 (약 30분) · 뵈뢰슈머르티 광장에서 택시 약 10분</description><Point><coordinates>19.06267,47.51147,0</coordinates></Point></Placemark>
-<Placemark><name>12/18-9 18:45 노보텔 부다페스트 다누베</name><description>트램 4·6번으로 숙소 · 한인마트 음식으로 저녁 · 20:05엔 출발</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
-<Placemark><name>12/18-10 20:40 도나우 강 야경 크루즈</name><description>도나우 강 야경 크루즈 20:40 예약 완료 (마이리얼트립 · Legenda 고급, 음료 1잔) · 페스트 7번 선착장(인터컨티넨탈~메리어트 호텔 사이) · 20:25까지 도착 · 바우처는 마이리얼트립 채팅 · 숙소에서 택시 약 10분</description><Point><coordinates>19.0485,47.4955,0</coordinates></Point></Placemark>
-<Placemark><name>12/18-11 21:50 노보텔 부다페스트 다누베</name><description>크루즈 21:40쯤 끝 · 택시 약 5분 또는 세체니 다리 건너 도보 약 25분</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
+<Placemark><name>12/18-7 16:45 뵈뢰슈머르티 광장 마켓</name><description>마지막 쇼핑 · 마켓과 바치 거리</description><Point><coordinates>19.0505,47.4969,0</coordinates></Point></Placemark>
+<Placemark><name>12/18-8 18:00 보르코냐</name><description>저녁 (밖에서) · 보르코냐 예약을 안 취소했으면 그대로 · 취소했으면 선착장 근처 대안: 콜라주 브라세리 (그레샴 팰리스, 선착장 도보 약 5분) · 스푼 더 보트 (선착장 바로 옆 선상 레스토랑) · 20:10쯤 나와 선착장까지 도보 약 12분</description><Point><coordinates>19.052,47.4998,0</coordinates></Point></Placemark>
+<Placemark><name>12/18-9 20:40 도나우 강 야경 크루즈</name><description>도나우 강 야경 크루즈 20:40 예약 완료 (마이리얼트립 · Legenda 고급, 음료 1잔) · 페스트 7번 선착장(인터컨티넨탈~메리어트 호텔 사이) · 20:25까지 도착 · 바우처는 마이리얼트립 채팅</description><Point><coordinates>19.0485,47.4955,0</coordinates></Point></Placemark>
+<Placemark><name>12/18-10 21:50 노보텔 부다페스트 다누베</name><description>크루즈 21:40쯤 끝 · 택시 약 5분 또는 세체니 다리 건너 도보 약 25분</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/19 자유 시간 · 출국</name><Style id="r1219"><LineStyle><color>ff96877c</color><width>4</width></LineStyle></Style>
 <Placemark><name>12/19 동선</name><styleUrl>#r1219</styleUrl><LineString><coordinates>19.0381,47.5091,0 19.0498,47.4971,0 19.0535,47.5005,0 19.0476,47.4988,0 19.0381,47.5091,0 19.2556,47.4369,0</coordinates></LineString></Placemark>
