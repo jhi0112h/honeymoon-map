@@ -59,6 +59,86 @@
 "w": "K-mart Honvéd utca 38"
 },
 {
+"k": "b-seoul",
+"n": "서울하우스 (한식)",
+"en": "Seoul House Fő utca 8",
+"c": "food",
+"a": "부다 (세체니 다리 부다 쪽)",
+"lat": 47.49951,
+"lng": 19.03991,
+"t": "12/16 점심 · 1990년부터 영업한 부다페스트 첫 한식당 · 고기 구이·비빔밥·떡볶이",
+"tip": "Fő utca 8 · 월~토 11:00~22:00, 일 ~21:00 (지도 데이터) · 가격: 삼겹살 불고기·육회 비빔밥·물냉면 8,900 Ft, 떡볶이 7,900 Ft (2026.11 기준) · 메인·찌개에 밥 무료 · 이번 목록 중 가장 비싼 편 · 예약 seoulhouse.hu/foglalas 또는 +36 1 201 7452",
+"links": [
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=Seoul%20House%20Fő%20utca%208%20Budapest"
+},
+{
+"t": "예약",
+"u": "https://seoulhouse.hu/foglalas"
+}
+],
+"w": "Seoul House Fő utca 8"
+},
+{
+"k": "b-funkypho",
+"n": "펑키 포 (베트남 쌀국수)",
+"en": "Funky Pho Mozsár utca 7",
+"c": "food",
+"a": "페스트 (오페라극장 옆 골목)",
+"lat": 47.5047,
+"lng": 19.06031,
+"t": "12/17 점심 · 언드라시 거리 옆 작은 쌀국수집 · 부다페스트 쌀국수 맛집으로 꼽힘",
+"tip": "Mozsár utca 7 (오페라극장에서 도보 약 3분, 옥토곤역 도보 약 5분) · 월~토 11:30~22:00 (지도 데이터) · 작은 가게라 12시 전후 붐빌 수 있음 · 근처 대안: 당 므어이 퍼 비스트로 (Nagymező utca 51, 저렴, 카드 안 될 수 있음)",
+"links": [
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=Funky%20Pho%20Mozsár%20utca%207%20Budapest"
+}
+],
+"w": "Funky Pho Mozsár utca 7"
+},
+{
+"k": "b-kbunsik",
+"n": "K-분식 (한식 분식)",
+"en": "K-Bunsik Ráday utca 7",
+"c": "food",
+"a": "페스트 (중앙시장 근처 라다이 거리)",
+"lat": 47.48786,
+"lng": 19.06264,
+"t": "12/18 점심 · 양념치킨·떡볶이·비빔밥·김밥 · 중앙시장에서 도보 약 5분",
+"tip": "Ráday utca 7 · 매일 10:00~22:00 · 가격: 순살 양념치킨 5,390 Ft, 후라이드 5,170, 카레 떡볶이 4,480, 비빔밥 4,500, 참치김밥 4,400 (Wolt 기준) · 예약 k-bunsik.eatbu.com · 근처 대안: 고려 비스트로 (Mester utca 46, 치킨 3,590·김밥 2,990, 도보 약 12분)",
+"links": [
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=K-Bunsik%20Ráday%20utca%207%20Budapest"
+},
+{
+"t": "예약",
+"u": "https://k-bunsik.eatbu.com"
+}
+],
+"w": "K-Bunsik Ráday utca 7"
+},
+{
+"k": "b-bamba",
+"n": "밤바 마르하 (버거)",
+"en": "Bamba Marha Deák Ferenc tér 3",
+"c": "food",
+"a": "페스트 (데아크 광장)",
+"lat": 47.49703,
+"lng": 19.05389,
+"t": "12/19 점심 · 부다페스트 대표 버거 체인 (2026 Big 7 Travel 세계 버거 50위권) · 앵거스 버거",
+"tip": "Deák Ferenc tér 3 · 매일 11:30~23:00 (지도 데이터) · 버거+감자튀김 약 4,700~5,500 Ft · 피크 시간 대기 있을 수 있음 · 제르보·대성당 마켓에서 도보 약 5분",
+"links": [
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=Bamba%20Marha%20Deák%20Ferenc%20tér%203%20Budapest"
+}
+],
+"w": "Bamba Marha Deák Ferenc tér 3"
+},
+{
 "k": "b-airport",
 "n": "부다페스트 공항",
 "en": "Budapest Ferenc Liszt International Airport",
