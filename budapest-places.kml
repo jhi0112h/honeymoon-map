@@ -85,6 +85,10 @@ https://www.google.com/maps/search/?api=1&amp;query=Liberty%20Bridge%20Budapest%
 저녁거리 장보기 · 컵라면·김치·즉석밥·과자 등 → 숙소에서 저녁
 팁: Podmaniczky utca 51 (뉴가티역에서 도보 약 5분) · 숙소(버차니 광장)에서 트램 4·6번으로 머르기트 다리 건너 뉴가티역 약 15분 · 영업시간·김밥/도시락 등 즉석식품 여부는 확인 못 함 (구글 지도에서 확인) · 숙소 전자레인지·포트 여부 체크
 https://www.google.com/maps/search/?api=1&amp;query=Mr.%20Lee%20Korean%20Market%20Budapest</description><styleUrl>#food</styleUrl><Point><coordinates>19.06267,47.51147,0</coordinates></Point></Placemark>
+<Placemark><name>K마트 (K-mart)</name><description>K-mart Honvéd utca 38 · 페스트 (국회의사당 북동쪽)
+12/17 저녁거리 장보기 · 아시아·한국 식료품 → 숙소에서 저녁
+팁: Honvéd utca 38 (5구) · 월~토 10:30~19:30, 일요일 휴무 (오픈스트리트맵 기준, 구글 지도에서 확인) · 코슈트 광장역(M2)에서 도보 약 8분 → M2 한 정거장이면 버차니 광장(숙소)
+https://www.google.com/maps/search/?api=1&amp;query=K-mart%20Honv%C3%A9d%20utca%2038%20Budapest</description><styleUrl>#food</styleUrl><Point><coordinates>19.05032,47.51148,0</coordinates></Point></Placemark>
 <Placemark><name>헝가리쿰 비스트로</name><description>Hungarikum Bisztro · 페스트 강변 · 저녁
 한국인 굴라시 맛집 · 국회의사당 근처 (12/16 예약 불가로 일정에서 제외)
 팁: 작은 가게라 예약 필수. 굴라시 수프, 치킨 파프리카시
@@ -192,7 +196,7 @@ https://www.google.com/maps/search/?api=1&amp;query=Szimpla%20Kert%20Budapest</d
 <Placemark><name>12/16-10 19:00 노보텔 부다페스트 다누베</name><description>체크인 · 한인마트에서 산 음식으로 저녁</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/17 국회의사당 · 대성당 · 온천 · 대성당 마켓 (10시 시작)</name><Style id="r1217"><LineStyle><color>ff7a3dc4</color><width>4</width></LineStyle></Style>
-<Placemark><name>12/17 동선</name><styleUrl>#r1217</styleUrl><LineString><coordinates>19.0381,47.5091,0 19.0457,47.5072,0 19.045,47.5045,0 19.0539,47.5009,0 19.0583,47.5025,0 19.0632,47.504,0 19.0778,47.515,0 19.0814,47.5186,0 19.0815,47.516,0 19.06267,47.51147,0 19.0381,47.5091,0 19.0535,47.5005,0 19.0381,47.5091,0</coordinates></LineString></Placemark>
+<Placemark><name>12/17 동선</name><styleUrl>#r1217</styleUrl><LineString><coordinates>19.0381,47.5091,0 19.0457,47.5072,0 19.045,47.5045,0 19.0539,47.5009,0 19.0583,47.5025,0 19.0632,47.504,0 19.0778,47.515,0 19.0814,47.5186,0 19.0815,47.516,0 19.05032,47.51148,0 19.0381,47.5091,0 19.0535,47.5005,0 19.0381,47.5091,0</coordinates></LineString></Placemark>
 <Placemark><name>12/17-1 10:00 노보텔 부다페스트 다누베</name><description>출발 · 버차니 광장역에서 M2 한 정거장 코슈트 광장역</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
 <Placemark><name>12/17-2 10:15 국회의사당</name><description>외관 사진 · 코슈트 광장에서 정면, 강변 쪽으로 돌아 도나우 강 쪽 파사드 (실내 투어는 매진으로 안 감)</description><Point><coordinates>19.0457,47.5072,0</coordinates></Point></Placemark>
 <Placemark><name>12/17-3 10:40 도나우 강변의 신발</name><description>도나우 강변의 신발</description><Point><coordinates>19.045,47.5045,0</coordinates></Point></Placemark>
@@ -202,8 +206,8 @@ https://www.google.com/maps/search/?api=1&amp;query=Szimpla%20Kert%20Budapest</d
 <Placemark><name>12/17-7 13:05 영웅 광장</name><description>옥토곤역에서 지하철 M1 약 5분 · 영웅 광장 사진 10분</description><Point><coordinates>19.0778,47.515,0</coordinates></Point></Placemark>
 <Placemark><name>12/17-8 13:20 세체니 온천</name><description>온천 약 3시간 20분 (입장·환복 → 야외탕·실내탕 → 샤워·환복 후 16:40쯤 퇴장) · 김 서린 겨울 야외탕 · 일몰(15:55쯤) 뒤 노란 건물 조명</description><Point><coordinates>19.0814,47.5186,0</coordinates></Point></Placemark>
 <Placemark><name>12/17-9 16:45 시민공원 아이스링크 · 버이더후녀드 성</name><description>온천 바로 옆 · 스케이트는 안 타고 구경만 (입장권 필요 없음) · 성으로 가는 다리 위에서 링크+조명 켜진 버이더후녀드 성 사진 · 17:00엔 출발</description><Point><coordinates>19.0815,47.516,0</coordinates></Point></Placemark>
-<Placemark><name>12/17-10 17:30 미스터 리 한인마트</name><description>저녁거리 장보기 (약 30분) · 영웅 광장역 M1 → 옥토곤역, 트램 4·6번 → 뉴가티역 (약 20분, 또는 택시 약 15분)</description><Point><coordinates>19.06267,47.51147,0</coordinates></Point></Placemark>
-<Placemark><name>12/17-11 18:15 노보텔 부다페스트 다누베</name><description>트램 4·6번으로 숙소 · 짐 두고 한인마트 음식으로 저녁 · 19:30 출발</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
+<Placemark><name>12/17-10 17:30 K마트 (K-mart)</name><description>저녁거리 장보기 (약 30분, 19:30 마감) · 시민공원에서 택시 약 15분 (또는 M1 → 바이치-질린스키역, M3 → 뉴가티역, 도보 약 10분)</description><Point><coordinates>19.05032,47.51148,0</coordinates></Point></Placemark>
+<Placemark><name>12/17-11 18:15 노보텔 부다페스트 다누베</name><description>코슈트 광장역까지 도보 약 8분 → M2 한 정거장 버차니 광장 · 짐 두고 K마트 음식으로 저녁 · 19:30 출발</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
 <Placemark><name>12/17-12 19:45 대성당 크리스마스 마켓</name><description>대성당 마켓 · 20:00 정시 외벽 프로젝션 쇼 (시트) · 숙소에서 택시 약 10분</description><Point><coordinates>19.0535,47.5005,0</coordinates></Point></Placemark>
 <Placemark><name>12/17-13 21:00 노보텔 부다페스트 다누베</name><description></description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
 </Folder>

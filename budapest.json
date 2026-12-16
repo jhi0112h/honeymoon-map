@@ -41,6 +41,24 @@
 "w": "Mr. Lee Korean Market"
 },
 {
+"k": "b-kmart2",
+"n": "K마트 (K-mart)",
+"en": "K-mart Honvéd utca 38",
+"c": "food",
+"a": "페스트 (국회의사당 북동쪽)",
+"lat": 47.51148,
+"lng": 19.05032,
+"t": "12/17 저녁거리 장보기 · 아시아·한국 식료품 → 숙소에서 저녁",
+"tip": "Honvéd utca 38 (5구) · 월~토 10:30~19:30, 일요일 휴무 (오픈스트리트맵 기준, 구글 지도에서 확인) · 코슈트 광장역(M2)에서 도보 약 8분 → M2 한 정거장이면 버차니 광장(숙소)",
+"links": [
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=K-mart%20Honv%C3%A9d%20utca%2038%20Budapest"
+}
+],
+"w": "K-mart Honvéd utca 38"
+},
+{
 "k": "b-airport",
 "n": "부다페스트 공항",
 "en": "Budapest Ferenc Liszt International Airport",
