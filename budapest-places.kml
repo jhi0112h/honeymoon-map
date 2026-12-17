@@ -240,10 +240,10 @@ https://www.google.com/maps/search/?api=1&amp;query=Szimpla%20Kert%20Budapest</d
 <Placemark><name>12/17-5 12:00 펑키 포 (베트남 쌀국수)</name><description>점심 (베트남 쌀국수) · 오페라극장에서 도보 약 3분 · 12:40엔 나서기</description><Point><coordinates>19.06031,47.5047,0</coordinates></Point></Placemark>
 <Placemark><name>12/17-6 12:45 뮈베스 카페 (Művész Kávéház)</name><description>예쁜 클래식 카페에서 커피·케이크 (약 30분) · 펑키 포에서 도보 약 3분 · 칼라스 카페(오페라 바로 옆)도 대안 · 13:15엔 오페라역으로</description><Point><coordinates>19.05905,47.50255,0</coordinates></Point></Placemark>
 <Placemark><name>12/17-7 13:25 영웅 광장</name><description>오페라역에서 지하철 M1 약 8분 · 영웅 광장 사진 10분</description><Point><coordinates>19.0778,47.515,0</coordinates></Point></Placemark>
-<Placemark><name>12/17-8 13:40 세체니 온천</name><description>온천 약 3시간 (입장·환복 → 야외탕·실내탕 → 샤워·환복 후 16:40쯤 퇴장) · 김 서린 겨울 야외탕 · 일몰(15:55쯤) 뒤 노란 건물 조명</description><Point><coordinates>19.0814,47.5186,0</coordinates></Point></Placemark>
-<Placemark><name>12/17-9 16:45 시민공원 아이스링크 · 버이더후녀드 성</name><description>온천 바로 옆 · 스케이트는 안 타고 구경만 (입장권 필요 없음) · 성으로 가는 다리 위에서 링크+조명 켜진 버이더후녀드 성 사진 · 17:00엔 출발</description><Point><coordinates>19.0815,47.516,0</coordinates></Point></Placemark>
-<Placemark><name>12/17-10 17:30 K마트 (K-mart)</name><description>저녁거리 장보기 (약 30분, 19:30 마감) · 시민공원에서 택시 약 15분 (또는 M1 → 바이치-질린스키역, M3 → 뉴가티역, 도보 약 10분)</description><Point><coordinates>19.05032,47.51148,0</coordinates></Point></Placemark>
-<Placemark><name>12/17-11 18:15 노보텔 부다페스트 다누베</name><description>코슈트 광장역까지 도보 약 8분 → M2 한 정거장 버차니 광장 · 짐 두고 K마트 음식으로 저녁 · 19:30 출발</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
+<Placemark><name>12/17-8 13:40 세체니 온천</name><description>온천 약 3시간 20분 (입장·환복 → 야외탕·실내탕 → 샤워·환복 후 17:00쯤 퇴장) · 김 서린 겨울 야외탕 · 일몰(15:55쯤) 뒤 노란 건물 조명</description><Point><coordinates>19.0814,47.5186,0</coordinates></Point></Placemark>
+<Placemark><name>12/17-9 17:05 시민공원 아이스링크 · 버이더후녀드 성</name><description>온천 바로 옆 · 스케이트는 안 타고 구경만 (입장권 필요 없음) · 성으로 가는 다리 위에서 링크+조명 켜진 버이더후녀드 성 사진 · 17:20엔 출발</description><Point><coordinates>19.0815,47.516,0</coordinates></Point></Placemark>
+<Placemark><name>12/17-10 17:45 K마트 (K-mart)</name><description>저녁거리 장보기 (약 30분, 19:30 마감 · 늦지 않게) · 시민공원에서 택시 약 15분 (또는 M1 → 바이치-질린스키역, M3 → 뉴가티역, 도보 약 10분)</description><Point><coordinates>19.05032,47.51148,0</coordinates></Point></Placemark>
+<Placemark><name>12/17-11 18:30 노보텔 부다페스트 다누베</name><description>코슈트 광장역까지 도보 약 8분 → M2 한 정거장 버차니 광장 · 짐 두고 K마트 음식으로 저녁 · 19:30 출발</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
 <Placemark><name>12/17-12 19:45 대성당 크리스마스 마켓</name><description>대성당 마켓 · 20:00 정시 외벽 프로젝션 쇼 (시트) · 숙소에서 택시 약 10분</description><Point><coordinates>19.0535,47.5005,0</coordinates></Point></Placemark>
 <Placemark><name>12/17-13 21:00 노보텔 부다페스트 다누베</name><description></description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
 </Folder>
