@@ -163,6 +163,14 @@ https://www.google.com/maps/search/?api=1&amp;query=Spoon%20The%20Boat%20Budapes
 https://www.google.com/maps/search/?api=1&amp;query=KOLL%C3%81ZS%20Brasserie%20%26%20Bar%20Budapest</description><styleUrl>#food</styleUrl><Point><coordinates>19.0476,47.4988,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>카페</name>
+<Placemark><name>뮈베스 카페 (Művész Kávéház)</name><description>Művész Kávéház Andrássy út 29 · 페스트 (오페라극장 맞은편)
+1898년 문을 연 언드라시 거리의 클래식 카페 · 오페라극장 맞은편 · 케이크와 커피
+팁: Andrássy út 29 · 매일 9:00~20:00 (가이드 기준, 확인 필요) · 오랜 휴업 후 다시 문을 열었다는 기사 있음 · 펑키 포에서 도보 약 3분 · 대안: 칼라스 카페 (오페라극장 바로 옆, 아르데코 인테리어, 화~토 12시 개점, 월 휴무)
+https://www.google.com/maps/search/?api=1&amp;query=M%C5%B1v%C3%A9sz%20K%C3%A1v%C3%A9h%C3%A1z%20Andr%C3%A1ssy%20%C3%BAt%2029%20Budapest</description><styleUrl>#cafe</styleUrl><Point><coordinates>19.05905,47.50255,0</coordinates></Point></Placemark>
+<Placemark><name>칼라스 카페 (Callas)</name><description>Callas Cafe Andrássy út 20 · 페스트 (오페라극장 바로 옆)
+오페라극장 옆 아르데코 카페 · 시그니처 케이크·쇼믈로이 갈루슈커 · 뮈베스 카페 대안
+팁: Andrássy út 20 · 화~토 12:00~24:00, 일 12:00~23:00, 월 휴무 (가이드 기준, 확인 필요) · 전화 +36 1 354 0954
+https://www.google.com/maps/search/?api=1&amp;query=Callas%20Cafe%20Andr%C3%A1ssy%20%C3%BAt%2020%20Budapest</description><styleUrl>#cafe</styleUrl><Point><coordinates>19.0583,47.50225,0</coordinates></Point></Placemark>
 <Placemark><name>파리지 우드바르 (실내 아케이드)</name><description>Párisi Udvar Ferenciek tere · 페스트 (페렌치에크 광장)
 1913년 아르누보 아케이드 · 화려한 유리 돔 · 지금은 하얏트 호텔 · 1층 아케이드·카페 구경 가능
 팁: Ferenciek tere 10 (M3 페렌치에크 광장역) · 1층 아케이드와 파리지 패시지 카페는 일반인도 들어갈 수 있음 (카페 약 8:00~18:30, 확인 필요) · 커피 한 잔 하며 보는 게 가장 자연스러움 · 위층은 투숙객만
@@ -224,19 +232,20 @@ https://www.google.com/maps/search/?api=1&amp;query=Szimpla%20Kert%20Budapest</d
 <Placemark><name>12/16-10 19:00 노보텔 부다페스트 다누베</name><description>체크인 · 한인마트에서 산 음식으로 저녁</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/17 국회의사당 · 대성당 · 온천 · 대성당 마켓 (10시 시작)</name><Style id="r1217"><LineStyle><color>ff7a3dc4</color><width>4</width></LineStyle></Style>
-<Placemark><name>12/17 동선</name><styleUrl>#r1217</styleUrl><LineString><coordinates>19.0381,47.5091,0 19.0457,47.5072,0 19.0539,47.5009,0 19.0583,47.5025,0 19.06031,47.5047,0 19.0778,47.515,0 19.0814,47.5186,0 19.0815,47.516,0 19.05032,47.51148,0 19.0381,47.5091,0 19.0535,47.5005,0 19.0381,47.5091,0</coordinates></LineString></Placemark>
+<Placemark><name>12/17 동선</name><styleUrl>#r1217</styleUrl><LineString><coordinates>19.0381,47.5091,0 19.0457,47.5072,0 19.0539,47.5009,0 19.0583,47.5025,0 19.06031,47.5047,0 19.05905,47.50255,0 19.0778,47.515,0 19.0814,47.5186,0 19.0815,47.516,0 19.05032,47.51148,0 19.0381,47.5091,0 19.0535,47.5005,0 19.0381,47.5091,0</coordinates></LineString></Placemark>
 <Placemark><name>12/17-1 10:00 노보텔 부다페스트 다누베</name><description>출발 · 버차니 광장역에서 M2 한 정거장 코슈트 광장역</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
 <Placemark><name>12/17-2 10:15 국회의사당</name><description>외관 사진 · 코슈트 광장에서 정면 (실내 투어는 매진으로 안 감) · 10:40엔 대성당으로 (도보 약 15분)</description><Point><coordinates>19.0457,47.5072,0</coordinates></Point></Placemark>
-<Placemark><name>12/17-3 10:55 성 이슈트반 대성당</name><description>성당 내부 + 돔 전망대 (실내·엘리베이터) · 11:45엔 나서기</description><Point><coordinates>19.0539,47.5009,0</coordinates></Point></Placemark>
+<Placemark><name>12/17-3 10:55 성 이슈트반 대성당</name><description>성당 내부 + 돔 전망대 (실내·엘리베이터) · 11:40엔 나서기 → 언드라시 거리 명품·브랜드 매장 구경하며 오페라 쪽으로</description><Point><coordinates>19.0539,47.5009,0</coordinates></Point></Placemark>
 <Placemark><name>12/17-4 11:50 헝가리 국립 오페라극장</name><description>언드라시 거리 · 오페라극장 외관 (점심 가는 길에)</description><Point><coordinates>19.0583,47.5025,0</coordinates></Point></Placemark>
-<Placemark><name>12/17-5 12:00 펑키 포 (베트남 쌀국수)</name><description>점심 (베트남 쌀국수) · 오페라극장에서 도보 약 3분 · 12:55엔 나와서 옥토곤역으로 (도보 약 5분)</description><Point><coordinates>19.06031,47.5047,0</coordinates></Point></Placemark>
-<Placemark><name>12/17-6 13:05 영웅 광장</name><description>옥토곤역에서 지하철 M1 약 5분 · 영웅 광장 사진 10분</description><Point><coordinates>19.0778,47.515,0</coordinates></Point></Placemark>
-<Placemark><name>12/17-7 13:20 세체니 온천</name><description>온천 약 3시간 20분 (입장·환복 → 야외탕·실내탕 → 샤워·환복 후 16:40쯤 퇴장) · 김 서린 겨울 야외탕 · 일몰(15:55쯤) 뒤 노란 건물 조명</description><Point><coordinates>19.0814,47.5186,0</coordinates></Point></Placemark>
-<Placemark><name>12/17-8 16:45 시민공원 아이스링크 · 버이더후녀드 성</name><description>온천 바로 옆 · 스케이트는 안 타고 구경만 (입장권 필요 없음) · 성으로 가는 다리 위에서 링크+조명 켜진 버이더후녀드 성 사진 · 17:00엔 출발</description><Point><coordinates>19.0815,47.516,0</coordinates></Point></Placemark>
-<Placemark><name>12/17-9 17:30 K마트 (K-mart)</name><description>저녁거리 장보기 (약 30분, 19:30 마감) · 시민공원에서 택시 약 15분 (또는 M1 → 바이치-질린스키역, M3 → 뉴가티역, 도보 약 10분)</description><Point><coordinates>19.05032,47.51148,0</coordinates></Point></Placemark>
-<Placemark><name>12/17-10 18:15 노보텔 부다페스트 다누베</name><description>코슈트 광장역까지 도보 약 8분 → M2 한 정거장 버차니 광장 · 짐 두고 K마트 음식으로 저녁 · 19:30 출발</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
-<Placemark><name>12/17-11 19:45 대성당 크리스마스 마켓</name><description>대성당 마켓 · 20:00 정시 외벽 프로젝션 쇼 (시트) · 숙소에서 택시 약 10분</description><Point><coordinates>19.0535,47.5005,0</coordinates></Point></Placemark>
-<Placemark><name>12/17-12 21:00 노보텔 부다페스트 다누베</name><description></description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
+<Placemark><name>12/17-5 12:00 펑키 포 (베트남 쌀국수)</name><description>점심 (베트남 쌀국수) · 오페라극장에서 도보 약 3분 · 12:40엔 나서기</description><Point><coordinates>19.06031,47.5047,0</coordinates></Point></Placemark>
+<Placemark><name>12/17-6 12:45 뮈베스 카페 (Művész Kávéház)</name><description>예쁜 클래식 카페에서 커피·케이크 (약 30분) · 펑키 포에서 도보 약 3분 · 칼라스 카페(오페라 바로 옆)도 대안 · 13:15엔 오페라역으로</description><Point><coordinates>19.05905,47.50255,0</coordinates></Point></Placemark>
+<Placemark><name>12/17-7 13:25 영웅 광장</name><description>오페라역에서 지하철 M1 약 8분 · 영웅 광장 사진 10분</description><Point><coordinates>19.0778,47.515,0</coordinates></Point></Placemark>
+<Placemark><name>12/17-8 13:40 세체니 온천</name><description>온천 약 3시간 (입장·환복 → 야외탕·실내탕 → 샤워·환복 후 16:40쯤 퇴장) · 김 서린 겨울 야외탕 · 일몰(15:55쯤) 뒤 노란 건물 조명</description><Point><coordinates>19.0814,47.5186,0</coordinates></Point></Placemark>
+<Placemark><name>12/17-9 16:45 시민공원 아이스링크 · 버이더후녀드 성</name><description>온천 바로 옆 · 스케이트는 안 타고 구경만 (입장권 필요 없음) · 성으로 가는 다리 위에서 링크+조명 켜진 버이더후녀드 성 사진 · 17:00엔 출발</description><Point><coordinates>19.0815,47.516,0</coordinates></Point></Placemark>
+<Placemark><name>12/17-10 17:30 K마트 (K-mart)</name><description>저녁거리 장보기 (약 30분, 19:30 마감) · 시민공원에서 택시 약 15분 (또는 M1 → 바이치-질린스키역, M3 → 뉴가티역, 도보 약 10분)</description><Point><coordinates>19.05032,47.51148,0</coordinates></Point></Placemark>
+<Placemark><name>12/17-11 18:15 노보텔 부다페스트 다누베</name><description>코슈트 광장역까지 도보 약 8분 → M2 한 정거장 버차니 광장 · 짐 두고 K마트 음식으로 저녁 · 19:30 출발</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
+<Placemark><name>12/17-12 19:45 대성당 크리스마스 마켓</name><description>대성당 마켓 · 20:00 정시 외벽 프로젝션 쇼 (시트) · 숙소에서 택시 약 10분</description><Point><coordinates>19.0535,47.5005,0</coordinates></Point></Placemark>
+<Placemark><name>12/17-13 21:00 노보텔 부다페스트 다누베</name><description></description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/18 도하니 · 실내 아케이드·바치 거리 쇼핑 · 저녁 외식 · 야경 크루즈 (10시 시작)</name><Style id="r1218"><LineStyle><color>ffcd5f3a</color><width>4</width></LineStyle></Style>
 <Placemark><name>12/18 동선</name><styleUrl>#r1218</styleUrl><LineString><coordinates>19.0381,47.5091,0 19.0606,47.4958,0 19.06264,47.48786,0 19.0555,47.493,0 19.053,47.4935,0 19.0505,47.4969,0 19.0381,47.5091,0 19.052,47.4998,0 19.0485,47.4955,0 19.0381,47.5091,0</coordinates></LineString></Placemark>

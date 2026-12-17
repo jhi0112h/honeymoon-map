@@ -99,6 +99,50 @@
 "w": "Funky Pho Mozsár utca 7"
 },
 {
+"k": "b-muvesz",
+"n": "뮈베스 카페 (Művész Kávéház)",
+"en": "Művész Kávéház Andrássy út 29",
+"c": "cafe",
+"a": "페스트 (오페라극장 맞은편)",
+"lat": 47.50255,
+"lng": 19.05905,
+"t": "1898년 문을 연 언드라시 거리의 클래식 카페 · 오페라극장 맞은편 · 케이크와 커피",
+"tip": "Andrássy út 29 · 매일 9:00~20:00 (가이드 기준, 확인 필요) · 오랜 휴업 후 다시 문을 열었다는 기사 있음 · 펑키 포에서 도보 약 3분 · 대안: 칼라스 카페 (오페라극장 바로 옆, 아르데코 인테리어, 화~토 12시 개점, 월 휴무)",
+"links": [
+{
+"t": "공식",
+"u": "https://muveszkavehaz.com"
+},
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=Művész%20Kávéház%20Andrássy%20út%2029%20Budapest"
+}
+],
+"w": "Művész Kávéház Andrássy út 29"
+},
+{
+"k": "b-callas",
+"n": "칼라스 카페 (Callas)",
+"en": "Callas Cafe Andrássy út 20",
+"c": "cafe",
+"a": "페스트 (오페라극장 바로 옆)",
+"lat": 47.50225,
+"lng": 19.0583,
+"t": "오페라극장 옆 아르데코 카페 · 시그니처 케이크·쇼믈로이 갈루슈커 · 뮈베스 카페 대안",
+"tip": "Andrássy út 20 · 화~토 12:00~24:00, 일 12:00~23:00, 월 휴무 (가이드 기준, 확인 필요) · 전화 +36 1 354 0954",
+"links": [
+{
+"t": "공식",
+"u": "https://callascafe.hu/cafe-in-budapest.html"
+},
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=Callas%20Cafe%20Andrássy%20út%2020%20Budapest"
+}
+],
+"w": "Callas Cafe Andrássy út 20"
+},
+{
 "k": "b-kbunsik",
 "n": "K-분식 (한식 분식)",
 "en": "K-Bunsik Ráday utca 7",
