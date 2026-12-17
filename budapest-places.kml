@@ -59,6 +59,10 @@ https://www.google.com/maps/search/?api=1&amp;query=WestEnd%20City%20Center%20Bu
 부다페스트 대표 쇼핑 거리 · 브랜드 매장·기념품 · 뵈뢰슈머르티 광장까지 이어짐
 팁: 페렌치에크 광장 ~ 뵈뢰슈머르티 광장 구간이 중심 · 추우면 매장 들어가며 천천히 · 향수: 더글라스 (Váci utca 11/a, 월~토 10~20, 일 10~19) · 뮐러 드럭스토어 (Váci utca 16, 향수 코너가 커서 할인 상품 비교하기 좋음) · 두 곳이 거의 붙어 있음
 https://www.google.com/maps/search/?api=1&amp;query=V%C3%A1ci%20utca%20Budapest%20Budapest</description><styleUrl>#sight</styleUrl><Point><coordinates>19.053,47.4935,0</coordinates></Point></Placemark>
+<Placemark><name>언드라시 거리 (명품 거리)</name><description>Andrássy út Budapest · 페스트 (데아크 광장 ~ 오페라극장)
+유네스코 세계유산 가로수 대로 · 데아크 광장~오페라극장 구간에 명품 부티크 · 차분하고 고급스러운 분위기
+팁: 데아크 광장(바이치-질린스키 거리 쪽)에서 시작해 오페라극장까지 도보 약 10~15분 · 지하로 M1(세계에서 두 번째로 오래된 지하철)이 같은 길을 따라 달림 · 오페라 앞 뮈베스 카페·칼라스 카페
+https://www.google.com/maps/search/?api=1&amp;query=Andr%C3%A1ssy%20%C3%BAt%20Budapest%20Budapest</description><styleUrl>#sight</styleUrl><Point><coordinates>19.056,47.501,0</coordinates></Point></Placemark>
 <Placemark><name>헝가리 국립 오페라극장</name><description>Hungarian State Opera House · 언드라시 거리
 언드라시 거리의 네오르네상스 극장
 팁: 가이드 투어 또는 공연 관람. 외관은 무료
@@ -242,18 +246,20 @@ https://www.google.com/maps/search/?api=1&amp;query=Szimpla%20Kert%20Budapest</d
 <Placemark><name>12/17-7 19:45 대성당 크리스마스 마켓</name><description>대성당 마켓 · 20:00 정시 외벽 프로젝션 쇼 (시트) · 숙소에서 택시 약 10분</description><Point><coordinates>19.0535,47.5005,0</coordinates></Point></Placemark>
 <Placemark><name>12/17-8 21:00 노보텔 부다페스트 다누베</name><description></description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>12/18 도하니 · 실내 아케이드·바치 거리 쇼핑 · 저녁 외식 · 야경 크루즈 (10시 시작)</name><Style id="r1218"><LineStyle><color>ffcd5f3a</color><width>4</width></LineStyle></Style>
-<Placemark><name>12/18 동선</name><styleUrl>#r1218</styleUrl><LineString><coordinates>19.0381,47.5091,0 19.0606,47.4958,0 19.06264,47.48786,0 19.0555,47.493,0 19.053,47.4935,0 19.0505,47.4969,0 19.0381,47.5091,0 19.052,47.4998,0 19.0485,47.4955,0 19.0381,47.5091,0</coordinates></LineString></Placemark>
+<Folder><name>12/18 도하니 · 파리지 우드바르 · 향수 쇼핑 · 언드라시 거리·카페 · 야경 크루즈 (10시 시작)</name><Style id="r1218"><LineStyle><color>ffcd5f3a</color><width>4</width></LineStyle></Style>
+<Placemark><name>12/18 동선</name><styleUrl>#r1218</styleUrl><LineString><coordinates>19.0381,47.5091,0 19.0606,47.4958,0 19.06264,47.48786,0 19.0555,47.493,0 19.053,47.4935,0 19.056,47.501,0 19.05905,47.50255,0 19.0505,47.4969,0 19.0381,47.5091,0 19.052,47.4998,0 19.0485,47.4955,0 19.0381,47.5091,0</coordinates></LineString></Placemark>
 <Placemark><name>12/18-1 10:00 노보텔 부다페스트 다누베</name><description>출발</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
 <Placemark><name>12/18-2 10:20 도하니 시나고그</name><description>10시 개장 · 금요일은 14시에 닫아서 오전에 · 11:40엔 나서기</description><Point><coordinates>19.0606,47.4958,0</coordinates></Point></Placemark>
 <Placemark><name>12/18-3 12:00 K-분식 (한식 분식)</name><description>점심 (한식 분식: 양념치킨·떡볶이·김밥) · 도하니에서 도보 약 15분 · 13:00엔 출발</description><Point><coordinates>19.06264,47.48786,0</coordinates></Point></Placemark>
-<Placemark><name>12/18-4 13:15 파리지 우드바르 (실내 아케이드)</name><description>화려한 유리 돔 아케이드 · 파리지 패시지 카페에서 커피·디저트 (K-분식에서 도보 약 12분)</description><Point><coordinates>19.0555,47.493,0</coordinates></Point></Placemark>
-<Placemark><name>12/18-5 14:15 바치 거리 (쇼핑 거리)</name><description>바치 거리 쇼핑 (실내 매장 위주) · 향수: 더글라스 (11/a)와 뮐러 (16) 가격 비교 · 헝가리는 부가세 27%라 비싸면 12/19 공항 면세점과 비교</description><Point><coordinates>19.053,47.4935,0</coordinates></Point></Placemark>
-<Placemark><name>12/18-6 15:45 뵈뢰슈머르티 광장 마켓</name><description>크리스마스 마켓 · 해 질 무렵(15:55) 조명 켜짐 · 16:30엔 출발</description><Point><coordinates>19.0505,47.4969,0</coordinates></Point></Placemark>
-<Placemark><name>12/18-7 17:00 노보텔 부다페스트 다누베</name><description>숙소에서 쇼핑백 두고 휴식 · 뵈뢰슈머르티역 M1 → 데아크역 M2 → 버차니 광장 (약 15분) · 17:40 출발</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
-<Placemark><name>12/18-8 18:00 보르코냐</name><description>저녁 (밖에서) · 보르코냐 예약을 안 취소했으면 그대로 · 취소했으면 선착장 근처 대안: 콜라주 브라세리 (그레샴 팰리스, 선착장 도보 약 5분) · 스푼 더 보트 (선착장 바로 옆 선상 레스토랑) · 20:10쯤 나와 선착장까지 도보 약 12분</description><Point><coordinates>19.052,47.4998,0</coordinates></Point></Placemark>
-<Placemark><name>12/18-9 20:40 도나우 강 야경 크루즈</name><description>도나우 강 야경 크루즈 20:40 예약 완료 (마이리얼트립 · Legenda 고급, 음료 1잔) · 페스트 7번 선착장(인터컨티넨탈~메리어트 호텔 사이) · 20:25까지 도착 · 바우처는 마이리얼트립 채팅</description><Point><coordinates>19.0485,47.4955,0</coordinates></Point></Placemark>
-<Placemark><name>12/18-10 21:50 노보텔 부다페스트 다누베</name><description>크루즈 21:40쯤 끝 · 택시 약 5분 또는 세체니 다리 건너 도보 약 25분</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
+<Placemark><name>12/18-4 13:15 파리지 우드바르 (실내 아케이드)</name><description>화려한 유리 돔 아케이드 구경 (K-분식에서 도보 약 12분) · 13:45엔 바치 거리로</description><Point><coordinates>19.0555,47.493,0</coordinates></Point></Placemark>
+<Placemark><name>12/18-5 13:50 바치 거리 (쇼핑 거리)</name><description>바치 거리 북쪽 구간만 짧게 · 향수: 더글라스 (11/a)와 뮐러 (16) 가격 비교 · 헝가리는 부가세 27%라 비싸면 12/19 공항 면세점과 비교 · 14:30엔 데아크 광장으로</description><Point><coordinates>19.053,47.4935,0</coordinates></Point></Placemark>
+<Placemark><name>12/18-6 14:35 언드라시 거리 (명품 거리)</name><description>데아크 광장에서 오페라극장까지 명품 거리 걸으며 구경 (약 20분)</description><Point><coordinates>19.056,47.501,0</coordinates></Point></Placemark>
+<Placemark><name>12/18-7 15:00 뮈베스 카페 (Művész Kávéház)</name><description>예쁜 클래식 카페에서 커피·케이크 · 오페라극장 맞은편 · 칼라스 카페(오페라 바로 옆)도 대안 · 15:40엔 오페라역으로</description><Point><coordinates>19.05905,47.50255,0</coordinates></Point></Placemark>
+<Placemark><name>12/18-8 15:55 뵈뢰슈머르티 광장 마켓</name><description>오페라역 M1 → 뵈뢰슈머르티 광장역 (약 5분) · 해 질 무렵(15:55) 조명 켜진 크리스마스 마켓 · 16:40엔 출발</description><Point><coordinates>19.0505,47.4969,0</coordinates></Point></Placemark>
+<Placemark><name>12/18-9 17:00 노보텔 부다페스트 다누베</name><description>숙소에서 쇼핑백 두고 휴식 · 뵈뢰슈머르티역 M1 → 데아크역 M2 → 버차니 광장 (약 15분) · 17:40 출발</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
+<Placemark><name>12/18-10 18:00 보르코냐</name><description>저녁 (밖에서) · 보르코냐 예약을 안 취소했으면 그대로 · 취소했으면 선착장 근처 대안: 콜라주 브라세리 (그레샴 팰리스, 선착장 도보 약 5분) · 스푼 더 보트 (선착장 바로 옆 선상 레스토랑) · 20:10쯤 나와 선착장까지 도보 약 12분</description><Point><coordinates>19.052,47.4998,0</coordinates></Point></Placemark>
+<Placemark><name>12/18-11 20:40 도나우 강 야경 크루즈</name><description>도나우 강 야경 크루즈 20:40 예약 완료 (마이리얼트립 · Legenda 고급, 음료 1잔) · 페스트 7번 선착장(인터컨티넨탈~메리어트 호텔 사이) · 20:25까지 도착 · 바우처는 마이리얼트립 채팅</description><Point><coordinates>19.0485,47.4955,0</coordinates></Point></Placemark>
+<Placemark><name>12/18-12 21:50 노보텔 부다페스트 다누베</name><description>크루즈 21:40쯤 끝 · 택시 약 5분 또는 세체니 다리 건너 도보 약 25분</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/19 제르보 · 웨스트엔드 쇼핑 · 출국</name><Style id="r1219"><LineStyle><color>ff96877c</color><width>4</width></LineStyle></Style>
 <Placemark><name>12/19 동선</name><styleUrl>#r1219</styleUrl><LineString><coordinates>19.0381,47.5091,0 19.0498,47.4971,0 19.0592,47.5136,0 19.05389,47.49703,0 19.0381,47.5091,0 19.2556,47.4369,0</coordinates></LineString></Placemark>
