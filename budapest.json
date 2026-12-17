@@ -388,6 +388,24 @@
 "w": "Váci utca Budapest"
 },
 {
+"k": "b-andrassy",
+"n": "언드라시 거리 (명품 거리)",
+"en": "Andrássy út Budapest",
+"c": "sight",
+"a": "페스트 (데아크 광장 ~ 오페라극장)",
+"lat": 47.501,
+"lng": 19.056,
+"t": "유네스코 세계유산 가로수 대로 · 데아크 광장~오페라극장 구간에 명품 부티크 · 차분하고 고급스러운 분위기",
+"tip": "데아크 광장(바이치-질린스키 거리 쪽)에서 시작해 오페라극장까지 도보 약 10~15분 · 지하로 M1(세계에서 두 번째로 오래된 지하철)이 같은 길을 따라 달림 · 오페라 앞 뮈베스 카페·칼라스 카페",
+"links": [
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=Andr%C3%A1ssy%20%C3%BAt%20Budapest"
+}
+],
+"w": "Andrássy út Budapest"
+},
+{
 "k": "b-opera",
 "n": "헝가리 국립 오페라극장",
 "en": "Hungarian State Opera House",
