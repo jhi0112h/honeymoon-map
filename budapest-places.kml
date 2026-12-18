@@ -117,6 +117,10 @@ https://www.google.com/maps/search/?api=1&amp;query=K-Bunsik%20R%C3%A1day%20utca
 12/19 점심 · 부다페스트 대표 버거 체인 (2026 Big 7 Travel 세계 버거 50위권) · 앵거스 버거
 팁: Deák Ferenc tér 3 · 매일 11:30~23:00 (지도 데이터) · 버거+감자튀김 약 4,700~5,500 Ft · 피크 시간 대기 있을 수 있음 · 제르보·대성당 마켓에서 도보 약 5분
 https://www.google.com/maps/search/?api=1&amp;query=Bamba%20Marha%20De%C3%A1k%20Ferenc%20t%C3%A9r%203%20Budapest</description><styleUrl>#food</styleUrl><Point><coordinates>19.05389,47.49703,0</coordinates></Point></Placemark>
+<Placemark><name>맥도날드 (레기 포슈타 거리)</name><description>McDonald's Régi posta utca 10 · 페스트 (바치 거리 옆)
+12/18 점심 · 바치 거리 바로 옆 맥도날드 · 파리지 우드바르까지 도보 약 5분
+팁: Régi posta utca 10 · 매일 07:00~24:00 (지도 데이터) · 키오스크 영어 주문 가능 · 근처 다른 지점: 뮤제움 쾨루트 1/b (아스토리아역 쪽)
+https://www.google.com/maps/search/?api=1&amp;query=McDonald%27s%20R%C3%A9gi%20posta%20utca%2010%20Budapest</description><styleUrl>#food</styleUrl><Point><coordinates>19.05184,47.4945,0</coordinates></Point></Placemark>
 <Placemark><name>헝가리쿰 비스트로</name><description>Hungarikum Bisztro · 페스트 강변 · 저녁
 한국인 굴라시 맛집 · 국회의사당 근처 (12/16 예약 불가로 일정에서 제외)
 팁: 작은 가게라 예약 필수. 굴라시 수프, 치킨 파프리카시
@@ -247,11 +251,11 @@ https://www.google.com/maps/search/?api=1&amp;query=Szimpla%20Kert%20Budapest</d
 <Placemark><name>12/17-8 21:00 노보텔 부다페스트 다누베</name><description></description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/18 도하니 · 파리지 우드바르 · 향수 쇼핑 · 언드라시 거리·카페 · 야경 크루즈 (10시 시작)</name><Style id="r1218"><LineStyle><color>ffcd5f3a</color><width>4</width></LineStyle></Style>
-<Placemark><name>12/18 동선</name><styleUrl>#r1218</styleUrl><LineString><coordinates>19.0381,47.5091,0 19.0606,47.4958,0 19.06264,47.48786,0 19.0555,47.493,0 19.053,47.4935,0 19.056,47.501,0 19.05905,47.50255,0 19.0505,47.4969,0 19.0381,47.5091,0 19.052,47.4998,0 19.0485,47.4955,0 19.0381,47.5091,0</coordinates></LineString></Placemark>
+<Placemark><name>12/18 동선</name><styleUrl>#r1218</styleUrl><LineString><coordinates>19.0381,47.5091,0 19.0606,47.4958,0 19.05184,47.4945,0 19.0555,47.493,0 19.053,47.4935,0 19.056,47.501,0 19.05905,47.50255,0 19.0505,47.4969,0 19.0381,47.5091,0 19.052,47.4998,0 19.0485,47.4955,0 19.0381,47.5091,0</coordinates></LineString></Placemark>
 <Placemark><name>12/18-1 10:00 노보텔 부다페스트 다누베</name><description>출발</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
-<Placemark><name>12/18-2 10:20 도하니 시나고그</name><description>10시 개장 · 금요일은 14시에 닫아서 오전에 · 11:40엔 나서기</description><Point><coordinates>19.0606,47.4958,0</coordinates></Point></Placemark>
-<Placemark><name>12/18-3 12:00 K-분식 (한식 분식)</name><description>점심 (한식 분식: 양념치킨·떡볶이·김밥) · 도하니에서 도보 약 15분 · 13:00엔 출발</description><Point><coordinates>19.06264,47.48786,0</coordinates></Point></Placemark>
-<Placemark><name>12/18-4 13:15 파리지 우드바르 (실내 아케이드)</name><description>화려한 유리 돔 아케이드 구경 (K-분식에서 도보 약 12분) · 13:45엔 바치 거리로</description><Point><coordinates>19.0555,47.493,0</coordinates></Point></Placemark>
+<Placemark><name>12/18-2 10:20 도하니 시나고그</name><description>10시 개장 · 금요일은 14시에 닫아서 오전에 · 11:55엔 나서기</description><Point><coordinates>19.0606,47.4958,0</coordinates></Point></Placemark>
+<Placemark><name>12/18-3 12:15 맥도날드 (레기 포슈타 거리)</name><description>점심 · 도하니에서 아스토리아역 M2 → 데아크역 한 정거장 + 도보, 또는 도보 약 15분</description><Point><coordinates>19.05184,47.4945,0</coordinates></Point></Placemark>
+<Placemark><name>12/18-4 13:00 파리지 우드바르 (실내 아케이드)</name><description>화려한 유리 돔 아케이드 구경 (맥도날드에서 도보 약 5분) · 13:45엔 바치 거리로</description><Point><coordinates>19.0555,47.493,0</coordinates></Point></Placemark>
 <Placemark><name>12/18-5 13:50 바치 거리 (쇼핑 거리)</name><description>바치 거리 북쪽 구간만 짧게 · 향수: 더글라스 (11/a)와 뮐러 (16) 가격 비교 · 헝가리는 부가세 27%라 비싸면 12/19 공항 면세점과 비교 · 14:30엔 데아크 광장으로</description><Point><coordinates>19.053,47.4935,0</coordinates></Point></Placemark>
 <Placemark><name>12/18-6 14:35 언드라시 거리 (명품 거리)</name><description>데아크 광장에서 오페라극장까지 명품 거리 걸으며 구경 (약 20분)</description><Point><coordinates>19.056,47.501,0</coordinates></Point></Placemark>
 <Placemark><name>12/18-7 15:00 뮈베스 카페 (Művész Kávéház)</name><description>예쁜 클래식 카페에서 커피·케이크 · 오페라극장 맞은편 · 칼라스 카페(오페라 바로 옆)도 대안 · 15:40엔 오페라역으로</description><Point><coordinates>19.05905,47.50255,0</coordinates></Point></Placemark>
