@@ -313,6 +313,24 @@
 "img": "img/b-basilica.jpg"
 },
 {
+"k": "b-gelarto",
+"n": "젤라르토 로사 (장미 젤라또)",
+"en": "Gelarto Rosa Szent István tér 3",
+"c": "cafe",
+"a": "페스트 (대성당 앞 광장)",
+"lat": 47.50016,
+"lng": 19.05307,
+"t": "장미 꽃잎 모양으로 담아 주는 젤라또 · 대성당 정면 광장",
+"tip": "Szent István tér 3 · 매일 11:00~22:00 (지도 데이터) · 여러 맛 골라 꽃잎처럼 쌓아 줌 · 대성당 마켓과 붙어 있음",
+"links": [
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=Gelarto%20Rosa%20Szent%20Istv%C3%A1n%20t%C3%A9r%203%20Budapest"
+}
+],
+"w": "Gelarto Rosa Szent István tér 3"
+},
+{
 "k": "b-vorosmarty",
 "n": "뵈뢰슈머르티 광장 마켓",
 "en": "Vorosmarty Square Christmas Market",

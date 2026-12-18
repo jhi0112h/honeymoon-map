@@ -183,6 +183,10 @@ https://www.google.com/maps/search/?api=1&amp;query=M%C5%B1v%C3%A9sz%20K%C3%A1v%
 오페라극장 옆 아르데코 카페 · 시그니처 케이크·쇼믈로이 갈루슈커 · 뮈베스 카페 대안
 팁: Andrássy út 20 · 화~토 12:00~24:00, 일 12:00~23:00, 월 휴무 (가이드 기준, 확인 필요) · 전화 +36 1 354 0954
 https://www.google.com/maps/search/?api=1&amp;query=Callas%20Cafe%20Andr%C3%A1ssy%20%C3%BAt%2020%20Budapest</description><styleUrl>#cafe</styleUrl><Point><coordinates>19.0583,47.50225,0</coordinates></Point></Placemark>
+<Placemark><name>젤라르토 로사 (장미 젤라또)</name><description>Gelarto Rosa Szent István tér 3 · 페스트 (대성당 앞 광장)
+장미 꽃잎 모양으로 담아 주는 젤라또 · 대성당 정면 광장
+팁: Szent István tér 3 · 매일 11:00~22:00 (지도 데이터) · 여러 맛 골라 꽃잎처럼 쌓아 줌 · 대성당 마켓과 붙어 있음
+https://www.google.com/maps/search/?api=1&amp;query=Gelarto%20Rosa%20Szent%20Istv%C3%A1n%20t%C3%A9r%203%20Budapest</description><styleUrl>#cafe</styleUrl><Point><coordinates>19.05307,47.50016,0</coordinates></Point></Placemark>
 <Placemark><name>첸트랄 카베하즈</name><description>Centrál Kávéház · 페스트 남쪽
 12/18 점심 포세일 펍 대안 · 포세일 펍에서 도보 약 8분
 팁: 포세일 펍 줄이 길면 대안. 1887년 문학 카페하우스 · 굴라시 수프·닭 파프리카시·슈니첼 · 점심 피아노 · 뉴욕 카페보다 한산 · 영업 금 09:00–24:00 · 온라인 예약(centralgrandcafe.hu) · 24시간 이내는 전화 +36 30 945 8058 · 1인 약 6,000–12,000 HUF (서비스료 15% 포함) · 주소 Károlyi utca 9, 1053 Budapest
@@ -251,7 +255,7 @@ https://www.google.com/maps/search/?api=1&amp;query=Szimpla%20Kert%20Budapest</d
 <Placemark><name>12/17-8 21:00 노보텔 부다페스트 다누베</name><description></description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/18 바치 거리 향수 쇼핑 · 언드라시 거리·카페 · 뵈뢰슈머르티·대성당 마켓 · 야경 크루즈</name><Style id="r1218"><LineStyle><color>ffcd5f3a</color><width>4</width></LineStyle></Style>
-<Placemark><name>12/18 동선</name><styleUrl>#r1218</styleUrl><LineString><coordinates>19.0381,47.5091,0 19.05184,47.4945,0 19.053,47.4935,0 19.05551,47.50023,0 19.056,47.501,0 19.05905,47.50255,0 19.0505,47.4969,0 19.0381,47.5091,0 19.0535,47.5005,0 19.0485,47.4955,0 19.0381,47.5091,0</coordinates></LineString></Placemark>
+<Placemark><name>12/18 동선</name><styleUrl>#r1218</styleUrl><LineString><coordinates>19.0381,47.5091,0 19.05184,47.4945,0 19.053,47.4935,0 19.05551,47.50023,0 19.056,47.501,0 19.05905,47.50255,0 19.0505,47.4969,0 19.0381,47.5091,0 19.0535,47.5005,0 19.05307,47.50016,0 19.0485,47.4955,0 19.0381,47.5091,0</coordinates></LineString></Placemark>
 <Placemark><name>12/18-1 11:30 노보텔 부다페스트 다누베</name><description>출발 · 버차니 광장역 M2 → 데아크역 (약 10분) + 도보 약 7분</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
 <Placemark><name>12/18-2 11:55 맥도날드 (레기 포슈타 거리)</name><description>점심 · 12:40엔 바치 거리로 (바로 옆 골목)</description><Point><coordinates>19.05184,47.4945,0</coordinates></Point></Placemark>
 <Placemark><name>12/18-3 12:45 바치 거리 (쇼핑 거리)</name><description>바치 거리 북쪽 구간만 짧게 · 향수: 더글라스 (11/a)와 뮐러 (16) 가격 비교 · 헝가리는 부가세 27%라 비싸면 12/19 공항 면세점과 비교 · 13:25엔 네롤리로 · 메종 프란시스 커정은 네롤리(다음 일정)에서</description><Point><coordinates>19.053,47.4935,0</coordinates></Point></Placemark>
@@ -260,9 +264,10 @@ https://www.google.com/maps/search/?api=1&amp;query=Szimpla%20Kert%20Budapest</d
 <Placemark><name>12/18-6 14:20 뮈베스 카페 (Művész Kávéház)</name><description>예쁜 클래식 카페에서 커피·케이크 · 오페라극장 맞은편 · 칼라스 카페(오페라 바로 옆)도 대안 · 15:15엔 오페라역으로</description><Point><coordinates>19.05905,47.50255,0</coordinates></Point></Placemark>
 <Placemark><name>12/18-7 15:30 뵈뢰슈머르티 광장 마켓</name><description>오페라역 M1 → 뵈뢰슈머르티 광장역 (약 5분) · 해 질 무렵(15:55) 조명 켜지는 크리스마스 마켓 · 16:30엔 출발</description><Point><coordinates>19.0505,47.4969,0</coordinates></Point></Placemark>
 <Placemark><name>12/18-8 16:45 노보텔 부다페스트 다누베</name><description>숙소 복귀 (뵈뢰슈머르티역 M1 → 데아크역 M2 → 버차니 광장, 약 15분) · 쇼핑백 두고 휴식 · 저녁: 피자 배달 (Wolt·foodora 앱, 17:30쯤 주문) · 19:10 출발 → 대성당까지 택시 약 10분</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
-<Placemark><name>12/18-9 19:25 대성당 크리스마스 마켓</name><description>대성당 크리스마스 마켓 (어제 못 본 곳) · 20:00 정시 외벽 프로젝션 쇼 보고 바로 출발 · 20:10엔 선착장으로 (도보 약 12분, 20:25까지 도착)</description><Point><coordinates>19.0535,47.5005,0</coordinates></Point></Placemark>
-<Placemark><name>12/18-10 20:40 도나우 강 야경 크루즈</name><description>도나우 강 야경 크루즈 20:40 예약 완료 (마이리얼트립 · Legenda 고급, 음료 1잔) · 페스트 7번 선착장(인터컨티넨탈~메리어트 호텔 사이) · 20:25까지 도착 · 바우처는 마이리얼트립 채팅 · 대성당에서 도보 약 12분</description><Point><coordinates>19.0485,47.4955,0</coordinates></Point></Placemark>
-<Placemark><name>12/18-11 21:50 노보텔 부다페스트 다누베</name><description>크루즈 21:40쯤 끝 · 택시 약 5분 또는 세체니 다리 건너 도보 약 25분</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
+<Placemark><name>12/18-9 19:25 대성당 크리스마스 마켓</name><description>대성당 크리스마스 마켓 (어제 못 본 곳) · 20:00 정시 외벽 프로젝션 쇼</description><Point><coordinates>19.0535,47.5005,0</coordinates></Point></Placemark>
+<Placemark><name>12/18-10 19:45 젤라르토 로사 (장미 젤라또)</name><description>장미 모양 젤라또 · 대성당 바로 앞이라 먹으면서 20:00 프로젝션 쇼 보기 · 20:10엔 선착장으로 (도보 약 12분, 20:25까지 도착)</description><Point><coordinates>19.05307,47.50016,0</coordinates></Point></Placemark>
+<Placemark><name>12/18-11 20:40 도나우 강 야경 크루즈</name><description>도나우 강 야경 크루즈 20:40 예약 완료 (마이리얼트립 · Legenda 고급, 음료 1잔) · 페스트 7번 선착장(인터컨티넨탈~메리어트 호텔 사이) · 20:25까지 도착 · 바우처는 마이리얼트립 채팅 · 대성당에서 도보 약 12분</description><Point><coordinates>19.0485,47.4955,0</coordinates></Point></Placemark>
+<Placemark><name>12/18-12 21:50 노보텔 부다페스트 다누베</name><description>크루즈 21:40쯤 끝 · 택시 약 5분 또는 세체니 다리 건너 도보 약 25분</description><Point><coordinates>19.0381,47.5091,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>12/19 제르보 · 웨스트엔드 쇼핑 · 출국</name><Style id="r1219"><LineStyle><color>ff96877c</color><width>4</width></LineStyle></Style>
 <Placemark><name>12/19 동선</name><styleUrl>#r1219</styleUrl><LineString><coordinates>19.0381,47.5091,0 19.0498,47.4971,0 19.0592,47.5136,0 19.05389,47.49703,0 19.0381,47.5091,0 19.2556,47.4369,0</coordinates></LineString></Placemark>
