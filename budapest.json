@@ -406,6 +406,32 @@
 "w": "Váci utca Budapest"
 },
 {
+"k": "b-neroli",
+"n": "네롤리 럭셔리 퍼퓨머리 (메종 프란시스 커정)",
+"en": "NEROLI Parfüméria Andrássy út 2",
+"c": "sight",
+"a": "페스트 (언드라시 거리 시작점)",
+"lat": 47.50023,
+"lng": 19.05551,
+"t": "니치 향수 전문점 · 메종 프란시스 커정 취급 (바카라 루쥬 540 시향·구매 가능) · 언드라시 거리 2번지",
+"tip": "Andrássy út 2 · 전화 +36 1 264 2640 · 사이트 기준 바카라 루쥬 540 EDP 70ml 96,800 Ft, 엑스트레 70ml 136,800 Ft (재고·가격은 매장 확인) · 다른 지점: Régiposta utca 19 (맥도날드 근처) · 영업시간 확인 못 함 · 택스 리펀드 서류 요청",
+"links": [
+{
+"t": "바카라 루쥬 540 (네롤리)",
+"u": "https://neroli.hu/en/products/baccarat-rouge-540"
+},
+{
+"t": "네롤리 공식",
+"u": "https://neroli.hu/en"
+},
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=NEROLI%20Parf%C3%BCm%C3%A9ria%20Andr%C3%A1ssy%20%C3%BAt%202%20Budapest"
+}
+],
+"w": "NEROLI Parfüméria Andrássy út 2"
+},
+{
 "k": "b-andrassy",
 "n": "언드라시 거리 (명품 거리)",
 "en": "Andrássy út Budapest",
