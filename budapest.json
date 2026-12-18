@@ -348,6 +348,24 @@
 "w": "WestEnd City Center"
 },
 {
+"k": "b-mcd",
+"n": "맥도날드 (레기 포슈타 거리)",
+"en": "McDonald's Régi posta utca 10",
+"c": "food",
+"a": "페스트 (바치 거리 옆)",
+"lat": 47.4945,
+"lng": 19.05184,
+"t": "12/18 점심 · 바치 거리 바로 옆 맥도날드 · 파리지 우드바르까지 도보 약 5분",
+"tip": "Régi posta utca 10 · 매일 07:00~24:00 (지도 데이터) · 키오스크 영어 주문 가능 · 근처 다른 지점: 뮤제움 쾨루트 1/b (아스토리아역 쪽)",
+"links": [
+{
+"t": "구글 지도",
+"u": "https://www.google.com/maps/search/?api=1&query=McDonald%27s%20R%C3%A9gi%20posta%20utca%2010%20Budapest"
+}
+],
+"w": "McDonald's Régi posta utca 10"
+},
+{
 "k": "b-parisi",
 "n": "파리지 우드바르 (실내 아케이드)",
 "en": "Párisi Udvar Ferenciek tere",
